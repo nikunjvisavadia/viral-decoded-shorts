@@ -176,7 +176,9 @@ ${env}
           node-version: 22
           cache: npm
 
-      - run: npm ci --no-fund --no-audit
+      # The voice model's runtime would otherwise try to download graphics-card
+      # (CUDA) add-ons, which the runner has no use for.
+      - run: npm ci --no-fund --no-audit --onnxruntime-node-install-cuda=skip
 
       - name: Reuse the voice model and render browser from earlier runs
         uses: actions/cache@v4
@@ -216,6 +218,7 @@ ${env}
       - name: Save state
         if: always()
         run: |
+          if [ ! -d data/.git ]; then echo "Nothing to save (the run stopped before loading state)."; exit 0; fi
           cd data
           printf '%s\\n' '*.mp4' '*.wav' '*.png' '*.jpg' 'assets/' 'stills/' 'youtube-token.json' '*.xml' > .gitignore
           if [ -f shorts.log ]; then tail -n 4000 shorts.log > shorts.log.tmp && mv shorts.log.tmp shorts.log; fi
@@ -235,7 +238,8 @@ export function uploadSecrets({savedRefreshToken, log = () => {}}) {
   for (const [name, value] of Object.entries(values)) {
     if (!value) continue;
     // The value goes in on stdin, so it never appears in a command line or log.
-    const result = spawnSync('gh', ['secret', 'set', name], {input: value, encoding: 'utf8', shell: process.platform === 'win32'});
+    const result = spawnSync('gh', ['secret', 'set', name], {input: value, encoding: 'utf8'});
+    if (result.error) throw new Error(`The GitHub CLI (gh) is not installed or not on PATH: ${result.error.message}`);
     if (result.status !== 0) throw new Error(`Could not save the ${name} secret: ${(result.stderr || result.stdout).trim()}`);
     done.push(name);
   }

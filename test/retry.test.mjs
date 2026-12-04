@@ -141,6 +141,8 @@ test('GitHub workflow: two UTC triggers per slot, secrets passed in, state saved
   assert.match(yaml, /git push --quiet origin HEAD:state/);
   assert.match(yaml, /'youtube-token\.json'/); // the token never goes into the state branch
   assert.match(yaml, /if: always\(\)/);
+  assert.match(yaml, /npm ci --no-fund --no-audit --onnxruntime-node-install-cuda=skip/);
+  assert.match(yaml, /if \[ ! -d data\/\.git \]; then .*exit 0; fi/);
   const two = merge(DEFAULTS, {publish: {slots: ['19:00']}});
   assert.deepEqual(githubCrons(two), ['27 12 * * *', '47 12 * * *']);
 });
