@@ -179,6 +179,17 @@ test('writeFromPick: a script that mentions a death is never ok, even if the che
   assert.match(result.problem, /dead/);
 });
 
+test('a thin search is retried with simpler wording before the story is dropped', async () => {
+  const asked = [];
+  const builder = async (query) => {
+    asked.push(query);
+    return query === 'Why the Moon south pole matters' ? SOURCES : [SOURCES[1]];
+  };
+  const result = await writeFromPick({config: DEFAULTS, llm: fakeLlm(), pick: {...pick, candidate: {title: 'Moon: ‘south pole’ news', headlines: []}}, evidenceBuilder: builder});
+  assert.equal(result.ok, true);
+  assert.deepEqual(asked, ['moon south pole', 'Why the Moon south pole matters']);
+});
+
 test('createEpisode: falls through to the next picked story', async () => {
   const candidates = [
     {id: 'C1', title: 'first', headlines: []},
@@ -189,7 +200,7 @@ test('createEpisode: falls through to the next picked story', async () => {
     {candidateId: 'C2', topic: 'Second story', searchQuery: 'second', category: 'Music', angle: '', whyNow: ''},
     {candidateId: 'C99', topic: 'Made-up candidate', searchQuery: 'x', category: 'Music', angle: '', whyNow: ''},
   ];
-  const builder = async (query) => (query === 'first' ? [SOURCES[1]] : SOURCES);
+  const builder = async (query) => (/first/i.test(query) ? [SOURCES[1]] : SOURCES);
   const result = await createEpisode({config: DEFAULTS, llm: fakeLlm({picks}), candidates, evidenceBuilder: builder});
   assert.ok(result.episode);
   assert.equal(result.episode.research.query, 'second');

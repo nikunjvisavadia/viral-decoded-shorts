@@ -3,7 +3,15 @@
 name: Shorts
 
 on:
-  # Automatic timings are off: run "node bin/shorts.mjs schedule --github" to turn them on.
+  schedule:
+    - cron: '27 2 * * *'
+    - cron: '47 2 * * *'
+    - cron: '27 6 * * *'
+    - cron: '47 6 * * *'
+    - cron: '27 11 * * *'
+    - cron: '47 11 * * *'
+    - cron: '27 14 * * *'
+    - cron: '47 14 * * *'
   workflow_dispatch:
     inputs:
       mode:

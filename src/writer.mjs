@@ -32,8 +32,23 @@ function finalize(raw, pick, sources) {
  * Writes and checks one Short for a picked story. Returns
  * {ok, episode, problem}: ok means it passed every check and may be published unattended.
  */
+/** Search wordings to try for a story, most specific first. */
+export function searchQueries(pick) {
+  const raw = [pick.searchQuery, pick.topic, pick.candidate?.title?.replace(/[‘’'"“”:|]/g, ' ').slice(0, 90)];
+  const seen = new Set();
+  return raw
+    .map((q) => String(q ?? '').replace(/\s+/g, ' ').trim())
+    .filter((q) => q && !seen.has(q.toLowerCase()) && seen.add(q.toLowerCase()));
+}
+
 export async function writeFromPick({config, llm, pick, log = () => {}, evidenceBuilder = buildEvidence}) {
-  const sources = await evidenceBuilder(pick.searchQuery, config, {extra: pick.candidate?.headlines ?? [], log});
+  // A search can come back empty for one wording and fine for another.
+  let sources = [];
+  for (const query of searchQueries(pick)) {
+    sources = await evidenceBuilder(query, config, {extra: pick.candidate?.headlines ?? [], log});
+    if (!evidenceIsThin(sources)) break;
+    log(`  too little news for "${query}"`);
+  }
   if (evidenceIsThin(sources)) return {ok: false, problem: 'not enough news coverage to fact-check it'};
   const sensitive = evidenceProblem(sources);
   if (sensitive) return {ok: false, problem: sensitive};
