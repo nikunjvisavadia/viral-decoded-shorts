@@ -1,0 +1,94 @@
+{
+  "topic": "Star Wars Starfighter first teaser trailer",
+  "category": "Film & Animation",
+  "whyNow": "The first teaser was released on 30 November 2026 and had the highest views per hour in our YouTube India trend data on 1 December.",
+  "factCheck": {
+    "pass": true,
+    "problems": [],
+    "report": "Independent web check on 1 December 2026: all claims confirmed against starwars.com, ABC News, Space.com and Inverse. Two wording fixes applied afterwards: the on-screen '5 yrs' became '~5 yrs' (Lucasfilm says 'approximately five years'), and scene 6 now names the lightsaber hilt on Kade's ship rather than 'the shot everyone is replaying'."
+  },
+  "title": "Star Wars Starfighter teaser: whose lightsaber is that?",
+  "description": "The first teaser for Star Wars: Starfighter is out. Ryan Gosling plays pilot Kade Auberon, the story is set about five years after The Rise of Skywalker, and one lightsaber shot has fans guessing. In cinemas 28 May 2027.\n\nSources:\nhttps://www.starwars.com/films/star-wars-starfighter\nhttps://www.cbc.ca/news/entertainment/ryan-gosling-star-wars-9.7442155\nhttps://www.rollingstone.com/tv-movies/tv-movie-news/ryan-gosling-star-wars-starfighter-teaser-trailer-1235666181/\nhttps://www.space.com/entertainment/space-movies-shows/star-wars-starfighter-gets-its-1st-teaser-trailer-showing-off-ryan-gosling-in-high-speed-dogfights",
+  "tags": ["star wars starfighter", "starfighter teaser", "ryan gosling", "star wars", "kade auberon", "shawn levy", "star wars 2027"],
+  "theme": "ocean",
+  "sources": [
+    {"title": "Star Wars: Starfighter (official site)", "url": "https://www.starwars.com/films/star-wars-starfighter"},
+    {"title": "CBC: Starfighter trailer features Ryan Gosling, ships, sabers and plenty of speed", "url": "https://www.cbc.ca/news/entertainment/ryan-gosling-star-wars-9.7442155"},
+    {"title": "Rolling Stone: Ryan Gosling is Kade Auberon in Starfighter trailer", "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/ryan-gosling-star-wars-starfighter-teaser-trailer-1235666181/"},
+    {"title": "Space.com: Starfighter gets its first teaser trailer", "url": "https://www.space.com/entertainment/space-movies-shows/star-wars-starfighter-gets-its-1st-teaser-trailer-showing-off-ryan-gosling-in-high-speed-dogfights"}
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "The first Star Wars Starfighter teaser is here, and one shot has fans asking questions.",
+      "show": "One shot, one big question",
+      "emoji": "🚀",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "It dropped on 30 November, and it stars Ryan Gosling as a pilot named Kade Auberon.",
+      "show": "Ryan Gosling is Kade Auberon",
+      "emoji": "🎬",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "In the teaser he is being chased across the galaxy, with a price on his head.",
+      "show": "A price on his head",
+      "emoji": "🎯",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "stat",
+      "say": "The story is set about five years after The Rise of Skywalker.",
+      "show": "",
+      "emoji": "⏳",
+      "statValue": "~5 yrs",
+      "statLabel": "after The Rise of Skywalker",
+      "items": []
+    },
+    {
+      "layout": "list",
+      "say": "The cast is stacked too. Amy Adams, Matt Smith and Mia Goth all appear.",
+      "show": "Also starring",
+      "emoji": "⭐",
+      "statValue": "",
+      "statLabel": "",
+      "items": ["Amy Adams", "Matt Smith", "Mia Goth"]
+    },
+    {
+      "layout": "point",
+      "say": "Then comes the shot fans are talking about. A lightsaber hilt on Kade's ship. So is Kade a Jedi, or is it someone else's?",
+      "show": "Whose lightsaber?",
+      "emoji": "⚔️",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "Shawn Levy, who made Deadpool and Wolverine, is directing, and the film reaches cinemas on 28 May 2027.",
+      "show": "In cinemas 28 May 2027",
+      "emoji": "📅",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "outro",
+      "say": "So, Jedi or just a pilot? Tell me your theory in the comments, and follow for more.",
+      "show": "Jedi or pilot?",
+      "emoji": "💬",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    }
+  ]
+}

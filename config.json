@@ -1,0 +1,84 @@
+{
+  "channel": {
+    "name": "Viral Decoded",
+    "tagline": "What is trending and why, in under a minute"
+  },
+  "audience": {
+    "region": "IN",
+    "language": "en",
+    "locale": "en-IN",
+    "timezone": "Asia/Kolkata"
+  },
+  "publish": {
+    "privacy": "public",
+    "slots": ["09:00", "13:00", "18:00", "21:00"],
+    "addShortsHashtag": true,
+    "containsSyntheticMedia": false
+  },
+  "pipeline": {
+    "leadMinutes": 60,
+    "maxLateMinutes": 20,
+    "topicAttempts": 3,
+    "maxAttempts": 4
+  },
+  "safety": {
+    "requireApproval": false,
+    "maxUploadsPerDay": 4,
+    "avoidTopics": [
+      "deaths, accidents, disasters and other tragedies",
+      "medical or health advice",
+      "financial, investment or betting advice",
+      "politics, elections and religion",
+      "crime allegations, rumours or gossip about real people",
+      "anything involving children",
+      "adult or violent content"
+    ]
+  },
+  "llm": {
+    "providers": [
+      {"name": "gemini", "model": "gemini-4-hydrogen", "thinkingLevel": "medium"},
+      {"name": "gemini", "model": "gemini-3.8-flash", "thinkingLevel": "medium"},
+      {"name": "openrouter", "model": "nvidia/nemotron-3.5-super-vl:free"},
+      {"name": "groq", "model": "openai/gpt-oss-120b", "maxTokens": 3000},
+      {"name": "cloudflare", "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"},
+      {"name": "gemini", "model": "gemini-3.5-flash-lite"},
+      {"name": "gemini", "model": "gemma-4-31b-it"},
+      {"name": "openrouter", "model": "openrouter/free"}
+    ]
+  },
+  "research": {
+    "lookbackHours": 72,
+    "maxShortSeconds": 180,
+    "searchQueries": ["#shorts", "trending", "viral"],
+    "candidates": 40,
+    "newsSections": ["ENTERTAINMENT", "TECHNOLOGY", "SPORTS", "SCIENCE"]
+  },
+  "evidence": {
+    "articles": 6,
+    "fullTextArticles": 3,
+    "charsPerSource": 2500
+  },
+  "script": {
+    "minWords": 105,
+    "maxWords": 140,
+    "maxSeconds": 58,
+    "maxRewrites": 2
+  },
+  "voice": {
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1.0,
+    "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
+    "dtype": "q8",
+    "lineGapSeconds": 0.2
+  },
+  "stock": {
+    "enabled": true,
+    "maxClips": 5
+  },
+  "music": {
+    "enabled": true,
+    "folder": "music",
+    "volume": 0.07
+  }
+}

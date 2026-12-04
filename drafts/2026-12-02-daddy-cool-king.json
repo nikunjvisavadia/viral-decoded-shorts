@@ -1,0 +1,103 @@
+{
+  "topic": "Daddy Cool King Version song from Shah Rukh Khan's King",
+  "category": "Music",
+  "whyNow": "The song was released on 27 November 2026 and was among the fastest-rising videos in our YouTube India trend data on 1 December, ahead of the film's 24 December release.",
+  "factCheck": {
+    "pass": true,
+    "problems": [],
+    "report": "Independent web check on 1 December 2026: all claims confirmed against ThePrint, ETV Bharat, Wikipedia and Shah Rukh Khan's own release-day post. Wording fixes applied afterwards: 'all over India' became 'trending in India' (supported by YouTube data rather than a newspaper figure), 'about 15 years' became 'the first time since Ra One in 2011', 'composed' became 'recreated' (the hook was written by Frank Farian and George Reyam), and the 1996 on-screen text now says it was a different song."
+  },
+  "title": "Why a 1976 disco hit is trending in India again",
+  "description": "Boney M.'s 1976 hit Daddy Cool is back as Daddy Cool (King Version), a song from Shah Rukh Khan's film King that puts him on screen with Kareena Kapoor Khan for the first time since Ra.One in 2011. Here is who made it and why it is trending.\n\nSources:\nhttps://www.deccanherald.com/entertainment/daddy-cool-king-version-out-now-srk-and-kareena-recreate-their-iconic-chemistry-after-15-years-4234258\nhttps://theprint.in/entertainment/shah-rukh-khan-daddy-cool-chaahat-kareena-kapoor/3111571/\nhttps://en.wikipedia.org/wiki/Daddy_Cool_(Boney_M._song)\nhttps://en.wikipedia.org/wiki/King_(2026_film)",
+  "tags": ["daddy cool king version", "king movie", "shah rukh khan", "kareena kapoor khan", "boney m", "sachin jigar", "arijit singh", "bollywood songs 2026"],
+  "theme": "ember",
+  "sources": [
+    {"title": "Deccan Herald: Daddy Cool (King Version) out now", "url": "https://www.deccanherald.com/entertainment/daddy-cool-king-version-out-now-srk-and-kareena-recreate-their-iconic-chemistry-after-15-years-4234258"},
+    {"title": "ThePrint: Shah Rukh Khan brings back Daddy Cool nearly 30 years after Chaahat", "url": "https://theprint.in/entertainment/shah-rukh-khan-daddy-cool-chaahat-kareena-kapoor/3111571/"},
+    {"title": "Wikipedia: Daddy Cool (Boney M. song)", "url": "https://en.wikipedia.org/wiki/Daddy_Cool_(Boney_M._song)"},
+    {"title": "Wikipedia: King (2026 film)", "url": "https://en.wikipedia.org/wiki/King_(2026_film)"}
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "A disco song from 1976 is racing up YouTube in India again. Here is why.",
+      "show": "1976 hit, 2026 comeback",
+      "emoji": "🕺",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "Daddy Cool was a 1976 hit for the group Boney M.",
+      "show": "Boney M., 1976",
+      "emoji": "💿",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "Now it is back as Daddy Cool, King Version, a song from Shah Rukh Khan's next film, King.",
+      "show": "Daddy Cool (King Version)",
+      "emoji": "👑",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "It puts Shah Rukh Khan and Kareena Kapoor Khan on screen together for the first time since Ra One in 2011.",
+      "show": "First time since 2011",
+      "emoji": "🤝",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "list",
+      "say": "Sachin-Jigar recreated it, with Arijit Singh and Shilpa Rao on vocals.",
+      "show": "Behind the new version",
+      "emoji": "🎤",
+      "statValue": "",
+      "statLabel": "",
+      "items": ["Sachin-Jigar", "Arijit Singh", "Shilpa Rao"]
+    },
+    {
+      "layout": "point",
+      "say": "They kept the famous English hook and built a new Indian dance beat around it.",
+      "show": "Same hook, new beat",
+      "emoji": "🥁",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "Fun fact. Shah Rukh Khan already had a different song called Daddy Cool, in the 1996 film Chaahat.",
+      "show": "Another Daddy Cool in 1996",
+      "emoji": "🤯",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "stat",
+      "say": "King reaches cinemas on 24 December 2026.",
+      "show": "",
+      "emoji": "🎬",
+      "statValue": "24 Dec",
+      "statLabel": "King releases in cinemas",
+      "items": []
+    },
+    {
+      "layout": "outro",
+      "say": "Original or King Version, which one wins? Comment below, and follow for more.",
+      "show": "Original or remake?",
+      "emoji": "💬",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "topic": "Why the Moon's south pole matters",
+  "category": "Science & Technology",
+  "title": "Why India landed at the Moon's south pole",
+  "description": "A sample Short used to test the video pipeline. Chandrayaan-3 touched down near the lunar south pole on 23 August 2023, and the reason that spot matters is water ice.",
+  "tags": ["chandrayaan 3", "isro", "moon south pole", "lunar water ice", "space", "india"],
+  "theme": "ocean",
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "India landed where no country had ever landed before. Here is why that spot on the Moon matters so much.",
+      "show": "Why the Moon's south pole?",
+      "emoji": "🌙",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "On 23 August 2023, Chandrayaan 3 touched down near the lunar south pole.",
+      "show": "23 August 2023",
+      "emoji": "🚀",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "stat",
+      "say": "That made India only the fourth country to soft land on the Moon.",
+      "show": "",
+      "emoji": "🏅",
+      "statValue": "4th",
+      "statLabel": "country to soft-land on the Moon",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "But the real prize is hiding in the dark. Some craters near the pole never see sunlight.",
+      "show": "Craters that never see the Sun",
+      "emoji": "🕳️",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "And scientists have found signs of water ice trapped inside them.",
+      "show": "Water ice",
+      "emoji": "🧊",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "list",
+      "say": "Ice can become drinking water, oxygen to breathe, and even rocket fuel for missions going deeper into space.",
+      "show": "Ice can become",
+      "emoji": "💧",
+      "statValue": "",
+      "statLabel": "",
+      "items": ["Drinking water", "Oxygen", "Rocket fuel"]
+    },
+    {
+      "layout": "stat",
+      "say": "And India did it for about 615 crore rupees, less than the budget of many Hollywood films.",
+      "show": "",
+      "emoji": "💰",
+      "statValue": "₹615 Cr",
+      "statLabel": "approximate mission cost",
+      "items": []
+    },
+    {
+      "layout": "outro",
+      "say": "Should India build a Moon base next? Tell me in the comments, and follow for more.",
+      "show": "Moon base next?",
+      "emoji": "🏗️",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    }
+  ]
+}

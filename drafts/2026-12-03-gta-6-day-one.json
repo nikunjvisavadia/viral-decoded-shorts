@@ -1,0 +1,95 @@
+{
+  "topic": "GTA 6 launch-day sales decoded",
+  "category": "Gaming",
+  "whyNow": "Grand Theft Auto VI launched on 19 November 2026; its sales record and the claims around it are still spreading in gaming videos.",
+  "factCheck": {
+    "pass": true,
+    "problems": [],
+    "report": "Independent web check on 1 December 2026. The first draft FAILED: its hook and title said GTA 6 'earned more in one day than any film', which hid that the 3.79 billion dollars is a company estimate, includes months of pre-orders, and only beats films before inflation. The script was rewritten around those two catches and passed a second check against Take-Two's 20 November 2026 press release (SEC filing), Bloomberg, Variety and Take-Two's 2013 release. Final wording tweaks applied afterwards: 'at the box office' added to the hook, 'a record' became 'the biggest launch day on record, by Take-Two's count', and the on-screen '$800M' became '$800M+'."
+  },
+  "title": "GTA 6's $3.79 billion launch day, decoded",
+  "description": "Take-Two estimates Grand Theft Auto VI took in 3.79 billion dollars in retail sales by the end of launch day, pre-orders included. Before inflation that is more than any film's entire box office, and almost five times GTA 5's first day in 2013. Here are the two catches.\n\nSources:\nhttps://www.sec.gov/Archives/edgar/data/0000946581/000162828026075217/exhibit9918k.htm\nhttps://uk.finance.yahoo.com/news/grand-theft-auto-vi-sells-194316045.html\nhttps://au.variety.com/2026/more/news/gta-6-sales-billions-first-day-42778/\nhttps://www.sec.gov/Archives/edgar/data/0000946581/000110465913070819/a13-20938_1ex99d1.htm\nhttps://en.wikipedia.org/wiki/List_of_highest-grossing_films",
+  "tags": ["gta 6", "gta vi", "gta 6 sales", "rockstar games", "take-two", "gta 6 record", "gaming news"],
+  "theme": "neon",
+  "sources": [
+    {"title": "Take-Two press release, 20 November 2026 (SEC filing)", "url": "https://www.sec.gov/Archives/edgar/data/0000946581/000162828026075217/exhibit9918k.htm"},
+    {"title": "Bloomberg via Yahoo Finance: Grand Theft Auto VI sales", "url": "https://uk.finance.yahoo.com/news/grand-theft-auto-vi-sells-194316045.html"},
+    {"title": "Variety (Australian edition): GTA 6 pre-order and first-day sales", "url": "https://au.variety.com/2026/more/news/gta-6-sales-billions-first-day-42778/"},
+    {"title": "Take-Two press release, 18 September 2013: GTA V first-day sales (SEC filing)", "url": "https://www.sec.gov/Archives/edgar/data/0000946581/000110465913070819/a13-20938_1ex99d1.htm"},
+    {"title": "Wikipedia: List of highest-grossing films", "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films"}
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "GTA 6 took in more money by the end of launch day than any film ever has at the box office. But there are two catches.",
+      "show": "Bigger than any film?",
+      "emoji": "🎮",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "Grand Theft Auto 6 launched on 19 November 2026 on PlayStation 5 and Xbox.",
+      "show": "Launched 19 Nov 2026",
+      "emoji": "📅",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "stat",
+      "say": "Its publisher, Take-Two, estimates 3.79 billion dollars in sales by the end of that first day.",
+      "show": "",
+      "emoji": "💰",
+      "statValue": "$3.79B",
+      "statLabel": "estimated day-one retail sales",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "That is about 35,000 crore rupees.",
+      "show": "About ₹35,000 crore",
+      "emoji": "🤯",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "Catch one. That total includes months of pre-orders. 32.5 million copies were sold before release.",
+      "show": "32.5 million sold before launch",
+      "emoji": "🛒",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "Catch two. It beats every film only before inflation. Adjusted for inflation, films like Gone with the Wind and Avatar still come out ahead.",
+      "show": "Not after inflation",
+      "emoji": "🎬",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "stat",
+      "say": "Still, it is the biggest launch day on record, by Take-Two's count. GTA 5 made over 800 million dollars on day one in 2013.",
+      "show": "",
+      "emoji": "⏪",
+      "statValue": "$800M+",
+      "statLabel": "GTA 5, day one, 2013",
+      "items": []
+    },
+    {
+      "layout": "outro",
+      "say": "Played it yet, or waiting for PC? Comment below, and follow for more.",
+      "show": "Played it yet?",
+      "emoji": "💬",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    }
+  ]
+}

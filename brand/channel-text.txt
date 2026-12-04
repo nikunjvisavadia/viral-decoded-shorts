@@ -1,0 +1,36 @@
+VIRAL DECODED - text to paste into YouTube Studio
+==================================================
+
+DESCRIPTION  (Customization > Profile > Description)
+--------------------------------------------------
+Viral Decoded explains what is trending and why, in under a minute.
+
+Every day we pick one thing India is watching, searching for or arguing about, such as a film trailer, a game, a gadget or a song, and decode it: what happened, why it blew up, and what is actually true.
+
+- One new Short every day at 7 PM IST
+- Every fact checked against original sources, listed in each description
+- No clickbait and no gossip
+
+Videos are researched and produced with the help of AI tools and fact-checked before publishing.
+
+Follow so you always know why it is viral.
+
+
+KEYWORDS  (Settings > Channel > Basic info > Keywords)
+--------------------------------------------------
+"viral decoded", "trending explained", "why is it trending", "trending india", "viral news explained", "shorts explained", "tech explained", "gaming news", "bollywood trending"
+
+
+OTHER SETTINGS
+--------------------------------------------------
+Country of residence:  India                      (Settings > Channel > Basic info)
+Audience:              No, not made for kids      (Settings > Channel > Advanced settings)
+
+
+IMAGES  (in this same folder)
+--------------------------------------------------
+profile-picture.png   800 x 800    Customization > Profile > Picture
+banner.jpg            2560 x 1440  Customization > Profile > Banner image
+
+If the channel name or tagline changes, edit config.json and run:
+    node bin/shorts.mjs brand

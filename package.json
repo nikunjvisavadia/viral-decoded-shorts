@@ -1,0 +1,31 @@
+{
+  "name": "trendshorts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Finds what is trending on YouTube, writes an original fact-checked Short about it, renders the video and uploads it after you approve.",
+  "type": "module",
+  "bin": {
+    "shorts": "bin/shorts.mjs"
+  },
+  "scripts": {
+    "shorts": "node bin/shorts.mjs",
+    "demo": "node bin/shorts.mjs demo",
+    "studio": "remotion studio video/index.jsx",
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.15.0",
+    "@remotion/bundler": "4.0.548",
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "kokoro-js": "^1.2.1",
+    "nodemailer": "^10.6.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.548"
+  }
+}

@@ -1,0 +1,98 @@
+# Made by "node bin/shorts.mjs schedule --github" from the slots in config.json.
+# Re-run that command after changing the slots.
+name: Shorts
+
+on:
+  # Automatic timings are off: run "node bin/shorts.mjs schedule --github" to turn them on.
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'slot = the Short for the next posting slot; now = make one and post it straight away; review = make one, do not post, keep the video to download'
+        type: choice
+        options: [slot, now, review]
+        default: slot
+
+permissions:
+  contents: write
+
+# One run at a time; a second trigger for the same slot waits, then finds it done.
+concurrency:
+  group: shorts
+  cancel-in-progress: false
+
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      YT_API_KEY: ${{ secrets.YT_API_KEY }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      GMAIL_USER: ${{ secrets.GMAIL_USER }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
+      RETRY_URL: ${{ github.server_url }}/${{ github.repository }}/actions/workflows/shorts.yml
+      ACTIONS_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci --no-fund --no-audit
+
+      - name: Reuse the voice model and render browser from earlier runs
+        uses: actions/cache@v4
+        with:
+          path: |
+            node_modules/@huggingface/transformers/.cache
+            node_modules/.remotion
+          key: trendshorts-models-${{ runner.os }}-v1
+
+      # The pipeline's memory (topics covered, slot results, episode notes) lives
+      # on the "state" branch, so runs never repeat a story or double-post.
+      - name: Load saved state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          url="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads "$url" state > /dev/null 2>&1; then
+            git clone --quiet --depth 1 --branch state "$url" data
+          else
+            mkdir -p data
+            git -C data init --quiet -b state
+            git -C data remote add origin "$url"
+          fi
+
+      - name: Make the Short
+        run: node bin/shorts.mjs ${{ github.event.inputs.mode == 'now' && 'run --now' || github.event.inputs.mode == 'review' && 'run --review' || 'slot' }}
+
+      - name: Keep the review video for 3 days
+        if: always() && github.event.inputs.mode == 'review'
+        uses: actions/upload-artifact@v4
+        with:
+          name: review-video
+          path: data/episodes/*/video.mp4
+          retention-days: 3
+          if-no-files-found: ignore
+
+      - name: Save state
+        if: always()
+        run: |
+          cd data
+          printf '%s\n' '*.mp4' '*.wav' '*.png' '*.jpg' 'assets/' 'stills/' 'youtube-token.json' '*.xml' > .gitignore
+          if [ -f shorts.log ]; then tail -n 4000 shorts.log > shorts.log.tmp && mv shorts.log.tmp shorts.log; fi
+          git add -A
+          if ! git diff --cached --quiet; then
+            git -c user.name="shorts-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit --quiet -m "state $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push --quiet origin HEAD:state
+          fi
