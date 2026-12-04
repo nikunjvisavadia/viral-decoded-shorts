@@ -1,0 +1,8 @@
+*.mp4
+*.wav
+*.png
+*.jpg
+assets/
+stills/
+youtube-token.json
+*.xml

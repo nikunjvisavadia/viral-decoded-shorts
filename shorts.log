@@ -1,0 +1,41 @@
+2026-12-04T10:10:20.234Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-04T10:10:20.235Z Collecting trends...
+2026-12-04T10:10:22.937Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 21
+2026-12-04T10:10:22.937Z   40 candidate topics kept, 26 filtered out as sensitive or already covered
+2026-12-04T10:11:22.430Z   Gemini gemini-4-hydrogen could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-04T10:12:55.080Z   topics picked by Gemini gemini-3.8-flash: EA and Marvel Announce Iron Man Video Game | Gukesh Battles Sindarov in World Chess Championship Game Eight | New Lonar Crater Bacteria Discovered to Clean Toxic Waste
+2026-12-04T10:12:55.080Z Topic: EA and Marvel Announce Iron Man Video Game
+2026-12-04T10:12:55.518Z   fact pack: 0 sources (0 full articles)
+2026-12-04T10:12:55.518Z   not used: not enough news coverage to fact-check it
+2026-12-04T10:12:55.518Z Topic: Gukesh Battles Sindarov in World Chess Championship Game Eight
+2026-12-04T10:13:11.456Z   fact pack: 7 sources (1 full articles, plus Wikipedia)
+2026-12-04T10:15:03.956Z   script by Gemini gemini-3.8-flash: 124 words
+2026-12-04T10:16:04.861Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-04T10:16:04.862Z AI usage: Gemini gemini-3.8-flash: 2 requests, 5,160 tokens in, 908 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 2,288 tokens in, 5,489 out (all free tiers, $0)
+2026-12-04T10:16:04.863Z Script saved: 20261204-gukesh-battles-sindarov-in-world-chess-champions (124 words, written by Gemini gemini-3.8-flash, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-04T10:16:04.863Z Recording the narration for 20261204-gukesh-battles-sindarov-in-world-chess-champions...
+2026-12-04T10:16:04.962Z   loading voice model onnx-community/Kokoro-82M-v1.0-ONNX (downloads about 90 MB the first time)...
+2026-12-04T10:16:08.722Z   scene 1/7: 5.1s
+2026-12-04T10:16:11.843Z   scene 2/7: 6.7s
+2026-12-04T10:16:14.612Z   scene 3/7: 6.2s
+2026-12-04T10:16:17.612Z   scene 4/7: 6.8s
+2026-12-04T10:16:20.409Z   scene 5/7: 6.4s
+2026-12-04T10:16:23.215Z   scene 6/7: 6.2s
+2026-12-04T10:16:26.281Z   scene 7/7: 6.7s
+2026-12-04T10:16:26.302Z Rendering the video for 20261204-gukesh-battles-sindarov-in-world-chess-champions...
+2026-12-04T10:16:26.435Z   bundling the video project...
+2026-12-04T10:16:36.493Z   rendering 1392 frames (46.4s)...
+2026-12-04T10:16:36.733Z   0%
+2026-12-04T10:16:45.284Z   10%
+2026-12-04T10:16:52.658Z   20%
+2026-12-04T10:16:59.670Z   30%
+2026-12-04T10:17:06.391Z   40%
+2026-12-04T10:17:13.195Z   50%
+2026-12-04T10:17:20.317Z   60%
+2026-12-04T10:17:27.034Z   70%
+2026-12-04T10:17:33.739Z   80%
+2026-12-04T10:17:40.561Z   90%
+2026-12-04T10:17:44.152Z   100%
+2026-12-04T10:17:44.729Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261204-gukesh-battles-sindarov-in-world-chess-champions/video.mp4
+2026-12-04T10:17:44.730Z 
+Ready for review: run "shorts review", or "shorts approve 20261204-gukesh-battles-sindarov-in-world-chess-champions".

@@ -1,0 +1,179 @@
+{
+  "id": "20261204-gukesh-battles-sindarov-in-world-chess-champions",
+  "createdAt": "2026-12-04T10:10:20.234Z",
+  "status": "rendered",
+  "topic": "Gukesh Battles Sindarov in World Chess Championship Game Eight",
+  "category": "Sports",
+  "title": "Why Gukesh Gambled in Game Eight Against Sindarov",
+  "summary": "Defending champion D Gukesh tried a surprise English opening in Game 8 of the World Chess Championship against Javokhir Sindarov. An early miscalculation led to another draw, leaving Gukesh two points behind with six games remaining. Here is what happened in Geneva.",
+  "description": "Defending champion D Gukesh tried a surprise English opening in Game 8 of the World Chess Championship against Javokhir Sindarov. An early miscalculation led to another draw, leaving Gukesh two points behind with six games remaining. Here is what happened in Geneva.\n\nSources:\nThe Pioneer on MSN: https://www.msn.com/en-in/news/other/world-chess-championship-game-8-between-gukesh-and-sindarov-ends-in-a-draw/ar-AA2iQ3Dw\nOutlook India: https://www.outlookindia.com/sports/others/world-chess-championship-2026-game-8-d-gukesh-javokhir-sindarov-draw-score\nIndia Today: https://www.indiatoday.in/sports/other-sports/story/d-gukesh-vs-javokhir-sindarov-game-8-draw-world-chess-championship-3053468-2026-12-04\nSportstar: https://sportstar.thehindu.com/chess/gukesh-sindarov-world-chess-championship-game-8-today-live-board-score-moves-updates/article71772739.ece\nWikipedia: https://en.wikipedia.org/wiki/World_Chess_Championship_2026",
+  "tags": [
+    "Gukesh",
+    "Sindarov",
+    "World Chess Championship",
+    "Chess Game 8",
+    "English Opening",
+    "FIDE World Championship",
+    "Chess Highlights"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S7"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Why did defending champion D Gukesh gamble with an unusual opening in game eight?",
+      "show": "Risky Opening Gamble",
+      "emoji": "♟️",
+      "visual": "chess board",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "Playing with the white pieces in Geneva, Gukesh opened with the English Opening to surprise Javokhir Sindarov.",
+      "show": "Surprise Strategy",
+      "emoji": "⚔️",
+      "visual": "chess pieces",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "Gukesh wanted to fight for a win and fianchetto both bishops, aiming to create sharp winning chances.",
+      "show": "Double Bishop Plan",
+      "emoji": "🎯",
+      "visual": "person thinking",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "But Gukesh admitted he miscalculated early, damaging his own pawn structure and leaving him with nothing to attack.",
+      "show": "Costly Miscalculation",
+      "emoji": "⚠️",
+      "visual": "ticking clock",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "stat",
+      "say": "The game drifted into an easy draw, keeping Sindarov ahead by five to three with two wins and six draws.",
+      "show": "Challenger In Control",
+      "emoji": "📊",
+      "visual": "score board",
+      "statValue": "5.0-3.0",
+      "statLabel": "Sindarov leads the title match",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "Gukesh is still searching for his first victory, and now sits two points behind with only six games left.",
+      "show": "Six Games Left",
+      "emoji": "⏳",
+      "visual": "hourglass sand",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "outro",
+      "say": "Can Gukesh stage an incredible comeback to defend his crown? Tell us below, and follow for more chess updates.",
+      "show": "Can Gukesh Recover?",
+      "emoji": "👑",
+      "visual": "trophy spotlight",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    }
+  ],
+  "angle": "Why did Gukesh choose an unexpected English opening against Sindarov in game eight?",
+  "whyNow": "Millions of fans tuned in to watch D Gukesh test Javokhir Sindarov with 1.c4 in the eighth game of the World Championship match.",
+  "writtenBy": "Gemini gemini-3.8-flash",
+  "research": {
+    "query": "Gukesh vs Sindarov World Championship Game 8",
+    "trend": {
+      "title": "Gukesh vs Sindarov | Game 8 | Salesforce FIDE World Championship 2026",
+      "kind": "youtube",
+      "detail": "YouTube most-popular chart, Sports, 1,28,724 views/hour"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "World Chess Championship: Game 8 between Gukesh and Sindarov ends in a draw",
+        "publisher": "The Pioneer on MSN",
+        "date": "2026-12-03T23:11:00.000Z",
+        "url": "https://www.msn.com/en-in/news/other/world-chess-championship-game-8-between-gukesh-and-sindarov-ends-in-a-draw/ar-AA2iQ3Dw"
+      },
+      {
+        "id": "S2",
+        "title": "Javokhir Sindarov Tightens Grip On World Chess Championship As D Gukesh Draws Eighth Game",
+        "publisher": "Outlook India",
+        "date": "2026-12-03T15:58:00.000Z",
+        "url": "https://www.outlookindia.com/sports/others/world-chess-championship-2026-game-8-d-gukesh-javokhir-sindarov-draw-score"
+      },
+      {
+        "id": "S3",
+        "title": "Gukesh feels the heat in World Championship title defence: Shouldn't be wasting games",
+        "publisher": "India Today",
+        "date": "2026-12-03T10:37:00.000Z",
+        "url": "https://www.indiatoday.in/sports/other-sports/story/d-gukesh-vs-javokhir-sindarov-game-8-draw-world-chess-championship-3053468-2026-12-04"
+      },
+      {
+        "id": "S4",
+        "title": "World Chess Championship 2026 Highlights: Gukesh draws Game 8 against Sindarov, remains two points adrift with six games left",
+        "publisher": "Sportstar",
+        "date": "2026-12-03T10:26:00.000Z",
+        "url": "https://sportstar.thehindu.com/chess/gukesh-sindarov-world-chess-championship-game-8-today-live-board-score-moves-updates/article71772739.ece"
+      },
+      {
+        "id": "S5",
+        "title": "Gukesh vs Sindarov Highlights, World Chess Championship 2026, Game 8: Another draw as Sindarov keeps a two-point lead against Gukesh",
+        "publisher": "The Times of India",
+        "date": "2026-12-03T09:28:00.000Z",
+        "url": "https://timesofindia.indiatimes.com/sports/chess/gukesh-vs-sindarov-world-chess-championship-2026-live-updates-d-gukesh-javokhir-sindarov-game-8-live-score-geneva-switzerland/liveblog/136416834.cms"
+      },
+      {
+        "id": "S6",
+        "title": "Gukesh's Comeback Hopes Take Another Hit As Sindarov Secures Game 8 Draw",
+        "publisher": "Times Now",
+        "date": "2026-12-03T09:07:00.000Z",
+        "url": "https://www.timesnownews.com/sports/chess/gukeshs-comeback-hopes-take-another-hit-as-sindarov-secures-game-8-draw-article-156607280"
+      },
+      {
+        "id": "S7",
+        "title": "World Chess Championship 2026 (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-04T10:17:44.729Z",
+  "voice": {
+    "engine": "kokoro",
+    "speed": 1,
+    "seconds": 46.37
+  },
+  "music": null,
+  "credits": [],
+  "video": {
+    "seconds": 46.4
+  }
+}
