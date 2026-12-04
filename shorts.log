@@ -40,3 +40,54 @@
 2026-12-04T10:17:44.730Z 
 Ready for review: run "shorts review", or "shorts approve 20261204-gukesh-battles-sindarov-in-world-chess-champions".
 2026-12-04T13:22:12.031Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-04T14:00:40.101Z 
+=== Slot Fri, 4 Dec, 09:00 pm ===
+2026-12-04T14:00:40.101Z --- attempt 1 of 4
+2026-12-04T14:00:40.264Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-04T14:00:40.264Z Collecting trends...
+2026-12-04T14:01:44.959Z   trend sources: Google Trends: 10, source 2 failed: HTTP 503, source 3 failed: HTTP 503, source 4 failed: HTTP 503, source 5 failed: HTTP 503, source 6 failed: HTTP 503, Wikipedia most-read: 25, YouTube: 21
+2026-12-04T14:01:44.959Z   40 candidate topics kept, 12 filtered out as sensitive or already covered
+2026-12-04T14:02:32.580Z   topics picked by Gemini gemini-4-hydrogen: Apple Reveals 2026 App Store Award Winners | Panchayat Web Series Trends Across India | East Bengal Faces Punjab FC in ISL
+2026-12-04T14:02:32.580Z Topic: Apple Reveals 2026 App Store Award Winners
+2026-12-04T14:02:33.507Z   fact pack: 7 sources (0 full articles, plus Wikipedia)
+2026-12-04T14:02:33.507Z   too little news for "Apple 2026 App Store Awards winners"
+2026-12-04T14:02:34.245Z   fact pack: 7 sources (0 full articles, plus Wikipedia)
+2026-12-04T14:02:34.245Z   too little news for "Apple Reveals 2026 App Store Award Winners"
+2026-12-04T14:02:35.155Z   fact pack: 7 sources (0 full articles, plus Wikipedia)
+2026-12-04T14:02:35.155Z   too little news for "game of the year"
+2026-12-04T14:02:35.155Z   not used: not enough news coverage to fact-check it
+2026-12-04T14:02:35.155Z Topic: Panchayat Web Series Trends Across India
+2026-12-04T14:02:35.810Z   fact pack: 7 sources (0 full articles, plus Wikipedia)
+2026-12-04T14:03:19.822Z   script by Gemini gemini-4-hydrogen: 131 words
+2026-12-04T14:03:49.393Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 problem(s)
+2026-12-04T14:03:49.393Z   rewriting to fix them...
+2026-12-04T14:05:23.003Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-04T14:05:23.004Z AI usage: Gemini gemini-4-hydrogen: 3 requests, 8,319 tokens in, 2,180 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 2 requests, 3,619 tokens in, 6,547 out (all free tiers, $0)
+2026-12-04T14:05:23.005Z Script saved: 20261204-panchayat-web-series-trends-across-india (130 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-04T14:05:23.006Z Recording the narration for 20261204-panchayat-web-series-trends-across-india...
+2026-12-04T14:05:23.126Z   loading voice model onnx-community/Kokoro-82M-v1.0-ONNX (downloads about 90 MB the first time)...
+2026-12-04T14:05:26.784Z   scene 1/7: 4.3s
+2026-12-04T14:05:31.927Z   scene 2/7: 7.6s
+2026-12-04T14:05:36.726Z   scene 3/7: 7.4s
+2026-12-04T14:05:40.768Z   scene 4/7: 6.1s
+2026-12-04T14:05:46.361Z   scene 5/7: 8.5s
+2026-12-04T14:05:50.487Z   scene 6/7: 6.2s
+2026-12-04T14:05:54.472Z   scene 7/7: 6.0s
+2026-12-04T14:05:54.504Z Rendering the video for 20261204-panchayat-web-series-trends-across-india...
+2026-12-04T14:05:54.644Z   bundling the video project...
+2026-12-04T14:06:07.341Z   rendering 1449 frames (48.3s)...
+2026-12-04T14:06:07.459Z   0%
+2026-12-04T14:06:15.939Z   10%
+2026-12-04T14:06:25.568Z   20%
+2026-12-04T14:06:34.134Z   30%
+2026-12-04T14:06:41.964Z   40%
+2026-12-04T14:06:49.878Z   50%
+2026-12-04T14:06:58.106Z   60%
+2026-12-04T14:07:06.165Z   70%
+2026-12-04T14:07:14.290Z   80%
+2026-12-04T14:07:22.458Z   90%
+2026-12-04T14:07:26.849Z   100%
+2026-12-04T14:07:27.354Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261204-panchayat-web-series-trends-across-india/video.mp4
+2026-12-04T14:07:27.358Z Uploading 20261204-panchayat-web-series-trends-across-india: "Why Panchayat Season 5 is trending and what comes next"
+2026-12-04T14:07:28.576Z   uploading 14.4 MB...
+2026-12-04T14:07:29.474Z   done: https://youtube.com/shorts/8req_OEiIKA (goes public Fri, 4 Dec, 09:00 pm) on channel "Viral Decoded"
