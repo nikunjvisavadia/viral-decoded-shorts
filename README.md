@@ -90,6 +90,19 @@ GitHub runs `.github/workflows/shorts.yml` twice before each slot (the second ru
 
 To post one now from your phone: open the repository's **Actions → Shorts → Run workflow**, choose `now`.
 
+### Reliable timing with cron-job.org (free)
+
+GitHub's own scheduler can start runs late or skip them, especially for new repositories. A free outside timer that starts the workflow at exact times fixes that; GitHub's schedule stays as a backup, and the per-slot records stop a slot being posted twice.
+
+1. **GitHub token that can only start this workflow:** <https://github.com/settings/personal-access-tokens/new>. Name it `viral-decoded timer`, choose the longest expiration offered, **Only select repositories →** `viral-decoded-shorts`, then **Repository permissions → Actions: Read and write**. Generate it and copy it (it starts with `github_pat_`).
+2. **Timer:** create a free account at <https://cron-job.org> and add a cron job:
+   - URL: `https://api.github.com/repos/<your-user>/viral-decoded-shorts/actions/workflows/shorts.yml/dispatches`
+   - Schedule: every day at 07:57, 11:57, 16:57 and 19:57, time zone **Asia/Kolkata** (one hour before each slot; change these if you change the slots)
+   - Advanced → Request method: **POST**
+   - Headers: `Authorization: Bearer <your token>`, `Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28`, `Content-Type: application/json`
+   - Request body: `{"ref":"main","inputs":{"mode":"slot"}}`
+3. Use **Test run**: a response of **204** means GitHub accepted it, and a new run appears under **Actions**.
+
 Things to know: GitHub's terms say its free runners are for building and testing the repository's own software, so a daily video job is a grey area; scheduled runs can start some minutes late at busy times (the one-hour head start absorbs that); GitHub pauses scheduled workflows in repositories with no activity for 60 days and emails you first (one click re-enables them); `music/` is not uploaded, because those tracks are licensed to you and not for a public repository.
 
 ## Daily use
