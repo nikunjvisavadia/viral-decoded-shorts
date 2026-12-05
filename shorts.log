@@ -100,3 +100,56 @@ Ready for review: run "shorts review", or "shorts approve 20261204-gukesh-battle
 2026-12-04T22:13:18.868Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-04T23:00:35.091Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-04T23:57:22.630Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-05T02:00:38.022Z 
+=== Slot Sat, 5 Dec, 09:00 am ===
+2026-12-05T02:00:38.023Z --- attempt 1 of 4
+2026-12-05T02:00:38.237Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-05T02:00:38.237Z Collecting trends...
+2026-12-05T02:00:40.419Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 21
+2026-12-05T02:00:40.419Z   40 candidate topics kept, 22 filtered out as sensitive or already covered
+2026-12-05T02:01:06.558Z   topics picked by Gemini gemini-4-hydrogen: Ramayana Film Enters 1900 Crore Club Worldwide | Geminid Meteor Shower 2026 Begins This Week | India Announces White-Ball Squads for Sri Lanka
+2026-12-05T02:01:06.558Z Topic: Ramayana Film Enters 1900 Crore Club Worldwide
+2026-12-05T02:01:13.718Z   fact pack: 7 sources (2 full articles, plus Wikipedia)
+2026-12-05T02:02:21.930Z   script by Gemini gemini-4-hydrogen: 138 words
+2026-12-05T02:02:58.700Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: 2 problem(s)
+2026-12-05T02:02:58.701Z   rewriting to fix them...
+2026-12-05T02:07:00.972Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: 2 problem(s)
+2026-12-05T02:07:00.972Z   rewriting to fix them...
+2026-12-05T02:08:12.077Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-05T02:08:12.078Z AI usage: Gemini gemini-4-hydrogen: 4 requests, 16,217 tokens in, 2,873 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 3 requests, 9,940 tokens in, 18,807 out (all free tiers, $0)
+2026-12-05T02:08:12.079Z Script saved: 20261205-ramayana-film-enters-1900-crore-club-worldwide (140 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-05T02:08:12.079Z Recording the narration for 20261205-ramayana-film-enters-1900-crore-club-worldwide...
+2026-12-05T02:08:12.235Z   loading voice model onnx-community/Kokoro-82M-v1.0-ONNX (downloads about 90 MB the first time)...
+2026-12-05T02:08:24.029Z   scene 1/7: 9.1s
+2026-12-05T02:08:30.852Z   scene 2/7: 5.5s
+2026-12-05T02:08:41.377Z   scene 3/7: 9.6s
+2026-12-05T02:08:51.162Z   scene 4/7: 8.9s
+2026-12-05T02:08:59.058Z   scene 5/7: 6.9s
+2026-12-05T02:09:08.444Z   scene 6/7: 8.4s
+2026-12-05T02:09:17.476Z   scene 7/7: 7.5s
+2026-12-05T02:09:17.478Z   58.2s is over the 58s limit; speaking again at 1.02x
+2026-12-05T02:09:27.422Z   scene 1/7: 9.0s
+2026-12-05T02:09:34.003Z   scene 2/7: 5.5s
+2026-12-05T02:09:44.243Z   scene 3/7: 9.4s
+2026-12-05T02:09:53.851Z   scene 4/7: 8.7s
+2026-12-05T02:10:01.711Z   scene 5/7: 6.8s
+2026-12-05T02:10:11.014Z   scene 6/7: 8.3s
+2026-12-05T02:10:19.953Z   scene 7/7: 7.5s
+2026-12-05T02:10:20.018Z Rendering the video for 20261205-ramayana-film-enters-1900-crore-club-worldwide...
+2026-12-05T02:10:20.246Z   bundling the video project...
+2026-12-05T02:10:33.492Z   rendering 1723 frames (57.4s)...
+2026-12-05T02:10:33.736Z   0%
+2026-12-05T02:10:52.002Z   10%
+2026-12-05T02:11:08.328Z   20%
+2026-12-05T02:11:24.058Z   30%
+2026-12-05T02:11:39.272Z   40%
+2026-12-05T02:11:54.336Z   50%
+2026-12-05T02:12:09.089Z   60%
+2026-12-05T02:12:25.112Z   70%
+2026-12-05T02:12:40.628Z   80%
+2026-12-05T02:12:56.170Z   90%
+2026-12-05T02:13:04.451Z   100%
+2026-12-05T02:13:05.228Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261205-ramayana-film-enters-1900-crore-club-worldwide/video.mp4
+2026-12-05T02:13:05.235Z Uploading 20261205-ramayana-film-enters-1900-crore-club-worldwide: "How Ramayana hit 1900 crore in its first run"
+2026-12-05T02:13:06.736Z   uploading 16.9 MB...
+2026-12-05T02:13:08.024Z   done: https://youtube.com/shorts/hCX2N9kPmv8 (goes public Sat, 5 Dec, 09:00 am) on channel "Viral Decoded"

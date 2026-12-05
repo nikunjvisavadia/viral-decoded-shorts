@@ -1,0 +1,195 @@
+{
+  "id": "20261205-ramayana-film-enters-1900-crore-club-worldwide",
+  "createdAt": "2026-12-05T02:00:38.236Z",
+  "status": "published",
+  "topic": "Ramayana Film Enters 1900 Crore Club Worldwide",
+  "category": "Film & Animation",
+  "title": "How Ramayana hit 1900 crore in its first run",
+  "summary": "Ramayana has become the first Indian film to cross 1900 crore rupees worldwide during its initial theatrical run. Here is how the Ranbir Kapoor and Yash starrer achieved this historic box office milestone in just 29 days, and what stands between it and Dangal's all-time record.",
+  "description": "Ramayana has become the first Indian film to cross 1900 crore rupees worldwide during its initial theatrical run. Here is how the Ranbir Kapoor and Yash starrer achieved this historic box office milestone in just 29 days, and what stands between it and Dangal's all-time record.\n\nSources:\n123telugu: https://www.123telugu.com/mnews/ramayana-closing-in-on-the-rs-1900-crore-mark-prp.html\nZoom TV: https://www.zoomtventertainment.com/bollywood/ramayana-box-office-1900-crore-milestone-article-156612786\nWikipedia: https://en.wikipedia.org/wiki/1000_Crore_Club",
+  "tags": [
+    "Ramayana",
+    "Ramayana box office",
+    "1900 crore club",
+    "Ranbir Kapoor",
+    "Yash",
+    "Indian cinema records",
+    "Dangal box office",
+    "Bollywood box office"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S7"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Ramayana is the first Indian film to cross 1900 crore rupees in its initial theatrical run, while Dangal reached it later via China.",
+      "show": "A Historic Record",
+      "emoji": "🎬",
+      "visual": "cinema theater audience",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "stat",
+      "say": "Even in its fourth week alone, the film earned 100.67 crore rupees worldwide.",
+      "show": "Strong Fourth Week",
+      "emoji": "💰",
+      "visual": "movie screen crowd",
+      "statValue": "₹100.67Cr",
+      "statLabel": "Fourth week worldwide",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "While Dangal also crossed 1900 crore, it needed a second release phase in China to get there. Ramayana did it in its very first theatrical run.",
+      "show": "First Run Milestone",
+      "emoji": "🏆",
+      "visual": "golden trophy spotlight",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "list",
+      "say": "Starring Ranbir Kapoor, Yash, and Sai Pallavi, the film had doubts before Diwali. Instead, it hit 1000 crore in just 8 days.",
+      "show": "Star Power Delivered",
+      "emoji": "⭐",
+      "visual": "red carpet lights",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Ranbir Kapoor",
+        "Yash",
+        "Sai Pallavi"
+      ]
+    },
+    {
+      "layout": "point",
+      "say": "Even as newer releases like Maatrubhumi and Eetha struggled, audiences kept filling theatres for Ramayana.",
+      "show": "Unstoppable Theatre Run",
+      "emoji": "🍿",
+      "visual": "popcorn cinema seats",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "stat",
+      "say": "Directed by Nitesh Tiwari, it is now India's second biggest hit ever, sitting around 166 crore rupees behind Dangal.",
+      "show": "Chasing Number One",
+      "emoji": "📈",
+      "visual": "rising chart arrow",
+      "statValue": "2nd",
+      "statLabel": "Biggest Indian film ever",
+      "items": []
+    },
+    {
+      "layout": "outro",
+      "say": "With Avengers Doomsday arriving in two weeks, can Ramayana beat Dangal before then? Tell us in the comments and follow for more!",
+      "show": "Will It Beat Dangal?",
+      "emoji": "👇",
+      "visual": "movie tickets popcorn",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    }
+  ],
+  "angle": "How did Ramayana become the first Indian film to cross 1900 crore in its first release phase?",
+  "whyNow": "The 2026 film is trending on both Google News and Wikipedia in India after hitting a historic worldwide box office milestone on Day 29.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Ramayana 1900 crore box office",
+    "trend": {
+      "title": "Ramayana Worldwide Box Office Day 29: Makes History As First Indian Film To Enter 1900 Crore Club In Its First Phase Of Release!",
+      "kind": "news:entertainment",
+      "detail": "entertainment news, IMDb, 16h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Ramayana closing in on the Rs. 1,900 crore mark",
+        "publisher": "123telugu",
+        "date": "2026-12-04T17:30:00.000Z",
+        "url": "https://www.123telugu.com/mnews/ramayana-closing-in-on-the-rs-1900-crore-mark-prp.html"
+      },
+      {
+        "id": "S2",
+        "title": "Ramayana Becomes First Indian Film to Hit 1900 Crore Milestone in Initial Theatrical Run",
+        "publisher": "Zoom TV",
+        "date": "2026-12-04T05:30:00.000Z",
+        "url": "https://www.zoomtventertainment.com/bollywood/ramayana-box-office-1900-crore-milestone-article-156612786"
+      },
+      {
+        "id": "S3",
+        "title": "Ramayana box office collection Day 29: Ranbir Kapoor’s epic slows down as Maatrubhumi, Eetha hit theatres",
+        "publisher": "News9 Live on MSN",
+        "date": "2026-12-04T04:16:00.000Z",
+        "url": "https://www.msn.com/en-in/news/other/ramayana-box-office-collection-day-29-ranbir-kapoor-s-epic-slows-down-as-maatrubhumi-eetha-hit-theatres/ar-AA2iQxi5"
+      },
+      {
+        "id": "S4",
+        "title": "Ramayana finished its fourth week at the worldwide box office on a smashing note, crossing the 1900 crore milestone.",
+        "publisher": "Koimoi",
+        "date": "2026-12-04T02:08:00.000Z",
+        "url": "https://www.koimoi.com/box-office/ramayana-worldwide-box-office-day-29-makes-history-as-first-indian-film-to-enter-1900-crore-club-in-its-first-phase-of-release/"
+      },
+      {
+        "id": "S5",
+        "title": "Avengers: Doomsday Advance Booking Vs Ramayana Day 29 Worldwide Collection: Who Is Leading The Box Office Race?",
+        "publisher": "NewsX",
+        "date": "2026-12-03T21:18:00.000Z",
+        "url": "https://www.newsx.com/entertainment/avengers-doomsday-advance-booking-vs-ramayana-day-29-worldwide-collection-who-is-leading-the-box-office-race-296892/"
+      },
+      {
+        "id": "S6",
+        "title": "Ramayana box office Day 29: Rs 1,881 crore worldwide; Dangal still Rs 188 crore away",
+        "publisher": "India Today",
+        "date": "2026-12-03T20:48:00.000Z",
+        "url": "https://www.indiatoday.in/movies/bollywood/story/ramayana-box-office-collection-day-29-detailed-report-rs-1881-crore-worldwide-rs-188-crore-behind-dangal-3053577-2026-12-04"
+      },
+      {
+        "id": "S7",
+        "title": "1000 Crore Club (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/1000_Crore_Club"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-05T02:13:08.023Z",
+  "voice": {
+    "engine": "kokoro",
+    "speed": 1.02,
+    "seconds": 57.4
+  },
+  "music": null,
+  "credits": [],
+  "video": {
+    "seconds": 57.43
+  },
+  "reviewedAt": "2026-12-05T02:13:05.229Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "hCX2N9kPmv8",
+    "url": "https://youtube.com/shorts/hCX2N9kPmv8",
+    "privacy": "private",
+    "publishAt": "2026-12-05T03:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-05",
+    "uploadedAt": "2026-12-05T02:13:08.023Z"
+  }
+}
