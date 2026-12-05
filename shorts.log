@@ -155,3 +155,44 @@ Ready for review: run "shorts review", or "shorts approve 20261204-gukesh-battle
 2026-12-05T02:13:08.024Z   done: https://youtube.com/shorts/hCX2N9kPmv8 (goes public Sat, 5 Dec, 09:00 am) on channel "Viral Decoded"
 2026-12-05T02:57:21.186Z Slot Sat, 5 Dec, 09:00 am: this slot is already published.
 2026-12-05T10:56:06.306Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-05T11:14:42.547Z 
+=== Slot Sat, 5 Dec, 06:00 pm ===
+2026-12-05T11:14:42.547Z --- attempt 1 of 4
+2026-12-05T11:14:42.688Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-05T11:14:42.689Z Collecting trends...
+2026-12-05T11:14:44.888Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-05T11:14:44.888Z   40 candidate topics kept, 23 filtered out as sensitive or already covered
+2026-12-05T11:15:56.088Z   topics picked by Gemini gemini-4-hydrogen: India ODI Squad Drops Sanju Samson and Axar Patel | Motorola Explains World Brightest Smartphone Display Tech | Minecraft Deep Freeze Update Releases This Month
+2026-12-05T11:15:56.088Z Topic: India ODI Squad Drops Sanju Samson and Axar Patel
+2026-12-05T11:16:08.556Z   fact pack: 7 sources (2 full articles, plus Wikipedia)
+2026-12-05T11:16:31.219Z   script by Gemini gemini-4-hydrogen: 120 words
+2026-12-05T11:18:16.389Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-05T11:18:16.390Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 7,220 tokens in, 1,182 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 3,123 tokens in, 3,504 out (all free tiers, $0)
+2026-12-05T11:18:16.391Z Script saved: 20261205-india-odi-squad-drops-sanju-samson-and-axar-pate (120 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-05T11:18:16.392Z Recording the narration for 20261205-india-odi-squad-drops-sanju-samson-and-axar-pate...
+2026-12-05T11:18:16.522Z   loading voice model onnx-community/Kokoro-82M-v1.0-ONNX (downloads about 90 MB the first time)...
+2026-12-05T11:18:21.560Z   scene 1/7: 5.2s
+2026-12-05T11:18:27.487Z   scene 2/7: 7.3s
+2026-12-05T11:18:33.238Z   scene 3/7: 7.2s
+2026-12-05T11:18:37.856Z   scene 4/7: 5.5s
+2026-12-05T11:18:44.470Z   scene 5/7: 8.5s
+2026-12-05T11:18:49.834Z   scene 6/7: 6.7s
+2026-12-05T11:18:54.820Z   scene 7/7: 6.0s
+2026-12-05T11:18:54.866Z Rendering the video for 20261205-india-odi-squad-drops-sanju-samson-and-axar-pate...
+2026-12-05T11:18:55.042Z   bundling the video project...
+2026-12-05T11:19:05.345Z   rendering 1458 frames (48.6s)...
+2026-12-05T11:19:05.523Z   0%
+2026-12-05T11:19:17.091Z   10%
+2026-12-05T11:19:28.282Z   20%
+2026-12-05T11:19:38.205Z   30%
+2026-12-05T11:19:48.168Z   40%
+2026-12-05T11:19:57.916Z   50%
+2026-12-05T11:20:07.914Z   60%
+2026-12-05T11:20:17.497Z   70%
+2026-12-05T11:20:27.371Z   80%
+2026-12-05T11:20:37.529Z   90%
+2026-12-05T11:20:42.734Z   100%
+2026-12-05T11:20:43.349Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261205-india-odi-squad-drops-sanju-samson-and-axar-pate/video.mp4
+2026-12-05T11:20:43.353Z Uploading 20261205-india-odi-squad-drops-sanju-samson-and-axar-pate: "Why India dropped Sanju Samson and Axar Patel for Sri Lanka"
+2026-12-05T11:20:45.116Z   uploading 14.4 MB...
+2026-12-05T11:20:46.381Z   done: https://youtube.com/shorts/weQBQ0Roltg (goes public Sat, 5 Dec, 06:00 pm) on channel "Viral Decoded"

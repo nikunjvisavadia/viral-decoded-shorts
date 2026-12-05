@@ -1,0 +1,196 @@
+{
+  "id": "20261205-india-odi-squad-drops-sanju-samson-and-axar-pate",
+  "createdAt": "2026-12-05T11:14:42.688Z",
+  "status": "published",
+  "topic": "India ODI Squad Drops Sanju Samson and Axar Patel",
+  "category": "Sports",
+  "title": "Why India dropped Sanju Samson and Axar Patel for Sri Lanka",
+  "summary": "India's selectors made bold calls ahead of the Sri Lanka series, dropping T20 World Cup hero Sanju Samson from the T20 squad and leaving Axar Patel out of the ODI team. Here is why Ravindra Jadeja and Jasprit Bumrah returned, and why fans are debating the move.",
+  "description": "India's selectors made bold calls ahead of the Sri Lanka series, dropping T20 World Cup hero Sanju Samson from the T20 squad and leaving Axar Patel out of the ODI team. Here is why Ravindra Jadeja and Jasprit Bumrah returned, and why fans are debating the move.\n\nSources:\nDT Next: https://www.dtnext.in/news/sports/samson-dropped-from-t20-squad-bumrah-jadeja-return-to-odis-for-sri-lanka-series\nIndia.com on MSN: https://www.msn.com/en-in/news/other/from-axar-patel-to-tilak-varma-7-players-left-out-of-odi-squad-as-india-name-team-for-sl-series-full-list/ar-AA2iU6d1\nThe Times of India: https://timesofindia.indiatimes.com/sports/cricket/news/totally-a-regressive-step-ex-cricketer-questions-indias-decision-to-recall-ravindra-jadeja/articleshow/136474608.cms\nWikipedia: https://en.wikipedia.org/wiki/Sanju_Samson",
+  "tags": [
+    "India vs Sri Lanka",
+    "Sanju Samson",
+    "Axar Patel",
+    "Ravindra Jadeja",
+    "India cricket squad",
+    "Jasprit Bumrah",
+    "Indian cricket news",
+    "Cricket Shorts"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S7"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "India just dropped their World Cup hero and Axar Patel before facing Sri Lanka.",
+      "show": "Big India Squad Shock",
+      "emoji": "🏏",
+      "visual": "cricket stadium",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "Sanju Samson was Player of the Tournament at the 2026 T 20 World Cup, yet missed the T 20 squad.",
+      "show": "Samson Left Out",
+      "emoji": "😮",
+      "visual": "cricket bat ball",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "stat",
+      "say": "Samson managed a top score of 47 across 9 Syed Mushtaq Ali innings, plus low scores in New Zealand.",
+      "show": "Inconsistent Recent Form",
+      "emoji": "📉",
+      "visual": "scoreboard stadium",
+      "statValue": "47",
+      "statLabel": "Samson top score in 9 innings",
+      "items": []
+    },
+    {
+      "layout": "list",
+      "say": "With Abhishek Sharma, Vaibhav Sooryavanshi, and Prabhsimran Singh picked, selectors moved on.",
+      "show": "Fresh Batting Options",
+      "emoji": "🔥",
+      "visual": "cricket players",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Abhishek Sharma",
+        "Vaibhav Sooryavanshi",
+        "Prabhsimran Singh"
+      ]
+    },
+    {
+      "layout": "point",
+      "say": "In one day cricket, 7 players from New Zealand were dropped, including Axar Patel, as Ravindra Jadeja and Jasprit Bumrah returned.",
+      "show": "Jadeja Replaces Axar",
+      "emoji": "🔄",
+      "visual": "cricket bowling",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "stat",
+      "say": "Former cricketer Dodda Ganesh called recalling Jadeja regressive, after Axar took 6 wickets in New Zealand.",
+      "show": "Selection Sparks Debate",
+      "emoji": "💬",
+      "visual": "cricket crowd",
+      "statValue": "6",
+      "statLabel": "Axar wickets in New Zealand",
+      "items": []
+    },
+    {
+      "layout": "outro",
+      "say": "With the one day World Cup under 12 months away, was dropping Axar right? Comment below and follow.",
+      "show": "Right Call Or Mistake?",
+      "emoji": "🤔",
+      "visual": "cricket pitch",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    }
+  ],
+  "angle": "Why did India's selectors drop Sanju Samson and pick Ravindra Jadeja over Axar Patel for the ODI squad?",
+  "whyNow": "Cricinfo published an analysis today questioning India's latest ODI selection calls.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "India ODI squad Samson Jadeja Axar",
+    "trend": {
+      "title": "India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?",
+      "kind": "news:sports",
+      "detail": "sports news, Cricinfo, 6h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Samson dropped from T20 squad; Bumrah, Jadeja return to ODIs for Sri Lanka series",
+        "publisher": "DT Next",
+        "date": "2026-12-05T00:45:00.000Z",
+        "url": "https://www.dtnext.in/news/sports/samson-dropped-from-t20-squad-bumrah-jadeja-return-to-odis-for-sri-lanka-series"
+      },
+      {
+        "id": "S2",
+        "title": "From Axar Patel to Tilak Varma: 7 players left out of ODI squad as India name team for SL series - full list",
+        "publisher": "India.com on MSN",
+        "date": "2026-12-05T00:08:33.000Z",
+        "url": "https://www.msn.com/en-in/news/other/from-axar-patel-to-tilak-varma-7-players-left-out-of-odi-squad-as-india-name-team-for-sl-series-full-list/ar-AA2iU6d1"
+      },
+      {
+        "id": "S3",
+        "title": "'Totally a regressive step': Ex-cricketer questions India's decision to recall Ravindra Jadeja",
+        "publisher": "The Times of India",
+        "date": "2026-12-05T00:02:00.000Z",
+        "url": "https://timesofindia.indiatimes.com/sports/cricket/news/totally-a-regressive-step-ex-cricketer-questions-indias-decision-to-recall-ravindra-jadeja/articleshow/136474608.cms"
+      },
+      {
+        "id": "S4",
+        "title": "From Samson's axe to Rahul's ODI promotion – 3 key changes in India's squad Photograph: (AFP)",
+        "publisher": "WION",
+        "date": "2026-12-04T19:37:00.000Z",
+        "url": "https://www.wionews.com/sports/ind-vs-sl-2026-india-squad-selection-sanju-samson-dropped-kl-rahul-odi-vice-captain-1796441155210"
+      },
+      {
+        "id": "S5",
+        "title": "Sanju Samson Dropped, Bumrah Returns: India's ODI And T20I Squads For Sri Lanka Series Announced",
+        "publisher": "Oneindia",
+        "date": "2026-12-04T11:55:00.000Z",
+        "url": "https://www.oneindia.com/sports/sanju-samson-dropped-bumrah-returns-indias-odi-and-t20i-squads-for-sri-lanka-series-announced-8279559.html"
+      },
+      {
+        "id": "S6",
+        "title": "Samson, Axar left out: The numbers behind India's selection decisions",
+        "publisher": "Rediff.com",
+        "date": "2026-12-04T07:08:00.000Z",
+        "url": "https://www.rediff.com/cricket/report/sanju-samson-dropped-from-india-t20i-side-axar-loses-his-place-in-odi-squad-for-sri-lanka-series/20261204.htm"
+      },
+      {
+        "id": "S7",
+        "title": "Sanju Samson (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Sanju_Samson"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-05T11:20:46.380Z",
+  "voice": {
+    "engine": "kokoro",
+    "speed": 1,
+    "seconds": 48.57
+  },
+  "music": null,
+  "credits": [],
+  "video": {
+    "seconds": 48.6
+  },
+  "reviewedAt": "2026-12-05T11:20:43.350Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "weQBQ0Roltg",
+    "url": "https://youtube.com/shorts/weQBQ0Roltg",
+    "privacy": "private",
+    "publishAt": "2026-12-05T12:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-05",
+    "uploadedAt": "2026-12-05T11:20:46.380Z"
+  }
+}
