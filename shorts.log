@@ -196,3 +196,45 @@ Ready for review: run "shorts review", or "shorts approve 20261204-gukesh-battle
 2026-12-05T11:20:43.353Z Uploading 20261205-india-odi-squad-drops-sanju-samson-and-axar-pate: "Why India dropped Sanju Samson and Axar Patel for Sri Lanka"
 2026-12-05T11:20:45.116Z   uploading 14.4 MB...
 2026-12-05T11:20:46.381Z   done: https://youtube.com/shorts/weQBQ0Roltg (goes public Sat, 5 Dec, 06:00 pm) on channel "Viral Decoded"
+2026-12-05T14:00:41.006Z 
+=== Slot Sat, 5 Dec, 09:00 pm ===
+2026-12-05T14:00:41.006Z --- attempt 1 of 4
+2026-12-05T14:00:41.205Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-05T14:00:41.205Z Collecting trends...
+2026-12-05T14:00:43.432Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-05T14:00:43.432Z   40 candidate topics kept, 19 filtered out as sensitive or already covered
+2026-12-05T14:02:28.467Z   topics picked by Gemini gemini-4-hydrogen: Chor Nikal Ke Bhaga 2 Trailer Drops on Netflix | GTA 6 Reportedly Features 33,000 NPCs and 1,000 Buildings | Microsoft Offers Exit Package to 60,000 Staff
+2026-12-05T14:02:28.467Z Topic: Chor Nikal Ke Bhaga 2 Trailer Drops on Netflix
+2026-12-05T14:02:36.026Z   fact pack: 7 sources (2 full articles, plus Wikipedia)
+2026-12-05T14:02:51.609Z   script by Gemini gemini-4-hydrogen: 123 words
+2026-12-05T14:03:12.000Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-05T14:03:12.001Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 6,912 tokens in, 1,004 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 2,928 tokens in, 2,182 out (all free tiers, $0)
+2026-12-05T14:03:12.002Z Script saved: 20261205-chor-nikal-ke-bhaga-2-trailer-drops-on-netflix (123 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-05T14:03:12.003Z Recording the narration for 20261205-chor-nikal-ke-bhaga-2-trailer-drops-on-netflix...
+2026-12-05T14:03:12.162Z   loading voice model onnx-community/Kokoro-82M-v1.0-ONNX (downloads about 90 MB the first time)...
+2026-12-05T14:03:19.296Z   scene 1/8: 5.0s
+2026-12-05T14:03:25.398Z   scene 2/8: 4.6s
+2026-12-05T14:03:31.211Z   scene 3/8: 4.4s
+2026-12-05T14:03:37.969Z   scene 4/8: 5.5s
+2026-12-05T14:03:44.290Z   scene 5/8: 5.1s
+2026-12-05T14:03:51.210Z   scene 6/8: 5.8s
+2026-12-05T14:03:57.421Z   scene 7/8: 5.0s
+2026-12-05T14:04:03.137Z   scene 8/8: 4.5s
+2026-12-05T14:04:03.190Z Rendering the video for 20261205-chor-nikal-ke-bhaga-2-trailer-drops-on-netflix...
+2026-12-05T14:04:03.411Z   bundling the video project...
+2026-12-05T14:04:16.473Z   rendering 1271 frames (42.4s)...
+2026-12-05T14:04:16.706Z   0%
+2026-12-05T14:04:31.075Z   10%
+2026-12-05T14:04:43.421Z   20%
+2026-12-05T14:04:54.623Z   30%
+2026-12-05T14:05:06.131Z   40%
+2026-12-05T14:05:17.350Z   50%
+2026-12-05T14:05:28.629Z   60%
+2026-12-05T14:05:40.051Z   70%
+2026-12-05T14:05:51.560Z   80%
+2026-12-05T14:06:03.073Z   90%
+2026-12-05T14:06:08.931Z   100%
+2026-12-05T14:06:09.714Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261205-chor-nikal-ke-bhaga-2-trailer-drops-on-netflix/video.mp4
+2026-12-05T14:06:09.720Z Uploading 20261205-chor-nikal-ke-bhaga-2-trailer-drops-on-netflix: "Yami Gautam and Sunny Kaushal return in Chor Nikal Ke Bhaga 2"
+2026-12-05T14:06:11.731Z   uploading 12.8 MB...
+2026-12-05T14:06:12.420Z   done: https://youtube.com/shorts/ZzcDfu_IHdI (goes public Sat, 5 Dec, 09:00 pm) on channel "Viral Decoded"
