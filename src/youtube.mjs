@@ -263,7 +263,7 @@ export function buildMetadata(episode, config, now = new Date(), {taken = [], pu
   const status = {
     privacyStatus: ['public', 'unlisted', 'private'].includes(privacy) ? privacy : 'private',
     selfDeclaredMadeForKids: false,
-    containsSyntheticMedia: Boolean(containsSyntheticMedia),
+    containsSyntheticMedia: Boolean(containsSyntheticMedia || episode.aiImages),
   };
   // A scheduled video is uploaded private and YouTube makes it public at publishAt.
   // Each video takes the next free slot, so a batch spreads out over the coming days.

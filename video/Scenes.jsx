@@ -109,7 +109,7 @@ const Hook = ({scene, theme}) => {
   const size = headlineSize(scene.show);
   return (
     <div style={stage}>
-      <Emoji size={230}>{scene.emoji}</Emoji>
+      {scene.bg ? null : <Emoji size={230}>{scene.emoji}</Emoji>}
       <div
         style={{
           display: 'flex',
@@ -150,7 +150,7 @@ const Hook = ({scene, theme}) => {
 /** Default scene: an emoji and a short headline. */
 const Point = ({scene, theme}) => (
   <div style={stage}>
-    <Emoji>{scene.emoji}</Emoji>
+    {scene.bg ? null : <Emoji>{scene.emoji}</Emoji>}
     <Headline text={scene.show} theme={theme} delay={4} />
   </div>
 );
@@ -162,7 +162,7 @@ const Stat = ({scene, theme}) => {
   const size = sizeFor(scene.statValue, [[3, 400], [5, 310], [7, 232], [Infinity, 170]]);
   return (
     <div style={{...stage, gap: 26}}>
-      <Emoji size={130}>{scene.emoji}</Emoji>
+      {scene.bg ? null : <Emoji size={130}>{scene.emoji}</Emoji>}
       <div
         style={{
           fontSize: size,
@@ -262,7 +262,7 @@ const Outro = ({scene, theme, channel}) => {
   const pulse = 1 + 0.035 * Math.sin((frame / fps) * 5);
   return (
     <div style={stage}>
-      <Emoji size={170}>{scene.emoji || '💬'}</Emoji>
+      {scene.bg ? null : <Emoji size={170}>{scene.emoji || '💬'}</Emoji>}
       <Headline text={scene.show} theme={theme} delay={4} />
       <div
         style={{

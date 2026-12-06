@@ -4,3 +4,4 @@ data/
 *.log
 # Music tracks are licensed to you, not for re-sharing in a public repository.
 music/
+voice-samples/

@@ -40,7 +40,7 @@
       {"name": "gemini", "model": "gemini-3.8-flash", "thinkingLevel": "medium"},
       {"name": "openrouter", "model": "nvidia/nemotron-3.5-super-vl:free"},
       {"name": "groq", "model": "openai/gpt-oss-120b", "maxTokens": 3000},
-      {"name": "cloudflare", "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"},
+      {"name": "cloudflare", "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast", "enabled": false},
       {"name": "gemini", "model": "gemini-3.5-flash-lite"},
       {"name": "gemini", "model": "gemma-4-31b-it"},
       {"name": "openrouter", "model": "openrouter/free"}
@@ -59,18 +59,31 @@
     "charsPerSource": 2500
   },
   "script": {
-    "minWords": 105,
-    "maxWords": 140,
+    "minWords": 100,
+    "maxWords": 130,
     "maxSeconds": 58,
     "maxRewrites": 2
   },
   "voice": {
-    "engine": "kokoro",
-    "voice": "af_heart",
-    "speed": 1.0,
+    "engine": "gemini",
+    "gemini": {
+      "voice": "Kore",
+      "languageCode": "en-IN",
+      "models": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"],
+      "style": "Read this like a young Indian presenter on a trending-news YouTube Short: energetic and upbeat, clear Indian English accent, brisk pace."
+    },
+    "voice": "hf_alpha",
+    "speed": 1,
     "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
     "dtype": "q8",
     "lineGapSeconds": 0.2
+  },
+  "visuals": {
+    "source": "ai",
+    "model": "@cf/black-forest-labs/flux-1-schnell",
+    "steps": 4,
+    "maxImages": 9,
+    "style": "cinematic digital illustration, dramatic lighting, rich vivid colour, highly detailed, main subject centred in the frame, plain unmarked surfaces, no signage, no text, no letters, no numbers, no logos, no watermark"
   },
   "stock": {
     "enabled": true,

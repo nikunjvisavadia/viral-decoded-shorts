@@ -83,6 +83,7 @@ async function doctor(config, flags) {
   const {scheduleStatus} = await import('../src/schedule.mjs');
   const {formatTime} = await import('../src/pipeline.mjs');
   const {slotInstants, slotTimes} = await import('../src/slots.mjs');
+  const {aiImagesConfigured} = await import('../src/images.mjs');
 
   const major = Number(process.versions.node.split('.')[0]);
   row(major >= 20, 'Node.js 20 or newer', `found ${process.versions.node}`);
@@ -112,7 +113,16 @@ async function doctor(config, flags) {
     row(false, 'YouTube channel connected', 'run: shorts login');
   }
 
-  row(process.env.PEXELS_API_KEY ? true : null, 'Stock footage (Pexels)', process.env.PEXELS_API_KEY ? '' : 'optional: free PEXELS_API_KEY from https://www.pexels.com/api/');
+  const {DEFAULT_GEMINI_VOICE} = await import('../src/voice.mjs');
+  if (config.voice.engine === 'gemini') {
+    const g = {...DEFAULT_GEMINI_VOICE, ...(config.voice.gemini ?? {})};
+    row(Boolean(process.env.GEMINI_API_KEY), 'Voice', `Google "${g.voice}" (${g.languageCode}); backup: Kokoro "${config.voice.voice}" on this PC`);
+  } else {
+    row(true, 'Voice', `${config.voice.engine} "${config.voice.voice}"`);
+  }
+  const aiPictures = aiImagesConfigured() && (config.visuals?.source ?? 'ai') === 'ai';
+  row(aiPictures ? true : null, 'AI pictures (Cloudflare)', aiPictures ? '' : config.visuals?.source && config.visuals.source !== 'ai' ? `off (visuals.source is "${config.visuals.source}")` : 'recommended: free CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN (README step 3)');
+  row(process.env.PEXELS_API_KEY ? true : null, 'Stock footage (Pexels)', process.env.PEXELS_API_KEY ? (aiPictures ? 'used only if AI pictures fail' : '') : 'optional: free PEXELS_API_KEY from https://www.pexels.com/api/');
   const musicDir = path.resolve(ROOT, config.music?.folder ?? 'music');
   const tracks = fs.existsSync(musicDir) ? fs.readdirSync(musicDir).filter((n) => /\.(mp3|m4a|wav|ogg|aac)$/i.test(n)).length : 0;
   row(tracks ? true : null, 'Background music', tracks ? `${tracks} track(s) in ${path.relative(ROOT, musicDir)}/` : `optional: put tracks in ${path.relative(ROOT, musicDir)}/`);

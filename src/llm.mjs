@@ -17,11 +17,12 @@ import {zoneParts, zonedToUtc} from './youtube.mjs';
 
 export class ProviderError extends Error {
   /** kind: quota | unavailable | auth | too-large | bad-request | bad-output */
-  constructor(message, {status = 0, kind = 'unavailable', retryAfterMs = 0} = {}) {
+  constructor(message, {status = 0, kind = 'unavailable', retryAfterMs = 0, daily = false} = {}) {
     super(message);
     this.status = status;
     this.kind = kind;
     this.retryAfterMs = retryAfterMs;
+    this.daily = daily; // a daily quota is used up (it resets tomorrow)
   }
 }
 
@@ -66,7 +67,7 @@ function classify(status, message) {
   return 'unavailable';
 }
 
-async function postJson(url, headers, body, label, timeoutMs = 150_000) {
+export async function postJson(url, headers, body, label, timeoutMs = 150_000) {
   let response;
   try {
     response = await fetch(url, {
@@ -90,10 +91,14 @@ async function postJson(url, headers, body, label, timeoutMs = 150_000) {
     const message = (typeof err === 'string' ? err : err?.message) ?? json?.errors?.[0]?.message ?? text.slice(0, 200);
     const retryAfter = Number(response.headers.get('retry-after'));
     const delay = /"retryDelay":\s*"(\d+(?:\.\d+)?)s"/.exec(text)?.[1];
+    const retryAfterMs = (Number.isFinite(retryAfter) && retryAfter > 0 ? retryAfter : Number(delay) || 0) * 1000;
+    const kind = classify(response.status, `${message} ${err?.status ?? ''}`);
     throw new ProviderError(`${label} HTTP ${response.status}: ${String(message).slice(0, 300)}`, {
       status: response.status,
-      kind: classify(response.status, `${message} ${err?.status ?? ''}`),
-      retryAfterMs: (Number.isFinite(retryAfter) && retryAfter > 0 ? retryAfter : Number(delay) || 0) * 1000,
+      kind,
+      retryAfterMs,
+      // Read from the whole reply (the message above is cut short); being told to wait hours also means a daily limit.
+      daily: kind === 'quota' && (/PerDay|per.?day|daily/i.test(text) || retryAfterMs > 30 * 60_000),
     });
   }
   if (!json) throw new ProviderError(`${label}: the reply was not JSON`, {kind: 'unavailable'});
@@ -347,7 +352,8 @@ export const DEFAULT_CHAIN = [
   {name: 'gemini', model: 'gemini-3.8-flash', thinkingLevel: 'medium'},
   {name: 'openrouter', model: 'nvidia/nemotron-3.5-super-vl:free'},
   {name: 'groq', model: 'openai/gpt-oss-120b', maxTokens: 3000},
-  {name: 'cloudflare', model: '@cf/meta/llama-3.3-70b-instruct-fp8-fast'},
+  // Off by default: Cloudflare's free daily allowance is kept for the AI pictures.
+  {name: 'cloudflare', model: '@cf/meta/llama-3.3-70b-instruct-fp8-fast', enabled: false},
   {name: 'gemini', model: 'gemini-3.5-flash-lite'},
   {name: 'gemini', model: 'gemma-4-31b-it'},
   {name: 'openrouter', model: 'openrouter/free'},
@@ -404,7 +410,7 @@ export function nextMidnight(timeZone, now = new Date()) {
 
 export function cooldownUntil(provider, error, now = new Date()) {
   if (error.kind === 'quota') {
-    const daily = /per.?day|daily|RPD|PerDay|requests per day|day limit/i.test(error.message);
+    const daily = error.daily || /per.?day|daily|RPD|PerDay|requests per day|day limit/i.test(error.message);
     if (!daily) return new Date(now.getTime() + 3 * 60_000);
     return nextMidnight(provider.id.startsWith('gemini:') ? 'America/Los_Angeles' : 'UTC', now);
   }

@@ -153,6 +153,6 @@ export function removeRenderAssets(dir) {
   const assets = path.join(dir, 'assets');
   if (!fs.existsSync(assets)) return;
   for (const name of fs.readdirSync(assets)) {
-    if (/^clip-\d+\.mp4$|^photo-\d+\.jpg$|^music\./.test(name)) fs.rmSync(path.join(assets, name), {force: true});
+    if (/^clip-\d+\.mp4$|^photo-\d+\.jpg$|^ai-\d+\.(png|jpg|webp)$|^music\./.test(name)) fs.rmSync(path.join(assets, name), {force: true});
   }
 }

@@ -19,7 +19,7 @@ export const DEFAULTS = {
     newsSections: ['ENTERTAINMENT', 'TECHNOLOGY', 'SPORTS', 'SCIENCE'],
   },
   evidence: {articles: 6, fullTextArticles: 3, charsPerSource: 2500},
-  script: {minWords: 105, maxWords: 140, maxSeconds: 58, maxRewrites: 2},
+  script: {minWords: 100, maxWords: 130, maxSeconds: 58, maxRewrites: 2},
   pipeline: {leadMinutes: 60, maxLateMinutes: 20, topicAttempts: 3, maxAttempts: 4},
   stock: {enabled: true, maxClips: 5},
   music: {enabled: true, folder: 'music', volume: 0.07},
@@ -36,9 +36,11 @@ export const DEFAULTS = {
       'adult or violent content',
     ],
   },
+  // engine 'gemini': Google's voice (see DEFAULT_GEMINI_VOICE in src/voice.mjs); 'voice' is the
+  // Kokoro voice, used when engine is 'kokoro' or Google's free limit is used up.
   voice: {
-    engine: 'kokoro',
-    voice: 'af_heart',
+    engine: 'gemini',
+    voice: 'hf_alpha',
     speed: 1.0,
     model: 'onnx-community/Kokoro-82M-v1.0-ONNX',
     dtype: 'q8',

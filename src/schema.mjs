@@ -49,13 +49,14 @@ export const episodeSchema = {
       items: {
         type: 'object',
         additionalProperties: false,
-        required: ['layout', 'say', 'show', 'emoji', 'visual', 'statValue', 'statLabel', 'items'],
+        required: ['layout', 'say', 'show', 'emoji', 'visual', 'picture', 'statValue', 'statLabel', 'items'],
         properties: {
           layout: {type: 'string', enum: LAYOUTS},
           say: {type: 'string'},
           show: {type: 'string'},
           emoji: {type: 'string'},
           visual: {type: 'string'},
+          picture: {type: 'string'},
           statValue: {type: 'string'},
           statLabel: {type: 'string'},
           items: {type: 'array', items: {type: 'string'}},
@@ -79,6 +80,7 @@ export function cleanEpisode(raw) {
     show: text(scene?.show),
     emoji: noFlags(scene?.emoji),
     visual: text(scene?.visual).slice(0, 60),
+    picture: text(scene?.picture).slice(0, 400),
     statValue: text(scene?.statValue),
     statLabel: text(scene?.statLabel),
     items: (Array.isArray(scene?.items) ? scene.items : []).map(text).filter(Boolean).slice(0, 3),

@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {ROOT} from './config.mjs';
 import {createLlm} from './llm.mjs';
+import {addAiImages} from './images.mjs';
 import {addStockFootage, pickMusic, removeRenderAssets} from './media.mjs';
 import {renderEpisode, renderStills} from './render.mjs';
 import {buildDescription, cleanEpisode, validateEpisode, wordTotal} from './schema.mjs';
@@ -104,22 +105,27 @@ export async function stepVoice(config, id, log) {
     log(`  warning: the narration is ${result.timeline.totalSeconds.toFixed(1)}s, over the ${config.script.maxSeconds}s target`);
   }
   return setStatus(id, 'voiced', {
-    voice: {engine: result.engine, speed: Number(result.speed.toFixed(2)), seconds: Number(result.timeline.totalSeconds.toFixed(2))},
+    voice: {engine: result.engine, name: result.name, speed: Number(result.speed.toFixed(2)), seconds: Number(result.timeline.totalSeconds.toFixed(2))},
   });
 }
 
-/** Stock footage and music (both optional), plus the final description with credits. */
+/**
+ * Pictures behind each scene (AI pictures if Cloudflare is set up, otherwise
+ * stock footage if a Pexels key is), music, and the final description with credits.
+ */
 export async function stepMedia(config, id, log) {
   const episode = loadEpisode(id);
   const dir = episodeDir(id);
-  const {scenes, credits} = await addStockFootage(episode, dir, config, {log});
+  let {scenes, credits, generated} = await addAiImages(episode, dir, config, {log});
+  if (!generated) ({scenes, credits} = await addStockFootage({...episode, scenes}, dir, config, {log}));
+  const aiImages = generated > 0;
   const music = pickMusic(dir, config);
   if (music) log(`  music: ${music.track}`);
   const sources = episode.research?.sources ?? [];
   const description = sources.length
     ? buildDescription(episode, sources, {credits})
     : [episode.description, ...(credits.length ? ['', ...credits] : [])].join('\n');
-  return saveEpisode({...episode, scenes, music, credits, description});
+  return saveEpisode({...episode, scenes, music, credits, description, aiImages});
 }
 
 function readTimeline(id) {

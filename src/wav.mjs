@@ -110,3 +110,73 @@ export function fadeEdges(samples, sampleRate, seconds = 0.008) {
   }
   return samples;
 }
+
+/**
+ * Speeds speech up (factor > 1) or slows it down without changing the pitch
+ * (WSOLA: overlapping 40 ms slices, each nudged to where it lines up best with
+ * the previous one, so the joins do not warble). Good for small changes, up to about 1.25x.
+ */
+export function timeStretch(samples, sampleRate, factor) {
+  if (!(factor > 0) || Math.abs(factor - 1) < 0.005 || samples.length < sampleRate * 0.1) return samples;
+  const frame = 2 * Math.round(sampleRate * 0.02); // 40 ms, even
+  const hop = frame / 2; // output step
+  const tolerance = Math.round(sampleRate * 0.008); // how far a slice may move to line up
+  const window = new Float32Array(frame);
+  for (let i = 0; i < frame; i++) window[i] = 0.5 - 0.5 * Math.cos((2 * Math.PI * i) / frame);
+
+  const outLength = Math.round(samples.length / factor);
+  const out = new Float32Array(outLength + frame);
+  const weight = new Float32Array(outLength + frame);
+  const at = (i) => (i >= 0 && i < samples.length ? samples[i] : 0);
+
+  let previous = 0;
+  for (let k = 0; k * hop < outLength; k++) {
+    const nominal = Math.round(k * hop * factor);
+    let start = nominal;
+    if (k > 0) {
+      // The slice that would continue the previous one seamlessly...
+      const natural = previous + hop;
+      let best = -Infinity;
+      // ...and the nearby slice that resembles it most.
+      for (let d = -tolerance; d <= tolerance; d++) {
+        const candidate = nominal + d;
+        if (candidate < 0) continue;
+        let score = 0;
+        for (let i = 0; i < hop; i += 2) score += at(natural + i) * at(candidate + i);
+        if (score > best) {
+          best = score;
+          start = candidate;
+        }
+      }
+    }
+    const offset = k * hop;
+    for (let i = 0; i < frame; i++) {
+      out[offset + i] += at(start + i) * window[i];
+      weight[offset + i] += window[i];
+    }
+    previous = start;
+  }
+  const result = new Float32Array(outLength);
+  for (let i = 0; i < outLength; i++) result[i] = weight[i] > 1e-3 ? out[i] / weight[i] : 0;
+  return result;
+}
+
+/** The time (seconds) of the quietest 20 ms between two times: the best place to cut speech. */
+export function findQuietest(samples, sampleRate, fromSeconds, toSeconds) {
+  const win = Math.max(1, Math.round(sampleRate * 0.02));
+  const step = Math.max(1, Math.round(sampleRate * 0.005));
+  const from = Math.max(0, Math.floor(fromSeconds * sampleRate));
+  const to = Math.min(samples.length, Math.ceil(toSeconds * sampleRate));
+  if (to - from <= win) return (fromSeconds + toSeconds) / 2;
+  let best = from;
+  let lowest = Infinity;
+  for (let i = from; i + win <= to; i += step) {
+    let sum = 0;
+    for (let k = i; k < i + win; k++) sum += samples[k] * samples[k];
+    if (sum < lowest) {
+      lowest = sum;
+      best = i;
+    }
+  }
+  return (best + win / 2) / sampleRate;
+}
