@@ -1,6 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useVideoConfig} from 'remotion';
 import {Background, SceneFootage} from './Background.jsx';
+import {backgroundRuns} from './runs.js';
 import {Captions} from './Captions.jsx';
 import {ProgressBar, TopBar} from './Chrome.jsx';
 import {Scene} from './Scenes.jsx';
@@ -14,6 +15,15 @@ export const Short = ({episode, timeline, audioFile, musicFile, musicVolume = 0.
     <AbsoluteFill style={{backgroundColor: theme.bg, fontFamily: FONT, color: '#fff'}}>
       <Background theme={theme} />
 
+      {backgroundRuns(episode.scenes, timeline.scenes).map((run, r) => {
+        const from = Math.round(run.start * fps);
+        return (
+          <Sequence key={`bg-${r}`} from={from} durationInFrames={Math.max(1, Math.round(run.end * fps) - from)}>
+            <SceneFootage clip={run.bg} theme={theme} index={r} />
+          </Sequence>
+        );
+      })}
+
       {episode.scenes.map((scene, i) => {
         const timing = timeline.scenes[i];
         if (!timing) return null;
@@ -21,7 +31,6 @@ export const Short = ({episode, timeline, audioFile, musicFile, musicVolume = 0.
         const duration = Math.max(1, Math.round(timing.end * fps) - from);
         return (
           <Sequence key={i} from={from} durationInFrames={duration}>
-            {scene.bg ? <SceneFootage clip={scene.bg} theme={theme} index={i} /> : null}
             <Scene scene={scene} theme={theme} channel={channel} />
           </Sequence>
         );

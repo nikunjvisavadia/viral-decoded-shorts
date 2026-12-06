@@ -1,4 +1,4 @@
-// AI pictures for each scene, drawn from the scene's "picture" description.
+// AI pictures for the scenes, drawn from the scenes' "picture" descriptions.
 // Uses Cloudflare Workers AI (free daily allowance: 10,000 "neurons", resetting
 // at 00:00 UTC) with FLUX.1 [schnell], whose outputs may be used commercially
 // (Apache-2.0). Needs CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN (a token
@@ -11,7 +11,7 @@ export const DEFAULT_VISUALS = {
   source: 'ai',
   model: '@cf/black-forest-labs/flux-1-schnell',
   steps: 4,
-  maxImages: 9,
+  maxImages: 4, // pictures per Short; the free allowance covers about 16 a day
   style:
     'cinematic digital illustration, dramatic lighting, rich vivid colour, highly detailed, ' +
     'main subject centred in the frame, plain unmarked surfaces, no signage, no text, no letters, no numbers, no logos, no watermark',
@@ -70,10 +70,31 @@ export async function generateImage(prompt, visuals = DEFAULT_VISUALS, {fetchImp
 }
 
 /**
- * Draws a picture for each scene (up to visuals.maxImages; later scenes reuse
- * earlier ones in turn) and records it on the scene as bg = {file, kind: "image"}.
- * A scene whose picture fails borrows the previous scene's. Returns
- * {scenes, credits, generated}.
+ * Splits scenes into `count` runs of neighbouring scenes, one picture each. The
+ * opening scene gets a picture of its own (a quick change early keeps viewers),
+ * and the rest share out evenly. Returns arrays of scene indexes.
+ */
+export function groupScenes(sceneCount, count) {
+  const n = Math.max(1, Math.min(count, sceneCount));
+  if (n === sceneCount) return Array.from({length: n}, (_, i) => [i]);
+  if (n === 1) return [Array.from({length: sceneCount}, (_, i) => i)];
+  const groups = [[0]];
+  const rest = sceneCount - 1;
+  const parts = n - 1;
+  let next = 1;
+  for (let g = 0; g < parts; g++) {
+    const size = Math.floor(rest / parts) + (g < rest % parts ? 1 : 0);
+    groups.push(Array.from({length: size}, (_, k) => next + k));
+    next += size;
+  }
+  return groups;
+}
+
+/**
+ * Draws visuals.maxImages pictures for a Short (the free allowance covers about
+ * 16 a day), each from the "picture" description of the first scene it covers,
+ * and records it on every scene it covers as bg = {file, kind: "image"}. A
+ * picture that fails is replaced by its neighbour. Returns {scenes, credits, generated}.
  */
 export async function addAiImages(episode, dir, config, {log = () => {}, fetchImpl = fetch} = {}) {
   const visuals = {...DEFAULT_VISUALS, ...(config.visuals ?? {})};
@@ -81,34 +102,32 @@ export async function addAiImages(episode, dir, config, {log = () => {}, fetchIm
   const assets = path.join(dir, 'assets');
   fs.mkdirSync(assets, {recursive: true});
 
-  const made = [];
+  const groups = groupScenes(episode.scenes.length, visuals.maxImages);
+  const files = new Array(groups.length).fill(null);
+  let made = 0;
   let failures = 0;
-  for (const [i, scene] of episode.scenes.entries()) {
-    if (made.length >= visuals.maxImages) break;
-    const description = scene.picture || scene.show || scene.say;
+  for (const [g, members] of groups.entries()) {
+    const scene = episode.scenes[members[0]];
     try {
-      const {buffer, type} = await generateImage(buildPrompt(description, visuals.style), visuals, {fetchImpl});
-      const file = `ai-${made.length + 1}.${type}`;
-      fs.writeFileSync(path.join(assets, file), buffer);
-      made.push({scene: i, file});
+      const {buffer, type} = await generateImage(buildPrompt(scene.picture || scene.show || scene.say, visuals.style), visuals, {fetchImpl});
+      files[g] = `ai-${++made}.${type}`;
+      fs.writeFileSync(path.join(assets, files[g]), buffer);
     } catch (error) {
       failures++;
-      log(`  picture for scene ${i + 1} skipped: ${error.message}`);
+      log(`  picture for scene ${members[0] + 1} skipped: ${error.message}`);
       // A spent daily allowance or a bad token will not fix itself within this run.
-      if (/HTTP (401|403|429)|limit|quota|exceeded/i.test(error.message) || failures >= 3) break;
+      if (/HTTP (401|403|429)|limit|quota|exceeded|allocation/i.test(error.message) || failures >= 3) break;
     }
   }
+  // Missing pictures: use the one before, or (at the start) the next one made.
+  for (let g = 1; g < files.length; g++) files[g] ??= files[g - 1];
+  for (let g = files.length - 2; g >= 0; g--) files[g] ??= files[g + 1];
 
-  const byScene = new Map(made.map((m) => [m.scene, m.file]));
-  let previous = null;
-  let cycle = 0;
+  const groupOf = new Map(groups.flatMap((members, g) => members.map((i) => [i, g])));
   const scenes = episode.scenes.map((scene, i) => {
-    let file = byScene.get(i);
-    if (!file && i >= visuals.maxImages && made.length) file = made[cycle++ % made.length].file; // reuse in turn
-    file ??= previous;
-    previous = file ?? previous;
+    const file = files[groupOf.get(i)];
     return {...scene, bg: file ? {file, kind: 'image', ai: true} : null};
   });
-  log(`  AI pictures: ${made.length} made${failures ? `, ${failures} failed` : ''}`);
-  return {scenes, credits: made.length ? ['Pictures generated with AI (FLUX.1 [schnell])'] : [], generated: made.length};
+  log(`  AI pictures: ${made} made${failures ? `, ${failures} failed` : ''}`);
+  return {scenes, credits: made ? ['Pictures generated with AI (FLUX.1 [schnell])'] : [], generated: made};
 }

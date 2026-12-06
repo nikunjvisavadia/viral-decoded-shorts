@@ -82,7 +82,7 @@
     "source": "ai",
     "model": "@cf/black-forest-labs/flux-1-schnell",
     "steps": 4,
-    "maxImages": 9,
+    "maxImages": 4,
     "style": "cinematic digital illustration, dramatic lighting, rich vivid colour, highly detailed, main subject centred in the frame, plain unmarked surfaces, no signage, no text, no letters, no numbers, no logos, no watermark"
   },
   "stock": {

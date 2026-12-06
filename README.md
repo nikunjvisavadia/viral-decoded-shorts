@@ -16,7 +16,7 @@ Makes and posts four YouTube Shorts a day about what is trending in India, each 
                one rewrite if needed; failing that, the next story is tried
  7. Voice      Google speech AI, Indian English (one request per Short);       ~1 min
                Whisper on this PC finds where each scene starts
- 8. Pictures   an AI picture per scene (Cloudflare) + a track from music/
+ 8. Pictures   4 AI pictures per Short (Cloudflare) + a track from music/
  9. Render     Remotion, 1080x1920                                             ~2-4 min
 10. Upload     YouTube API, scheduled for the slot                              ~1 min
 ```
@@ -32,7 +32,7 @@ It does **not** copy or re-upload anyone's video. Trends only tell it what peopl
 | Script writer and fact-checker | Google Gemini API (`gemini-4-hydrogen`, backups `gemini-3.8-flash`, `gemini-3.5-flash-lite`, `gemma-4-31b-it`) | free tier, no card | `GEMINI_API_KEY` (**required**) |
 | Backup and independent checker | OpenRouter free models (about 50 requests/day) | free, no card | `OPENROUTER_API_KEY` (recommended) |
 | More backups | Groq free tier | free | `GROQ_API_KEY` (optional) |
-| AI pictures for each scene | Cloudflare Workers AI, FLUX.1 [schnell] (pictures may be used commercially) | free daily allowance, no card | `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_API_TOKEN` (recommended) |
+| AI pictures (4 per Short) | Cloudflare Workers AI, FLUX.1 [schnell] (pictures may be used commercially) | free daily allowance, no card | `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_API_TOKEN` (recommended) |
 | Trend data | YouTube Data API | free | `YT_API_KEY` |
 | Upload | YouTube Data API | free | `YT_CLIENT_ID`, `YT_CLIENT_SECRET` |
 | News, full text, Wikipedia, Google Trends | public feeds | free | none |
@@ -62,7 +62,7 @@ shows what is still missing, and sends each AI one tiny test request.
 
 1. **Gemini key (required, free):** sign in at <https://aistudio.google.com/apikey>, click **Create API key**, and paste it after `GEMINI_API_KEY=` in `.env`.
 2. **OpenRouter key (recommended, free):** <https://openrouter.ai/settings/keys> → **Create key** → `OPENROUTER_API_KEY=`. In <https://openrouter.ai/settings/privacy>, allow free models.
-3. **AI pictures (recommended, free):** sign up at <https://dash.cloudflare.com> (no card). Open **AI → Workers AI → Use REST API**, copy the **Account ID** into `CLOUDFLARE_ACCOUNT_ID=`, click **Create a Workers AI API Token**, and paste the token into `CLOUDFLARE_API_TOKEN=`. The script writer then describes a picture for every scene, and an AI draws it (never real people, logos or written words); the picture slowly zooms and drifts behind the text. Four Shorts a day stay well within the free daily allowance (10,000 "neurons", resetting at 05:30 IST). These Shorts are marked on YouTube as containing AI-made content, as YouTube requires. Set `visuals.source` to `"stock"` in `config.json` to turn AI pictures off.
+3. **AI pictures (recommended, free):** sign up at <https://dash.cloudflare.com> (no card). Open **AI → Workers AI → Use REST API**, copy the **Account ID** into `CLOUDFLARE_ACCOUNT_ID=`, click **Create a Workers AI API Token**, and paste the token into `CLOUDFLARE_API_TOKEN=`. The script writer then describes a picture for every scene, and an AI draws 4 of them per Short (never real people, logos or written words): the opening scene gets its own, and the other scenes share the rest in order. Each picture slowly zooms and drifts behind the text, carrying on across the scenes it covers. The free daily allowance (10,000 "neurons", resetting at 05:30 IST) covers about 17 pictures, so `visuals.maxImages` is 4; tests you run on this PC use the same allowance. If it runs out, the Short still posts, reusing the pictures it has or the plain background. These Shorts are marked on YouTube as containing AI-made content, as YouTube requires. Set `visuals.source` to `"stock"` in `config.json` to turn AI pictures off.
    **Pexels key (optional, free):** <https://www.pexels.com/api/> → `PEXELS_API_KEY=`. Used only when AI pictures are unavailable. Without either, Shorts use the animated background.
 4. **Music (optional):** in YouTube Studio → **Audio library**, filter for **Attribution not required**, download 10-30 tracks and put them in a `music` folder here. One is picked at random for each Short, very quietly under the voice.
 5. **YouTube sign-in that does not expire:** while the Google app is in "Testing", the sign-in stops working after 7 days. In the Google Cloud Console open **Google Auth Platform → Branding**, fill in every required field, then **Audience → Publish app**, then run `node bin/shorts.mjs login` once more.
