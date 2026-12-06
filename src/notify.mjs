@@ -32,6 +32,22 @@ export function slotFailedEmail(config, {slotLabel, nextLabel, attempts}) {
   return {subject: `${config.channel.name}: ${slotLabel} Short skipped after ${attempts.length} tries`, text: lines.join('\n')};
 }
 
+/** The alert for slots that never got a run at all. Pure, so it can be tested. */
+export function missedSlotsEmail(config, {labels}) {
+  const many = labels.length > 1;
+  const lines = [
+    `${many ? `${labels.length} posting slots` : 'A posting slot'} for ${config.channel.name} got no Short because no run started:`,
+    ...labels.map((label) => `  - ${label}`),
+    '',
+    'This means the timer did not start the workflow in time. Check the cron-job.org job: its history should show a run about an hour before every slot, its time zone should be Asia/Kolkata, and its schedule should be minute 57 of hours 7, 11, 16 and 19.',
+    '',
+    'Nothing else needs doing: later slots still run as normal.',
+    '',
+    retryInstructions(),
+  ];
+  return {subject: `${config.channel.name}: ${many ? `${labels.length} slots were` : 'a slot was'} missed (no run started)`, text: lines.join('\n')};
+}
+
 export function problemEmail(config, {title, detail}) {
   const lines = [detail];
   if (process.env.ACTIONS_RUN_URL) lines.push('', `Full log of this run: ${process.env.ACTIONS_RUN_URL}`);

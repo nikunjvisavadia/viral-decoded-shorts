@@ -1,27 +1,53 @@
 import React from 'react';
-import {AbsoluteFill, Loop, OffthreadVideo, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Img, Loop, OffthreadVideo, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 
 /**
- * A stock-footage clip behind one scene: slowly zooming, darkened and tinted
- * with the theme so the text on top always stays readable.
+ * Stock footage behind one scene: a video clip, or a photo with a slow
+ * "Ken Burns" zoom and drift so it never looks frozen. Shaded more at the top
+ * (title bar) and bottom (captions) than in the middle, so the picture shows
+ * while the text on top stays readable.
  */
-export const SceneFootage = ({clip, theme}) => {
+export const SceneFootage = ({clip, theme, index = 0}) => {
   const frame = useCurrentFrame();
   const {fps, durationInFrames} = useVideoConfig();
-  const clipFrames = Math.max(1, Math.floor((clip.seconds ?? 10) * fps) - 1);
-  const zoom = 1.04 + 0.08 * (frame / Math.max(1, durationInFrames));
+  const progress = frame / Math.max(1, durationInFrames);
   const fadeIn = interpolate(frame, [0, 6], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-  const video = <OffthreadVideo src={staticFile(clip.file)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />;
-  return (
-    <AbsoluteFill style={{opacity: fadeIn}}>
-      <AbsoluteFill style={{transform: `scale(${zoom})`}}>
+
+  let media;
+  if (clip.kind === 'image') {
+    // Alternate zoom-in / zoom-out and the drift direction from scene to scene.
+    const zoomIn = index % 2 === 0;
+    const scale = zoomIn ? 1.06 + 0.14 * progress : 1.2 - 0.14 * progress;
+    const drift = (index % 3) - 1; // -1, 0 or 1
+    media = (
+      <Img
+        src={staticFile(clip.file)}
+        style={{
+          width: '100%',
+          height: '100%',
+          objectFit: 'cover',
+          transform: `scale(${scale}) translate(${drift * 2.5 * progress}%, ${-1.5 * progress}%)`,
+        }}
+      />
+    );
+  } else {
+    const clipFrames = Math.max(1, Math.floor((clip.seconds ?? 10) * fps) - 1);
+    const video = <OffthreadVideo src={staticFile(clip.file)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />;
+    media = (
+      <AbsoluteFill style={{transform: `scale(${1.04 + 0.06 * progress})`}}>
         {clipFrames < durationInFrames ? <Loop durationInFrames={clipFrames}>{video}</Loop> : video}
       </AbsoluteFill>
+    );
+  }
+
+  return (
+    <AbsoluteFill style={{opacity: fadeIn}}>
+      {media}
       <AbsoluteFill
         style={{
           background:
-            'linear-gradient(180deg, rgba(0,0,0,0.62) 0%, rgba(0,0,0,0.38) 38%, rgba(0,0,0,0.5) 62%, rgba(0,0,0,0.78) 100%), ' +
-            `linear-gradient(135deg, ${theme.a}40, ${theme.b}26)`,
+            'linear-gradient(180deg, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.18) 22%, rgba(0,0,0,0.3) 55%, rgba(0,0,0,0.55) 68%, rgba(0,0,0,0.82) 100%), ' +
+            `linear-gradient(135deg, ${theme.a}30, ${theme.b}1f)`,
         }}
       />
     </AbsoluteFill>

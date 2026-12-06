@@ -8,8 +8,8 @@ import {addStockFootage, pickMusic, removeRenderAssets} from './media.mjs';
 import {renderEpisode, renderStills} from './render.mjs';
 import {buildDescription, cleanEpisode, validateEpisode, wordTotal} from './schema.mjs';
 import {gatherSignals} from './signals.mjs';
-import {sendEmail, slotFailedEmail} from './notify.mjs';
-import {claimSlot, dueSlot, publishTime, slotInstants, slotTimes, updateClaim} from './slots.mjs';
+import {missedSlotsEmail, sendEmail, slotFailedEmail} from './notify.mjs';
+import {claimSlot, dueSlot, markMissed, missedSlots, publishTime, slotInstants, slotTimes, updateClaim} from './slots.mjs';
 import {addHistory, episodeDir, listEpisodes, loadEpisode, newEpisodeId, readHistory, saveEpisode, setStatus, slugify} from './store.mjs';
 import {synthesizeEpisode} from './voice.mjs';
 import {createEpisode} from './writer.mjs';
@@ -288,6 +288,16 @@ export async function runSlot(config, {log, now = new Date(), sleepImpl = sleep,
   if (!times.length) throw new Error('No posting slots are set (publish.slots in config.json).');
   const p = config.pipeline ?? {};
   const maxLate = p.maxLateMinutes ?? 20;
+
+  // Every run first checks for slots that never got a run (a timer that did not fire) and reports them once.
+  const missed = missedSlots(times, config.audience.timezone, now, {maxLateMinutes: maxLate});
+  if (missed.length) {
+    for (const slot of missed) markMissed(slot);
+    const labels = missed.map((slot) => formatTime(slot, config));
+    log(`Missed slot(s) with no run: ${labels.join(', ')}`);
+    await notify(missedSlotsEmail(config, {labels}), {log});
+  }
+
   const slot = dueSlot(times, config.audience.timezone, now, {leadMinutes: p.leadMinutes ?? 60, maxLateMinutes: maxLate});
   if (!slot) {
     log(`No posting slot is due right now (slots: ${times.join(', ')}, ${config.audience.timezone}).`);

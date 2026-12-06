@@ -1,5 +1,6 @@
-// Free extras for the video, both optional:
-//   Stock footage  - Pexels videos behind each scene (free key: PEXELS_API_KEY)
+// Free extras for the video, all optional:
+//   Stock footage  - a Pexels video behind each scene, or a Pexels photo when no
+//                    video matches (free key: PEXELS_API_KEY)
 //   Music          - a random track from the music/ folder (tracks you downloaded
 //                    yourself, e.g. from the YouTube Audio Library)
 
@@ -26,71 +27,110 @@ export function pickFile(video, {minHeight = 960, maxHeight = 1280} = {}) {
   return inRange ?? smaller ?? lightest ?? null;
 }
 
+/** A Pexels photo cropped to the vertical video frame by Pexels' own image service. */
+export function pickPhotoUrl(photo) {
+  const original = photo?.src?.original;
+  if (original) return `${original}?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920`;
+  return photo?.src?.portrait ?? photo?.src?.large2x ?? null;
+}
+
+async function pexelsJson(paths, key, fetchImpl) {
+  // The video search has lived at both of these addresses; try the second on a 404.
+  let last;
+  for (const url of paths) {
+    last = await fetchJson(url, {headers: {Authorization: key}, fetchImpl, retries: 1});
+    if (last.ok || last.status !== 404) break;
+  }
+  if (!last.ok) throw new Error(`Pexels search failed (${last.status || last.error})`);
+  return last.json;
+}
+
 export async function searchClip(query, key, {minSeconds = 4, exclude = new Set(), fetchImpl = fetch} = {}) {
-  const url = `https://api.pexels.com/videos/search?query=${encodeURIComponent(query)}&orientation=portrait&size=medium&per_page=15`;
-  const result = await fetchJson(url, {headers: {Authorization: key}, fetchImpl, retries: 1});
-  if (!result.ok) throw new Error(`Pexels search failed (${result.status || result.error})`);
-  for (const video of result.json?.videos ?? []) {
-    if (exclude.has(video.id) || (video.duration ?? 0) < minSeconds) continue;
+  const q = `query=${encodeURIComponent(query)}&orientation=portrait&size=medium&per_page=15`;
+  const json = await pexelsJson([`https://api.pexels.com/videos/search?${q}`, `https://api.pexels.com/v1/videos/search?${q}`], key, fetchImpl);
+  for (const video of json?.videos ?? []) {
+    const id = `v${video.id}`;
+    if (exclude.has(id) || (video.duration ?? 0) < minSeconds) continue;
     const file = pickFile(video);
-    if (file) return {id: video.id, link: file.link, seconds: video.duration, author: video.user?.name ?? '', page: video.url ?? ''};
+    if (file) return {id, kind: 'video', link: file.link, seconds: video.duration, author: video.user?.name ?? ''};
   }
   return null;
 }
 
-async function download(url, dest, {timeoutMs = 120_000, maxBytes = 80_000_000} = {}) {
-  const response = await fetch(url, {headers: {'User-Agent': USER_AGENT}, redirect: 'follow', signal: AbortSignal.timeout(timeoutMs)});
+export async function searchPhoto(query, key, {exclude = new Set(), fetchImpl = fetch} = {}) {
+  const json = await pexelsJson(
+    [`https://api.pexels.com/v1/search?query=${encodeURIComponent(query)}&orientation=portrait&size=medium&per_page=15`],
+    key,
+    fetchImpl,
+  );
+  for (const photo of json?.photos ?? []) {
+    const id = `p${photo.id}`;
+    const link = pickPhotoUrl(photo);
+    if (!exclude.has(id) && link) return {id, kind: 'image', link, author: photo.photographer ?? ''};
+  }
+  return null;
+}
+
+async function download(url, dest, {timeoutMs = 120_000, maxBytes = 80_000_000, fetchImpl = fetch} = {}) {
+  const response = await fetchImpl(url, {headers: {'User-Agent': USER_AGENT}, redirect: 'follow', signal: AbortSignal.timeout(timeoutMs)});
   if (!response.ok || !response.body) throw new Error(`download failed (HTTP ${response.status})`);
   const size = Number(response.headers.get('content-length'));
   if (size > maxBytes) throw new Error(`file too large (${Math.round(size / 1e6)} MB)`);
   await pipeline(Readable.fromWeb(response.body), fs.createWriteStream(dest));
 }
 
+const queryOf = (scene, episode) => (scene.visual || episode.category || '').toLowerCase().trim();
+
 /**
- * Downloads background clips for the scenes' "visual" keywords into
- * <dir>/assets and records them on each scene as {file, seconds}.
- * Returns credit lines for the description (empty when footage is off).
+ * Gives each scene a background: a Pexels video for its "visual" keywords, or a
+ * Pexels photo when no video matches. Files go to <dir>/assets and each scene
+ * gets bg = {file, kind, seconds}. Returns credit lines for the description
+ * (empty when footage is off). `downloadImpl` is for tests.
  */
-export async function addStockFootage(episode, dir, config, {log = () => {}, fetchImpl = fetch} = {}) {
+export async function addStockFootage(episode, dir, config, {log = () => {}, fetchImpl = fetch, downloadImpl = download} = {}) {
   const key = process.env.PEXELS_API_KEY;
   if (!key || config.stock?.enabled === false) return {scenes: episode.scenes, credits: []};
-  const maxClips = config.stock?.maxClips ?? 5;
+  const maxClips = config.stock?.maxClips ?? 5; // videos are heavy to render; photos are light
+  const maxVisuals = config.stock?.maxVisuals ?? 9;
   const assets = path.join(dir, 'assets');
   fs.mkdirSync(assets, {recursive: true});
 
   const byQuery = new Map();
   const used = new Set();
   const authors = new Set();
+  let videos = 0;
+  let photos = 0;
   for (const scene of episode.scenes) {
-    const query = (scene.visual || episode.category || '').toLowerCase().trim();
-    if (!query || byQuery.has(query) || byQuery.size >= maxClips) continue;
+    const query = queryOf(scene, episode);
+    if (!query || byQuery.has(query) || byQuery.size >= maxVisuals) continue;
     try {
-      const clip = await searchClip(query, key, {exclude: used, fetchImpl});
-      if (!clip) {
+      let found = videos < maxClips ? await searchClip(query, key, {exclude: used, fetchImpl}) : null;
+      if (!found) found = await searchPhoto(query, key, {exclude: used, fetchImpl});
+      if (!found) {
         byQuery.set(query, null);
         continue;
       }
-      const file = `clip-${byQuery.size + 1}.mp4`;
-      await download(clip.link, path.join(assets, file));
-      used.add(clip.id);
-      if (clip.author) authors.add(clip.author);
-      byQuery.set(query, {file, seconds: clip.seconds});
+      const file = found.kind === 'video' ? `clip-${++videos}.mp4` : `photo-${++photos}.jpg`;
+      await downloadImpl(found.link, path.join(assets, file), {fetchImpl});
+      used.add(found.id);
+      if (found.author) authors.add(found.author);
+      byQuery.set(query, {file, kind: found.kind, seconds: found.seconds ?? null});
     } catch (error) {
       log(`  stock footage for "${query}" skipped: ${error.message}`);
       byQuery.set(query, null);
     }
   }
 
-  // Scenes without their own clip borrow the previous scene's.
+  // Scenes without their own picture borrow the previous scene's.
   let previous = null;
   const scenes = episode.scenes.map((scene) => {
-    const clip = byQuery.get((scene.visual || episode.category || '').toLowerCase().trim()) ?? previous;
-    previous = clip ?? previous;
-    return {...scene, bg: clip ?? null};
+    const bg = byQuery.get(queryOf(scene, episode)) ?? previous;
+    previous = bg ?? previous;
+    return {...scene, bg: bg ?? null};
   });
-  const count = [...byQuery.values()].filter(Boolean).length;
-  log(`  stock footage: ${count} clip(s) from Pexels`);
-  return {scenes, credits: count ? [`Stock video from Pexels${authors.size ? ` (${[...authors].join(', ')})` : ''}`] : []};
+  log(`  stock footage from Pexels: ${videos} video(s), ${photos} photo(s)`);
+  const what = videos && photos ? 'Stock video and photos' : videos ? 'Stock video' : 'Stock photos';
+  return {scenes, credits: videos + photos ? [`${what} from Pexels${authors.size ? ` (${[...authors].join(', ')})` : ''}`] : []};
 }
 
 /** Copies a random track from music/ into the episode's assets; returns its file name or null. */
@@ -108,11 +148,11 @@ export function pickMusic(dir, config, random = Math.random) {
   return {file, track};
 }
 
-/** Frees disk space once a Short is uploaded: the clips are only needed for rendering. */
+/** Frees disk space once a Short is uploaded: the clips and photos are only needed for rendering. */
 export function removeRenderAssets(dir) {
   const assets = path.join(dir, 'assets');
   if (!fs.existsSync(assets)) return;
   for (const name of fs.readdirSync(assets)) {
-    if (/^clip-\d+\.mp4$|^music\./.test(name)) fs.rmSync(path.join(assets, name), {force: true});
+    if (/^clip-\d+\.mp4$|^photo-\d+\.jpg$|^music\./.test(name)) fs.rmSync(path.join(assets, name), {force: true});
   }
 }

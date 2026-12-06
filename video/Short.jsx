@@ -21,7 +21,7 @@ export const Short = ({episode, timeline, audioFile, musicFile, musicVolume = 0.
         const duration = Math.max(1, Math.round(timing.end * fps) - from);
         return (
           <Sequence key={i} from={from} durationInFrames={duration}>
-            {scene.bg ? <SceneFootage clip={scene.bg} theme={theme} /> : null}
+            {scene.bg ? <SceneFootage clip={scene.bg} theme={theme} index={i} /> : null}
             <Scene scene={scene} theme={theme} channel={channel} />
           </Sequence>
         );

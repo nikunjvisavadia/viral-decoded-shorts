@@ -7,7 +7,7 @@ import {test} from 'node:test';
 process.env.TRENDSHORTS_DATA_DIR = fs.mkdtempSync(path.join(os.tmpdir(), 'trendshorts-llm-'));
 const {DEFAULTS, merge} = await import('../src/config.mjs');
 const {availableEntries, cooldownUntil, createLlm, nextMidnight} = await import('../src/llm.mjs');
-const {pickFile} = await import('../src/media.mjs');
+const {addStockFootage, pickFile, pickPhotoUrl} = await import('../src/media.mjs');
 
 const KEYS = ['GEMINI_API_KEY', 'OPENROUTER_API_KEY', 'GROQ_API_KEY', 'CLOUDFLARE_ACCOUNT_ID', 'CLOUDFLARE_API_TOKEN', 'ANTHROPIC_API_KEY', 'ANTHROPIC_AUTH_TOKEN'];
 function withKeys(keys) {
@@ -185,4 +185,42 @@ test('Pexels: the tallest portrait MP4 up to 720x1280 is chosen', () => {
   assert.equal(pickFile(video).link, 'hd');
   assert.equal(pickFile({video_files: video.video_files.slice(0, 2)}).link, 'fhd'); // nothing lighter: best available
   assert.equal(pickFile({video_files: [{file_type: 'video/mp4', width: 1920, height: 1080, link: 'x'}]}), null);
+});
+
+test('Pexels photos are cropped to the vertical frame by Pexels itself', () => {
+  assert.equal(
+    pickPhotoUrl({src: {original: 'https://images.pexels.com/photos/1/pexels-photo-1.jpeg', portrait: 'p'}}),
+    'https://images.pexels.com/photos/1/pexels-photo-1.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1920',
+  );
+  assert.equal(pickPhotoUrl({src: {portrait: 'p'}}), 'p');
+  assert.equal(pickPhotoUrl({}), null);
+});
+
+test('each scene gets a video, or a photo when no video matches; credits name the creators', async (t) => {
+  process.env.PEXELS_API_KEY = 'px';
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'trendshorts-media-'));
+  const json = (body) => ({ok: true, status: 200, text: async () => JSON.stringify(body), headers: {get: () => null}});
+  const fetchImpl = async (url) => {
+    const u = String(url);
+    if (u.includes('/videos/search') && u.includes('query=chess%20board')) {
+      return json({videos: [{id: 7, duration: 12, user: {name: 'Ana'}, video_files: [{file_type: 'video/mp4', width: 720, height: 1280, link: 'https://v/7.mp4'}]}]});
+    }
+    if (u.includes('/videos/search')) return json({videos: []});
+    if (u.includes('query=sports')) return json({photos: [{id: 10, photographer: 'Meera', src: {original: 'https://images.pexels.com/photos/10/y.jpeg'}}]});
+    return json({photos: [{id: 9, photographer: 'Ravi', src: {original: 'https://images.pexels.com/photos/9/x.jpeg'}}]});
+  };
+  const downloads = [];
+  const episode = {
+    category: 'Sports',
+    scenes: [{visual: 'chess board'}, {visual: 'trophy'}, {visual: ''}, {visual: 'chess board'}],
+  };
+  const result = await addStockFootage(episode, dir, DEFAULTS, {fetchImpl, downloadImpl: async (link, dest) => downloads.push([link, path.basename(dest)])});
+  assert.deepEqual(result.scenes.map((s) => s.bg?.file), ['clip-1.mp4', 'photo-1.jpg', 'photo-2.jpg', 'clip-1.mp4']);
+  assert.deepEqual(result.scenes.map((s) => s.bg?.kind), ['video', 'image', 'image', 'video']);
+  assert.equal(downloads.length, 3); // the repeated "chess board" is reused; the empty one falls back to the category
+  assert.match(result.credits[0], /^Stock video and photos from Pexels \(Ana, Ravi, Meera\)$/);
+  delete process.env.PEXELS_API_KEY;
+  // Without a key nothing changes.
+  const off = await addStockFootage(episode, dir, DEFAULTS, {fetchImpl});
+  assert.deepEqual(off.credits, []);
 });

@@ -60,7 +60,37 @@ function writeClaim(slot, claim) {
   return claim;
 }
 
-const FINAL = ['published', 'held', 'skipped'];
+const FINAL = ['published', 'held', 'skipped', 'missed'];
+
+/**
+ * Slots from the last day that are past their late-posting limit with no run
+ * at all (the timer never started one). Only counts slots after the first run
+ * ever recorded, so older history is not reported.
+ */
+export function missedSlots(times, timeZone, now = new Date(), {maxLateMinutes = 20, sinceHours = 26} = {}) {
+  const claims = listClaims(3, now);
+  if (!claims.length) return [];
+  const firstRun = Math.min(...claims.map((c) => Date.parse(c.startedAt ?? c.slot)));
+  const recorded = new Set(claims.map((c) => c.slot));
+  return slotInstants(times, timeZone, now).filter(
+    (slot) =>
+      slot.getTime() < now.getTime() - maxLateMinutes * 60_000 &&
+      slot.getTime() > now.getTime() - sinceHours * 3_600_000 &&
+      slot.getTime() > firstRun &&
+      !recorded.has(slot.toISOString()),
+  );
+}
+
+/** Records a slot that never got a run, so it is reported once and shows in "status". */
+export function markMissed(slot) {
+  return writeClaim(slot, {
+    slot: slot.toISOString(),
+    status: 'missed',
+    error: 'no run started for this slot (the timer did not fire)',
+    updatedAt: new Date().toISOString(),
+    notes: [],
+  });
+}
 
 /** Takes the slot for this run, unless it is finished or another live run has it. */
 export function claimSlot(slot, {now = new Date(), staleMinutes = 80} = {}) {
