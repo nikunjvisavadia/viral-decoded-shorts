@@ -294,3 +294,45 @@ Ready for review: run "shorts review", or "shorts approve 20261204-gukesh-battle
 2026-12-06T02:57:27.934Z Slot Sun, 6 Dec, 09:00 am: this slot is already published.
 2026-12-06T10:36:26.131Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-06T10:57:01.400Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-06T14:00:32.182Z 
+=== Slot Sun, 6 Dec, 09:00 pm ===
+2026-12-06T14:00:32.182Z --- attempt 1 of 4
+2026-12-06T14:00:32.301Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-06T14:00:32.301Z Collecting trends...
+2026-12-06T14:00:34.941Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-06T14:00:34.941Z   40 candidate topics kept, 18 filtered out as sensitive or already covered
+2026-12-06T14:06:34.123Z   topics picked by Gemini gemini-4-hydrogen: Scientists Discover Giant Prehistoric Scorpion Bigger Than A Dog | Tiger Escapes Indian Zoo Prompting Search With Drones | Xiaomi 18 Pro Teased Ahead Of Expected India Launch
+2026-12-06T14:06:34.123Z Topic: Scientists Discover Giant Prehistoric Scorpion Bigger Than A Dog
+2026-12-06T14:06:41.840Z   fact pack: 3 sources (0 full articles, plus Wikipedia)
+2026-12-06T14:07:24.269Z   script by Gemini gemini-4-hydrogen: 119 words
+2026-12-06T14:08:04.456Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: 4 problem(s)
+2026-12-06T14:08:04.456Z   rewriting to fix them...
+2026-12-06T14:09:00.456Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-06T14:09:00.456Z AI usage: Gemini gemini-4-hydrogen: 3 requests, 8,981 tokens in, 1,378 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 2 requests, 3,590 tokens in, 7,854 out (all free tiers, $0)
+2026-12-06T14:09:00.457Z Script saved: 20261206-metre-long-scorpions-and-giant-prehistoric-bugs (109 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-06T14:09:00.458Z Recording the narration for 20261206-metre-long-scorpions-and-giant-prehistoric-bugs...
+2026-12-06T14:09:00.581Z   loading voice model onnx-community/Kokoro-82M-v1.0-ONNX (downloads about 90 MB the first time)...
+2026-12-06T14:09:04.263Z   scene 1/6: 3.2s
+2026-12-06T14:09:09.011Z   scene 2/6: 5.6s
+2026-12-06T14:09:15.415Z   scene 3/6: 8.3s
+2026-12-06T14:09:23.745Z   scene 4/6: 11.4s
+2026-12-06T14:09:29.927Z   scene 5/6: 8.0s
+2026-12-06T14:09:34.611Z   scene 6/6: 5.8s
+2026-12-06T14:09:34.646Z Rendering the video for 20261206-metre-long-scorpions-and-giant-prehistoric-bugs...
+2026-12-06T14:09:34.811Z   bundling the video project...
+2026-12-06T14:09:44.701Z   rendering 1329 frames (44.3s)...
+2026-12-06T14:09:44.904Z   0%
+2026-12-06T14:09:54.979Z   10%
+2026-12-06T14:10:05.325Z   20%
+2026-12-06T14:10:14.281Z   30%
+2026-12-06T14:10:23.136Z   40%
+2026-12-06T14:10:31.855Z   50%
+2026-12-06T14:10:40.479Z   60%
+2026-12-06T14:10:49.302Z   70%
+2026-12-06T14:10:58.091Z   80%
+2026-12-06T14:11:07.252Z   90%
+2026-12-06T14:11:12.046Z   100%
+2026-12-06T14:11:12.634Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261206-metre-long-scorpions-and-giant-prehistoric-bugs/video.mp4
+2026-12-06T14:11:12.745Z Uploading 20261206-metre-long-scorpions-and-giant-prehistoric-bugs: "Metre-long scorpions once roamed prehistoric Earth"
+2026-12-06T14:11:14.088Z   uploading 13.1 MB...
+2026-12-06T14:11:15.209Z   done: https://youtube.com/shorts/6tve_P4TMiE (goes public Sun, 6 Dec, 09:00 pm) on channel "Viral Decoded"

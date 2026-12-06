@@ -1,0 +1,155 @@
+{
+  "id": "20261206-metre-long-scorpions-and-giant-prehistoric-bugs",
+  "createdAt": "2026-12-06T14:00:32.300Z",
+  "status": "published",
+  "topic": "Metre-Long Scorpions And Giant Prehistoric Bugs",
+  "category": "Science & Technology",
+  "title": "Metre-long scorpions once roamed prehistoric Earth",
+  "summary": "Millions of years before the first dinosaur arrived, metre-long scorpions, human-sized millipedes, and enormous creepy crawlies the length of polar bears ruled Earth.",
+  "description": "Millions of years before the first dinosaur arrived, metre-long scorpions, human-sized millipedes, and enormous creepy crawlies the length of polar bears ruled Earth.\n\nSources:\nBBC on MSN: https://www.msn.com/en-us/news/other/metre-long-scorpions-and-human-sized-millipedes-the-giant-prehistoric-bugs-that-once-roamed-the-planet/ar-AA2iRcYm",
+  "tags": [
+    "giant scorpion",
+    "prehistoric bugs",
+    "science news",
+    "ancient earth",
+    "paleontology",
+    "dinosaurs",
+    "prehistoric animals",
+    "viral decoded"
+  ],
+  "theme": "ocean",
+  "sourceIds": [
+    "S2"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Imagine seeing a metre-long scorpion crawling towards you.",
+      "show": "Metre-Long Scorpions",
+      "emoji": "🦂",
+      "visual": "scorpion desert sand",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "stat",
+      "say": "Millions of years before the first dinosaur arrived, giant prehistoric bugs roamed the planet.",
+      "show": "Older Than Dinosaurs",
+      "emoji": "🦴",
+      "visual": "fossil rock museum",
+      "statValue": "Millions",
+      "statLabel": "Years before the first dinosaur",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "Reports describe these prehistoric scorpions as metre-long creatures, while some enormous creepy crawlies were the length of polar bears.",
+      "show": "Length Of Polar Bears",
+      "emoji": "🐻‍❄️",
+      "visual": "polar bear snow ice",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "list",
+      "say": "It was not alone either. Millions of years before dinosaurs arrived, enormous creepy crawlies ruled Earth, including human-sized millipedes and bugs the length of polar bears.",
+      "show": "Giants Before Dinosaurs",
+      "emoji": "🐛",
+      "visual": "prehistoric jungle forest",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Metre-long scorpions",
+        "Human-sized millipedes",
+        "Giant prehistoric bugs"
+      ]
+    },
+    {
+      "layout": "point",
+      "say": "Long before dinosaurs walked the planet, giant bugs were the ones in charge. Finds like this show just how different ancient Earth was.",
+      "show": "Bugs Ruled Earth",
+      "emoji": "🌍",
+      "visual": "earth space globe",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "outro",
+      "say": "Would you survive on an Earth ruled by giant scorpions? Tell us in the comments and follow for more.",
+      "show": "Comment And Follow",
+      "emoji": "💬",
+      "visual": "prehistoric nature landscape",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    }
+  ],
+  "angle": "What have scientists discovered about the giant scorpion that roamed Earth 415 million years ago?",
+  "whyNow": "The Indian Express reported seven hours ago that scientists identified a prehistoric scorpion bigger than a dog.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "giant scorpion 415 million years",
+    "trend": {
+      "title": "‘Bigger than a dog’: Scientists identify giant scorpion that roamed Earth 415 million years ago",
+      "kind": "news:science",
+      "detail": "science news, The Indian Express, 7h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "‘Bigger than a dog’: Scientists identify giant scorpion that roamed Earth 415 million years ago",
+        "publisher": "The Indian Express",
+        "date": "2026-12-05T22:57:00.000Z",
+        "url": "https://indianexpress.com/article/lifestyle/pets-animals/bigger-than-a-dog-scientists-identify-giant-scorpion-that-roamed-earth-415-million-years-ago-10986566/"
+      },
+      {
+        "id": "S2",
+        "title": "Metre-long scorpions and human-sized millipedes: The giant prehistoric bugs that once roamed the planet",
+        "publisher": "BBC on MSN",
+        "date": "2026-12-04T02:00:00.000Z",
+        "url": "https://www.msn.com/en-us/news/other/metre-long-scorpions-and-human-sized-millipedes-the-giant-prehistoric-bugs-that-once-roamed-the-planet/ar-AA2iRcYm"
+      },
+      {
+        "id": "S3",
+        "title": "Chessington World of Adventures (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Chessington_World_of_Adventures"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-06T14:11:15.208Z",
+  "voice": {
+    "engine": "kokoro",
+    "speed": 1,
+    "seconds": 44.27
+  },
+  "music": null,
+  "credits": [],
+  "video": {
+    "seconds": 44.3
+  },
+  "reviewedAt": "2026-12-06T14:11:12.635Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "6tve_P4TMiE",
+    "url": "https://youtube.com/shorts/6tve_P4TMiE",
+    "privacy": "private",
+    "publishAt": "2026-12-06T15:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-06",
+    "uploadedAt": "2026-12-06T14:11:15.208Z"
+  }
+}
