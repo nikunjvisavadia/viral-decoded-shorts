@@ -1,0 +1,16 @@
+{
+  "slot": "2026-12-06T03:30:00.000Z",
+  "status": "published",
+  "pid": 2560,
+  "attempts": 1,
+  "startedAt": "2026-12-06T02:00:31.799Z",
+  "updatedAt": "2026-12-06T02:05:13.001Z",
+  "notes": [
+    "2026-12-06T02:01:52.789Z script 20261206-epic-games-unveils-new-fortnite-infinite-mode",
+    "2026-12-06T02:05:13.001Z scheduled"
+  ],
+  "episodeId": "20261206-epic-games-unveils-new-fortnite-infinite-mode",
+  "videoId": "4WMB06mFU4g",
+  "url": "https://youtube.com/shorts/4WMB06mFU4g",
+  "error": null
+}
