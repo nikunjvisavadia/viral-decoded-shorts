@@ -343,3 +343,46 @@ Ready for review: run "shorts review", or "shorts approve 20261204-gukesh-battle
 2026-12-06T18:57:26.204Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-06T19:27:54.829Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-06T19:31:48.835Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-06T21:15:40.602Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-06T21:15:40.602Z Collecting trends...
+2026-12-06T21:15:42.761Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-06T21:15:42.761Z   40 candidate topics kept, 23 filtered out as sensitive or already covered
+2026-12-06T21:15:54.682Z   topics picked by Gemini gemini-4-hydrogen: Marvel Drops First Seven-Minute Avengers Doomsday Clip | Max Verstappen Wins 2026 Abu Dhabi Grand Prix | Major Flagship Smartphones Launching In India This December
+2026-12-06T21:15:54.682Z Topic: Marvel Drops First Seven-Minute Avengers Doomsday Clip
+2026-12-06T21:16:00.273Z   fact pack: 7 sources (2 full articles, plus Wikipedia)
+2026-12-06T21:17:43.430Z   script by Gemini gemini-4-hydrogen: 108 words
+2026-12-06T21:18:14.666Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: 2 problem(s)
+2026-12-06T21:18:14.666Z   rewriting to fix them...
+2026-12-06T21:18:56.461Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-06T21:18:56.462Z AI usage: Gemini gemini-4-hydrogen: 3 requests, 11,939 tokens in, 2,024 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 2 requests, 6,335 tokens in, 8,905 out (all free tiers, $0)
+2026-12-06T21:18:56.463Z Script saved: 20261206-marvel-drops-first-seven-minute-avengers-doomsda (107 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-06T21:18:56.463Z Recording the narration for 20261206-marvel-drops-first-seven-minute-avengers-doomsda...
+2026-12-06T21:19:05.678Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-06T21:19:10.965Z   Google voice gemini-3.8-flash-tts (Kore): 34.3s, 93% of words recognised
+2026-12-06T21:19:10.966Z   scene 1/7: 6.5s
+2026-12-06T21:19:10.967Z   scene 2/7: 5.2s
+2026-12-06T21:19:10.967Z   scene 3/7: 4.0s
+2026-12-06T21:19:10.968Z   scene 4/7: 4.3s
+2026-12-06T21:19:10.969Z   scene 5/7: 4.4s
+2026-12-06T21:19:10.969Z   scene 6/7: 4.9s
+2026-12-06T21:19:10.969Z   scene 7/7: 3.6s
+2026-12-06T21:19:10.971Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-06T21:19:11.132Z   picture for scene 1 skipped: Cloudflare image generation failed (HTTP 429): AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (ca48dff9-ae04-45bc-a5a0-b06800b640ce)
+2026-12-06T21:19:11.132Z   AI pictures: 0 made, 1 failed
+2026-12-06T21:19:11.133Z Rendering the video for 20261206-marvel-drops-first-seven-minute-avengers-doomsda...
+2026-12-06T21:19:11.337Z   bundling the video project...
+2026-12-06T21:19:23.792Z   rendering 1055 frames (35.2s)...
+2026-12-06T21:19:24.037Z   0%
+2026-12-06T21:19:31.850Z   10%
+2026-12-06T21:19:40.668Z   20%
+2026-12-06T21:19:48.676Z   30%
+2026-12-06T21:19:56.005Z   40%
+2026-12-06T21:20:03.280Z   50%
+2026-12-06T21:20:10.621Z   60%
+2026-12-06T21:20:17.703Z   70%
+2026-12-06T21:20:25.218Z   80%
+2026-12-06T21:20:32.496Z   90%
+2026-12-06T21:20:36.343Z   100%
+2026-12-06T21:20:37.136Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261206-marvel-drops-first-seven-minute-avengers-doomsda/video.mp4
+2026-12-06T21:20:37.137Z 
+Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-first-seven-minute-avengers-doomsda".

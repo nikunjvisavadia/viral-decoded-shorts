@@ -1,0 +1,195 @@
+{
+  "id": "20261206-marvel-drops-first-seven-minute-avengers-doomsda",
+  "createdAt": "2026-12-06T21:15:40.601Z",
+  "status": "rendered",
+  "topic": "Marvel Drops First Seven-Minute Avengers Doomsday Clip",
+  "category": "Film & Animation",
+  "title": "What Happens in the New Avengers Doomsday Loki Clip",
+  "summary": "Marvel screened a seven-minute clip from Avengers: Doomsday at a fan event in Australia. The footage reveals how Loki warns Steve Rogers and Peggy Carter about the TVA and helps them escape.",
+  "description": "Marvel screened a seven-minute clip from Avengers: Doomsday at a fan event in Australia. The footage reveals how Loki warns Steve Rogers and Peggy Carter about the TVA and helps them escape.\n\nSources:\nFlickering Myth: https://www.flickeringmyth.com/marvels-avengers-doomsday-unveils-first-clip-and-official-promotional-images/\nMaxblizz: https://maxblizz.com/avengers-doomsday-7-minute-footage-loki-steve-peggy/\nThe Direct: https://thedirect.com/article/avengers-doomsday-tva-steve-peggy-loki\nWikipedia: https://en.wikipedia.org/wiki/Marketing_of_Avengers%3A_Doomsday",
+  "tags": [
+    "Avengers Doomsday",
+    "Loki",
+    "Steve Rogers",
+    "Peggy Carter",
+    "TVA",
+    "Marvel Studios",
+    "MCU",
+    "Doctor Doom"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S3",
+    "S6",
+    "S7"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Marvel just screened Avengers Doomsday footage featuring a 7-minute Loki clip, and he is saving Steve Rogers.",
+      "show": "7-Minute Doomsday Clip",
+      "emoji": "🎬",
+      "visual": "cinema spotlight",
+      "picture": "A glowing golden portal opens in the center of a cozy, dimly lit wooden living room at night, casting dramatic shadows.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "point",
+      "say": "At a fan event in Australia, Marvel showed footage picking up right after Endgame Encore.",
+      "show": "Gold Coast Reveal",
+      "emoji": "🌏",
+      "visual": "audience dark theater",
+      "picture": "A large, excited crowd seen from behind sitting in a dark auditorium facing a bright golden spotlight in the center.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "point",
+      "say": "Loki walks into Steve and Peggy's home wearing his T V A uniform to warn them.",
+      "show": "Loki Returns",
+      "emoji": "⏳",
+      "visual": "mysterious doorway silhouette",
+      "picture": "A mysterious tall silhouette wearing a long trench coat stands in the center of a softly lit hallway doorway at dusk.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "point",
+      "say": "He says staying together disturbed the multiverse, so the T V A is coming to hunt them.",
+      "show": "Multiverse In Danger",
+      "emoji": "🌀",
+      "visual": "cosmic space nebula",
+      "picture": "Swirling glowing timelines and cosmic energy ribbons branch out from a bright orb in the center of deep dark space.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "stat",
+      "say": "Loki helps them escape, and the story jumps 12 years ahead to a quiet farm.",
+      "show": "A Quiet Escape",
+      "emoji": "🌾",
+      "visual": "countryside farm sunset",
+      "picture": "A peaceful wooden farmhouse surrounded by golden wheat fields sits in the center under a warm sunset sky.",
+      "statValue": "12 yrs",
+      "statLabel": "Time jump after escaping",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "point",
+      "say": "With Doctor Doom also coming, the full film releases December 18, 2026.",
+      "show": "December 18 Release",
+      "emoji": "🗓️",
+      "visual": "dramatic dark mist",
+      "picture": "A gleaming metallic green and silver mask rests in the center on a dark stone pedestal surrounded by swirling mist.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "outro",
+      "say": "Are you excited to see Loki team up with Steve? Follow for more trending stories!",
+      "show": "Comment And Follow",
+      "emoji": "👇",
+      "visual": "starry night sky",
+      "picture": "A glowing purple and gold hourglass floats in the center of a starry cosmic background with sparkling light particles.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    }
+  ],
+  "angle": "What happens in the new Avengers Doomsday clip featuring Loki and the TVA?",
+  "whyNow": "Google searches for Loki spiked in India after Marvel released a seven-minute Avengers: Doomsday scene showing Loki stepping in to save Steve and Peggy from the TVA.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Avengers Doomsday Loki clip",
+    "trend": {
+      "title": "loki",
+      "kind": "search",
+      "detail": "100+ Google searches, started 0h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Marvel’s Avengers: Doomsday unveils official promotional images and first clip",
+        "publisher": "Flickering Myth",
+        "date": "2026-12-05T17:50:00.000Z",
+        "url": "https://www.flickeringmyth.com/marvels-avengers-doomsday-unveils-first-clip-and-official-promotional-images/"
+      },
+      {
+        "id": "S2",
+        "title": "Avengers: Doomsday Leaked Footage Hints at Sentinel Battle and Trouble for Loki",
+        "publisher": "Around Prague",
+        "date": "2026-12-05T14:25:00.000Z",
+        "url": "https://aroundprague.cz/en/news/curious/avengers-doomsday-leaked-footage-hints-at-sentinel-battle-and-trouble-for-loki"
+      },
+      {
+        "id": "S3",
+        "title": "Avengers: Doomsday’s New 7-Minute Scene Reveals What Happened After Loki Interrupted Steve and Peggy’s Dance",
+        "publisher": "Maxblizz",
+        "date": "2026-12-04T11:45:00.000Z",
+        "url": "https://maxblizz.com/avengers-doomsday-7-minute-footage-loki-steve-peggy/"
+      },
+      {
+        "id": "S4",
+        "title": "Avengers: Doomsday Officially Reveals a Second Threat to Steve Rogers After RDJ’s Doctor Doom",
+        "publisher": "FandomWire",
+        "date": "2026-12-04T05:38:00.000Z",
+        "url": "https://fandomwire.com/avengers-doomsday-second-threat-steve-rogers-doctor-doom/"
+      },
+      {
+        "id": "S5",
+        "title": "Here’s The First Full ‘Avengers: Doomsday’ Clip From Marvel",
+        "publisher": "Forbes",
+        "date": null,
+        "url": "https://www.forbes.com/sites/paultassi/2026/12/04/heres-the-first-full-avengers-doomsday-clip-from-marvel/"
+      },
+      {
+        "id": "S6",
+        "title": "Avengers: Doomsday's New 7-Minute Scene Shows The TVA Invading Steve & Peggy's Home When Loki Comes To Save Them",
+        "publisher": "The Direct",
+        "date": null,
+        "url": "https://thedirect.com/article/avengers-doomsday-tva-steve-peggy-loki"
+      },
+      {
+        "id": "S7",
+        "title": "Marketing of Avengers: Doomsday (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Marketing_of_Avengers%3A_Doomsday"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-06T21:20:37.136Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 35.14
+  },
+  "music": null,
+  "credits": [],
+  "aiImages": false,
+  "video": {
+    "seconds": 35.17
+  }
+}
