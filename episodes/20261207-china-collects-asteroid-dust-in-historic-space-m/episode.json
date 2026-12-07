@@ -1,0 +1,212 @@
+{
+  "id": "20261207-china-collects-asteroid-dust-in-historic-space-m",
+  "createdAt": "2026-12-07T11:47:39.992Z",
+  "status": "published",
+  "topic": "China Collects Asteroid Dust in Historic Space Mission",
+  "category": "Science & Technology",
+  "title": "How China Collected Asteroid Dust 1 Billion Km Away",
+  "summary": "China's Tianwen-2 spacecraft has successfully collected samples from asteroid Kamo'oalewa, making China the third nation to pull off an asteroid sampling mission. Here is how the probe grabbed the dust and why scientists think this space rock might be a piece of our Moon.",
+  "description": "China's Tianwen-2 spacecraft has successfully collected samples from asteroid Kamo'oalewa, making China the third nation to pull off an asteroid sampling mission. Here is how the probe grabbed the dust and why scientists think this space rock might be a piece of our Moon.\n\nSources:\nBusiness Standard: https://www.business-standard.com/world-news/china-tianwen-2-asteroid-samples-kamooalewa-moon-fragment-126120700820_1.html\nETV Bharat: https://www.etvbharat.com/en/technology/cnsa-tianwen-2-spacecraft-kamooalewa-asteoroid-2016-ho3-xichang-satellite-launch-centre-311p-panstarrs-enn26120704626\nNDTV: https://www.ndtv.com/science/china-makes-space-history-collects-samples-from-asteroid-suspected-to-be-moon-fragment-12428016\nWikipedia: https://en.wikipedia.org/wiki/Sample-return_mission",
+  "tags": [
+    "China space mission",
+    "Tianwen 2",
+    "asteroid sample",
+    "Kamooalewa",
+    "space news",
+    "astronomy",
+    "science",
+    "Moon fragment"
+  ],
+  "theme": "ocean",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S5",
+    "S7"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "China just grabbed dust from an asteroid that could be a piece of our Moon.",
+      "show": "A Piece Of The Moon?",
+      "emoji": "🌕",
+      "visual": "asteroid deep space",
+      "picture": "A robotic space probe hovering above a rugged grey asteroid in deep space, with a glowing crescent Moon visible in the starry dark background.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "stat",
+      "say": "On December 5, China's Tianwen 2 probe touched down on asteroid Kamooalewa after a 1 billion kilometre trip.",
+      "show": "Tianwen 2 Touches Down",
+      "emoji": "🚀",
+      "visual": "spacecraft orbit planet",
+      "picture": "A sleek metallic spacecraft descending vertically toward the rocky, cratered surface of a small asteroid in the centre of a starry black cosmos.",
+      "statValue": "1B km",
+      "statLabel": "Journey to the asteroid",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "list",
+      "say": "China is now only the third country to collect asteroid samples, after the United States and Japan.",
+      "show": "Only 3 Nations",
+      "emoji": "🌍",
+      "visual": "earth from space",
+      "picture": "Three glowing orbital paths converging around a floating rocky asteroid in deep space, illuminated by soft blue starlight against a dark cosmic backdrop.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "United States",
+        "Japan",
+        "China"
+      ],
+      "bg": null
+    },
+    {
+      "layout": "point",
+      "say": "Hovering 30 metres up, it matched the rock's spin and used brushes and gas jets to grab dust.",
+      "show": "Brushes And Gas Jets",
+      "emoji": "⚙️",
+      "visual": "robotic arm technology",
+      "picture": "Close up of a robotic sampling arm with fine brushes and tiny puffs of gas touching the dusty grey surface of a rotating asteroid.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "point",
+      "say": "Its reflected light matches Moon rocks from Nasa's Apollo missions, hinting an ancient impact knocked it off the Moon.",
+      "show": "Matches Apollo Moon Rocks",
+      "emoji": "✨",
+      "visual": "moon surface craters",
+      "picture": "A bright beam of sunlight reflecting off a jagged asteroid in space, mirroring the pale grey glow of the nearby Moon in the centre.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "point",
+      "say": "Bringing these samples back to Earth could help scientists unlock the Moon's ancient history.",
+      "show": "Unlocking Lunar History",
+      "emoji": "🔬",
+      "visual": "science laboratory microscope",
+      "picture": "A small sealed metallic sample capsule glowing warmly as it floats above a bright blue Earth, surrounded by stars in quiet deep space.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "outro",
+      "say": "What would you ask scientists to test first on this space dust? Follow for more trending stories!",
+      "show": "Comment And Follow",
+      "emoji": "💬",
+      "visual": "night sky stars",
+      "picture": "Hands in protective white gloves holding a glowing glass vial filled with dark sparkling space dust inside a clean, softly lit laboratory.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    }
+  ],
+  "angle": "How did China become only the third nation to collect asteroid dust, and why do scientists study it?",
+  "whyNow": "China just became the third country to collect dust from an asteroid, trending across both science and entertainment news in India today.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "China asteroid dust sample mission",
+    "trend": {
+      "title": "China becomes third nation to collect dust from an asteroid",
+      "kind": "news:science",
+      "detail": "science news, The Hindu, 3h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "China collects asteroid samples from rock that may be a Moon fragment",
+        "publisher": "Business Standard",
+        "date": "2026-12-07T03:31:00.000Z",
+        "url": "https://www.business-standard.com/world-news/china-tianwen-2-asteroid-samples-kamooalewa-moon-fragment-126120700820_1.html"
+      },
+      {
+        "id": "S2",
+        "title": "China Becomes Third Country To Collect Asteroid Samples As Tianwen-2 Touches Down On Kamo'oalewa",
+        "publisher": "ETV Bharat",
+        "date": "2026-12-07T02:43:00.000Z",
+        "url": "https://www.etvbharat.com/en/technology/cnsa-tianwen-2-spacecraft-kamooalewa-asteoroid-2016-ho3-xichang-satellite-launch-centre-311p-panstarrs-enn26120704626"
+      },
+      {
+        "id": "S3",
+        "title": "China becomes third nation to collect dust from an asteroid",
+        "publisher": "The Hindu",
+        "date": "2026-12-07T00:50:00.000Z",
+        "url": "https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece"
+      },
+      {
+        "id": "S4",
+        "title": "China’s Tianwen-2 Space Probe Plucks A Sample From The Surface Of An Asteroid | Video",
+        "publisher": "News18",
+        "date": "2026-12-06T23:19:00.000Z",
+        "url": "https://www.news18.com/world/chinas-tianwen-2-space-probe-plucks-a-sample-from-the-surface-of-an-asteroid-video-ws-l-10455551.html"
+      },
+      {
+        "id": "S5",
+        "title": "China Makes Space History, Collects Samples From Asteroid Suspected To Be Moon Fragment",
+        "publisher": "NDTV",
+        "date": "2026-12-06T23:18:00.000Z",
+        "url": "https://www.ndtv.com/science/china-makes-space-history-collects-samples-from-asteroid-suspected-to-be-moon-fragment-12428016"
+      },
+      {
+        "id": "S6",
+        "title": "WATCH: China's Tianwen-2 Spacecraft Touches Down On Asteroid Kamo'oalewa 1,000,000,000 Km Away To Collect Samples",
+        "publisher": "thedailyjagran.com",
+        "date": "2026-12-06T22:05:00.000Z",
+        "url": "https://www.thedailyjagran.com/world/news/china-tianwen-2-spacecraft-touches-down-on-asteroid-kamooalewa-to-collect-samples-10338896"
+      },
+      {
+        "id": "S7",
+        "title": "Sample-return mission (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Sample-return_mission"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-07T11:54:11.652Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 51.18
+  },
+  "music": null,
+  "credits": [],
+  "aiImages": false,
+  "video": {
+    "seconds": 51.2
+  },
+  "reviewedAt": "2026-12-07T11:54:08.776Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "rNnYkdr6Hps",
+    "url": "https://youtube.com/shorts/rNnYkdr6Hps",
+    "privacy": "private",
+    "publishAt": "2026-12-07T12:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-07",
+    "uploadedAt": "2026-12-07T11:54:11.652Z"
+  }
+}

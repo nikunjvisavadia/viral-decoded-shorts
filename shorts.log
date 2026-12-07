@@ -440,3 +440,48 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-07T07:05:12.149Z Uploading 20261207-india-sweeps-all-30-golds-at-commonwealth-wrestl: "How India swept all 30 golds at Commonwealth Wrestling"
 2026-12-07T07:05:13.687Z   uploading 13.9 MB...
 2026-12-07T07:05:14.473Z   done: https://youtube.com/shorts/f2gcnny7P4w (goes public Mon, 7 Dec, 01:00 pm) on channel "Viral Decoded"
+2026-12-07T11:47:39.855Z 
+=== Slot Mon, 7 Dec, 06:00 pm ===
+2026-12-07T11:47:39.855Z --- attempt 1 of 4
+2026-12-07T11:47:39.993Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-07T11:47:39.993Z Collecting trends...
+2026-12-07T11:47:41.707Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 21
+2026-12-07T11:47:41.707Z   40 candidate topics kept, 19 filtered out as sensitive or already covered
+2026-12-07T11:49:35.404Z   topics picked by Gemini gemini-4-hydrogen: China Collects Asteroid Dust in Historic Space Mission | Spider-Man Beyond the Spider-Verse Official Trailer Releases | Year's Best Meteor Shower Peaks in Night Sky
+2026-12-07T11:49:35.404Z Topic: China Collects Asteroid Dust in Historic Space Mission
+2026-12-07T11:49:43.392Z   fact pack: 7 sources (3 full articles, plus Wikipedia)
+2026-12-07T11:50:29.323Z   script by Gemini gemini-4-hydrogen: 118 words
+2026-12-07T11:51:23.095Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-07T11:51:23.096Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 7,770 tokens in, 1,024 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 3,386 tokens in, 5,890 out (all free tiers, $0)
+2026-12-07T11:51:23.097Z Script saved: 20261207-china-collects-asteroid-dust-in-historic-space-m (118 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-07T11:51:23.098Z Recording the narration for 20261207-china-collects-asteroid-dust-in-historic-space-m...
+2026-12-07T11:51:35.542Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-07T11:51:42.549Z   Google voice gemini-3.8-flash-tts (Kore): 50.5s, 99% of words recognised
+2026-12-07T11:51:42.551Z   scene 1/7: 13.0s
+2026-12-07T11:51:42.551Z   scene 2/7: 7.7s
+2026-12-07T11:51:42.552Z   scene 3/7: 5.6s
+2026-12-07T11:51:42.554Z   scene 4/7: 5.8s
+2026-12-07T11:51:42.554Z   scene 5/7: 6.9s
+2026-12-07T11:51:42.555Z   scene 6/7: 5.0s
+2026-12-07T11:51:42.555Z   scene 7/7: 4.9s
+2026-12-07T11:51:42.557Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-07T11:51:42.708Z   picture for scene 1 skipped: Cloudflare image generation failed (HTTP 429): AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (f5c6475a-fd77-4e7a-acb3-50abbb3e29ad)
+2026-12-07T11:51:42.708Z   AI pictures: 0 made, 1 failed
+2026-12-07T11:51:42.709Z Rendering the video for 20261207-china-collects-asteroid-dust-in-historic-space-m...
+2026-12-07T11:51:42.914Z   bundling the video project...
+2026-12-07T11:51:55.765Z   rendering 1536 frames (51.2s)...
+2026-12-07T11:51:56.003Z   0%
+2026-12-07T11:52:10.547Z   10%
+2026-12-07T11:52:26.270Z   20%
+2026-12-07T11:52:39.958Z   30%
+2026-12-07T11:52:53.695Z   40%
+2026-12-07T11:53:06.345Z   50%
+2026-12-07T11:53:20.012Z   60%
+2026-12-07T11:53:33.390Z   70%
+2026-12-07T11:53:47.206Z   80%
+2026-12-07T11:54:01.041Z   90%
+2026-12-07T11:54:08.033Z   100%
+2026-12-07T11:54:08.774Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261207-china-collects-asteroid-dust-in-historic-space-m/video.mp4
+2026-12-07T11:54:08.783Z Uploading 20261207-china-collects-asteroid-dust-in-historic-space-m: "How China Collected Asteroid Dust 1 Billion Km Away"
+2026-12-07T11:54:10.856Z   uploading 14.8 MB...
+2026-12-07T11:54:11.653Z   done: https://youtube.com/shorts/rNnYkdr6Hps (goes public Mon, 7 Dec, 06:00 pm) on channel "Viral Decoded"
