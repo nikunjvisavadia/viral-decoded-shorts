@@ -48,7 +48,14 @@ export const DEFAULTS = {
   },
   // llm.providers: the AI chain; see DEFAULT_CHAIN in src/llm.mjs (used when this is not set).
   llm: {},
-  publish: {privacy: 'public', slots: ['09:00', '13:00', '18:00', '21:00'], addShortsHashtag: true, containsSyntheticMedia: false},
+  publish: {
+    privacy: 'public',
+    slots: ['09:00', '13:00', '18:00', '21:00'],
+    addShortsHashtag: true,
+    hashtags: [], // the channel's own, added to every Short after the story's
+    maxHashtags: 15, // YouTube ignores all hashtags on a video that has too many
+    containsSyntheticMedia: false,
+  },
 };
 
 function isObject(value) {

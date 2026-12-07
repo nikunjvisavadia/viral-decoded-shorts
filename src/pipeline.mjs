@@ -110,8 +110,9 @@ export async function stepVoice(config, id, log) {
 }
 
 /**
- * Pictures behind each scene (AI pictures if Cloudflare is set up, otherwise
- * stock footage if a Pexels key is), music, and the final description with credits.
+ * Pictures behind each scene (AI pictures from Hugging Face or Cloudflare; stock
+ * footage if a Pexels key is set and no AI picture could be made), music, and
+ * the final description with credits.
  */
 export async function stepMedia(config, id, log) {
   const episode = loadEpisode(id);

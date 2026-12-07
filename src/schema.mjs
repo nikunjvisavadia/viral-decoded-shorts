@@ -35,13 +35,14 @@ export const topicSchema = {
 export const episodeSchema = {
   type: 'object',
   additionalProperties: false,
-  required: ['topic', 'category', 'title', 'summary', 'tags', 'theme', 'sourceIds', 'scenes'],
+  required: ['topic', 'category', 'title', 'summary', 'tags', 'hashtags', 'theme', 'sourceIds', 'scenes'],
   properties: {
     topic: {type: 'string'},
     category: {type: 'string', enum: CATEGORY_NAMES},
     title: {type: 'string'},
     summary: {type: 'string'},
     tags: {type: 'array', items: {type: 'string'}},
+    hashtags: {type: 'array', items: {type: 'string'}},
     theme: {type: 'string', enum: THEME_NAMES},
     sourceIds: {type: 'array', items: {type: 'string'}},
     scenes: {
@@ -71,6 +72,62 @@ const text = (value) => (typeof value === 'string' ? value.replace(/\s+/g, ' ').
 // Country flags are built from "regional indicator" letters. Windows has no
 // flag pictures, so 🇮🇳 would render as the letters "IN": drop them.
 const noFlags = (value) => text(value).replace(/[\u{1F1E6}-\u{1F1FF}]/gu, '');
+
+/**
+ * One hashtag without the "#": letters and digits only, several words joined
+ * in CamelCase ("box office" -> "BoxOffice"). "" if it is unusable (YouTube
+ * needs at least one letter).
+ */
+export function cleanHashtag(value) {
+  const words = String(value ?? '')
+    .split(/[^\p{L}\p{M}\p{N}]+/u)
+    .filter(Boolean);
+  // Capitals only where a word has none ("moon" -> "Moon", but "iPhone" stays).
+  const tag = words.map((w) => (w === w.toLowerCase() ? w[0].toUpperCase() + w.slice(1) : w)).join('');
+  return tag.length >= 2 && tag.length <= 30 && /\p{L}/u.test(tag) ? tag : '';
+}
+
+function cleanHashtags(list, max = 10) {
+  const out = [];
+  for (const tag of (Array.isArray(list) ? list : []).map(cleanHashtag)) {
+    if (tag && !out.some((t) => t.toLowerCase() === tag.toLowerCase())) out.push(tag);
+  }
+  return out.slice(0, max);
+}
+
+// A broad hashtag for each YouTube category.
+const CATEGORY_HASHTAGS = {
+  'Film & Animation': 'Movies',
+  'Autos & Vehicles': 'Cars',
+  Music: 'Music',
+  'Pets & Animals': 'Animals',
+  Sports: 'Sports',
+  'Travel & Events': 'Travel',
+  Gaming: 'Gaming',
+  'People & Blogs': 'Viral',
+  Comedy: 'Comedy',
+  Entertainment: 'Entertainment',
+  'News & Politics': 'News',
+  'Howto & Style': 'Lifestyle',
+  Education: 'Facts',
+  'Science & Technology': 'Tech',
+  'Nonprofits & Activism': 'Awareness',
+};
+
+/**
+ * The hashtags for the description: the story's own first (from the writer,
+ * or its short search tags for older scripts), then the category's, then the
+ * channel's fixed ones from publish.hashtags (and "Shorts"). At most
+ * publish.maxHashtags, never over 15: YouTube ignores every hashtag on a video
+ * that has too many.
+ */
+export function hashtagsFor(episode, publish = {}) {
+  const max = Math.min(publish.maxHashtags ?? 15, 15);
+  const own = episode.hashtags?.length ? episode.hashtags : (episode.tags ?? []).filter((t) => t.split(/\s+/).length <= 3);
+  const fixed = cleanHashtags([CATEGORY_HASHTAGS[episode.category], ...(publish.hashtags ?? []), publish.addShortsHashtag ? 'Shorts' : ''], 15);
+  const topic = cleanHashtags(own, 15).filter((t) => !fixed.some((f) => f.toLowerCase() === t.toLowerCase()));
+  return [...topic.slice(0, Math.max(0, max - fixed.length)), ...fixed].slice(0, max);
+}
 
 /** Tidies model output (or a hand-written script) into the exact shape the pipeline expects. */
 export function cleanEpisode(raw) {
@@ -103,6 +160,7 @@ export function cleanEpisode(raw) {
     summary: String(raw?.summary ?? '').replace(/[<>]/g, '').trim(),
     description: String(raw?.description ?? '').replace(/[<>]/g, '').trim(),
     tags,
+    hashtags: cleanHashtags(raw?.hashtags),
     theme: THEME_NAMES.includes(raw?.theme) ? raw.theme : 'ocean',
     sourceIds: (Array.isArray(raw?.sourceIds) ? raw.sourceIds : []).map((id) => text(id).toUpperCase()).filter((id) => /^S\d+$/.test(id)),
     scenes,

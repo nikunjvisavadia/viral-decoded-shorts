@@ -79,6 +79,7 @@ Also fill in:
 - title: under 70 characters, specific, not in capitals, and nothing the video does not deliver.
 - summary: two or three sentences describing the Short for the video description. No links.
 - tags: 6 to 10 search terms without the # sign.
+- hashtags: 6 to 9 hashtags for the description, without the # sign and without spaces (CamelCase for several words, e.g. "BoxOffice"), most specific first: the story's main subject (the name of the film, show, team, game, event, product or place), then words people search when following this story. Only hashtags that truly fit the story. Leave out general ones such as Shorts, Trending, India, Viral or News: they are added automatically.
 - theme: the colour mood that suits the topic. ember = sport, energy, entertainment. ocean = technology, science. neon = internet culture, gaming, music. forest = nature, travel, food. royal = business, history, culture.
 - sourceIds: the ids of the sources your facts come from, e.g. ["S1", "S3"].
 

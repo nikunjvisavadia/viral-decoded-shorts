@@ -13,6 +13,8 @@
     "privacy": "public",
     "slots": ["09:00", "13:00", "18:00", "21:00"],
     "addShortsHashtag": true,
+    "hashtags": ["ViralDecoded", "Trending", "TrendingNow", "India"],
+    "maxHashtags": 15,
     "containsSyntheticMedia": false
   },
   "pipeline": {
@@ -80,9 +82,14 @@
   },
   "visuals": {
     "source": "ai",
+    "space": "https://black-forest-labs-flux-1-schnell.hf.space",
+    "width": 768,
+    "height": 1344,
     "model": "@cf/black-forest-labs/flux-1-schnell",
     "steps": 4,
-    "maxImages": 4,
+    "maxImages": 10,
+    "maxCloudflare": 4,
+    "timeBudgetSeconds": 480,
     "style": "cinematic digital illustration, dramatic lighting, rich vivid colour, highly detailed, main subject centred in the frame, plain unmarked surfaces, no signage, no text, no letters, no numbers, no logos, no watermark"
   },
   "stock": {

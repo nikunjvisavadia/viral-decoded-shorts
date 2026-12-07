@@ -83,7 +83,7 @@ async function doctor(config, flags) {
   const {scheduleStatus} = await import('../src/schedule.mjs');
   const {formatTime} = await import('../src/pipeline.mjs');
   const {slotInstants, slotTimes} = await import('../src/slots.mjs');
-  const {aiImagesConfigured} = await import('../src/images.mjs');
+  const {aiImagesConfigured, cloudflareConfigured} = await import('../src/images.mjs');
 
   const major = Number(process.versions.node.split('.')[0]);
   row(major >= 20, 'Node.js 20 or newer', `found ${process.versions.node}`);
@@ -120,8 +120,12 @@ async function doctor(config, flags) {
   } else {
     row(true, 'Voice', `${config.voice.engine} "${config.voice.voice}"`);
   }
-  const aiPictures = aiImagesConfigured() && (config.visuals?.source ?? 'ai') === 'ai';
-  row(aiPictures ? true : null, 'AI pictures (Cloudflare)', aiPictures ? '' : config.visuals?.source && config.visuals.source !== 'ai' ? `off (visuals.source is "${config.visuals.source}")` : 'recommended: free CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN (README step 3)');
+  const aiPictures = aiImagesConfigured(config.visuals) && (config.visuals?.source ?? 'ai') === 'ai';
+  const pictureSources = [
+    config.visuals?.space !== '' && (process.env.HF_TOKEN ? 'Hugging Face (with token)' : 'Hugging Face (no token: about 3 a day; add a free HF_TOKEN for more)'),
+    cloudflareConfigured() && (config.visuals?.maxCloudflare ?? 4) > 0 && `backup: Cloudflare, up to ${config.visuals?.maxCloudflare ?? 4} per Short`,
+  ].filter(Boolean);
+  row(aiPictures ? true : null, 'AI pictures (FLUX.1 schnell)', aiPictures ? pictureSources.join('; ') : config.visuals?.source && config.visuals.source !== 'ai' ? `off (visuals.source is "${config.visuals.source}")` : 'off: visuals.space is empty and Cloudflare is not set up');
   row(process.env.PEXELS_API_KEY ? true : null, 'Stock footage (Pexels)', process.env.PEXELS_API_KEY ? (aiPictures ? 'used only if AI pictures fail' : '') : 'optional: free PEXELS_API_KEY from https://www.pexels.com/api/');
   const musicDir = path.resolve(ROOT, config.music?.folder ?? 'music');
   const tracks = fs.existsSync(musicDir) ? fs.readdirSync(musicDir).filter((n) => /\.(mp3|m4a|wav|ogg|aac)$/i.test(n)).length : 0;

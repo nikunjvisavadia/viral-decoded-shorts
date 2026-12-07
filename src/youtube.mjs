@@ -8,6 +8,7 @@ import path from 'node:path';
 import {spawn} from 'node:child_process';
 import {DATA_DIR} from './config.mjs';
 import {writeJson} from './store.mjs';
+import {hashtagsFor} from './schema.mjs';
 import {categoryIdFor} from './trends.mjs';
 
 const AUTH_URL = 'https://accounts.google.com/o/oauth2/v2/auth';
@@ -256,9 +257,15 @@ export async function checkLogin() {
  * leave it out to use the next free posting slot.
  */
 export function buildMetadata(episode, config, now = new Date(), {taken = [], publishAt} = {}) {
-  const {privacy, scheduleAt, addShortsHashtag, containsSyntheticMedia} = config.publish;
+  const {privacy, scheduleAt, containsSyntheticMedia} = config.publish;
   let description = episode.description;
-  if (addShortsHashtag && !/#shorts\b/i.test(description)) description += '\n\n#Shorts';
+  // One line of hashtags at the end, leaving out any the description already has.
+  const present = (description.match(/(?<=^|\s)#[\p{L}\p{M}\p{N}_]+/gu) ?? []).map((t) => t.slice(1).toLowerCase());
+  const room = Math.min(config.publish.maxHashtags ?? 15, 15) - present.length;
+  const hashtags = hashtagsFor(episode, config.publish)
+    .filter((t) => !present.includes(t.toLowerCase()))
+    .slice(0, Math.max(0, room));
+  if (hashtags.length) description += `\n\n${hashtags.map((t) => `#${t}`).join(' ')}`;
 
   const status = {
     privacyStatus: ['public', 'unlisted', 'private'].includes(privacy) ? privacy : 'private',

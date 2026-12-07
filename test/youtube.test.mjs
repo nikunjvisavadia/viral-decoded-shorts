@@ -102,5 +102,22 @@ test('buildMetadata: unlisted stays unlisted and long titles are cut to 100', ()
   assert.equal(meta.status.publishAt, undefined);
   assert.equal(meta.status.containsSyntheticMedia, true);
   assert.equal(meta.snippet.title.length, 100);
-  assert.equal(meta.snippet.description, 'About the landing.');
+  assert.equal(meta.snippet.description, 'About the landing.\n\n#Isro #Moon #Tech');
+});
+
+test('buildMetadata: one line of up to 15 hashtags, the story first, then the category and the channel', () => {
+  const config = merge(DEFAULTS, {publish: {hashtags: ['ViralDecoded', 'Trending', 'TrendingNow', 'India']}});
+  const story = {...episode, hashtags: ['Chandrayaan3', 'ISRO', 'moon landing', 'SpaceNews', 'trending', '#Science', 'IndiaInSpace', 'Vikram', 'Pragyan', 'MoonMission', 'SouthPole']};
+  const line = buildMetadata(story, config).snippet.description.split('\n').at(-1);
+  const tags = line.split(' ');
+  assert.equal(tags.length, 15);
+  assert.deepEqual(tags.slice(0, 3), ['#Chandrayaan3', '#ISRO', '#MoonLanding']);
+  assert.deepEqual(tags.slice(-6), ['#Tech', '#ViralDecoded', '#Trending', '#TrendingNow', '#India', '#Shorts']);
+  assert.ok(!tags.includes('#trending')); // no duplicates in another case
+});
+
+test('buildMetadata: hashtags already in the description are not repeated and count toward the limit', () => {
+  const config = merge(DEFAULTS, {publish: {maxHashtags: 3}});
+  const meta = buildMetadata({...episode, description: 'About the #Moon landing.', hashtags: ['Moon', 'ISRO', 'Space']}, config);
+  assert.equal(meta.snippet.description, 'About the #Moon landing.\n\n#Tech #Shorts');
 });

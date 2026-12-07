@@ -16,7 +16,8 @@ Makes and posts four YouTube Shorts a day about what is trending in India, each 
                one rewrite if needed; failing that, the next story is tried
  7. Voice      Google speech AI, Indian English (one request per Short);       ~1 min
                Whisper on this PC finds where each scene starts
- 8. Pictures   4 AI pictures per Short (Cloudflare) + a track from music/
+ 8. Pictures   an AI picture for every scene (Hugging Face, Cloudflare as backup)
+               + a track from music/                                            ~1 min
  9. Render     Remotion, 1080x1920                                             ~2-4 min
 10. Upload     YouTube API, scheduled for the slot                              ~1 min
 ```
@@ -32,7 +33,8 @@ It does **not** copy or re-upload anyone's video. Trends only tell it what peopl
 | Script writer and fact-checker | Google Gemini API (`gemini-4-hydrogen`, backups `gemini-3.8-flash`, `gemini-3.5-flash-lite`, `gemma-4-31b-it`) | free tier, no card | `GEMINI_API_KEY` (**required**) |
 | Backup and independent checker | OpenRouter free models (about 50 requests/day) | free, no card | `OPENROUTER_API_KEY` (recommended) |
 | More backups | Groq free tier | free | `GROQ_API_KEY` (optional) |
-| AI pictures (4 per Short) | Cloudflare Workers AI, FLUX.1 [schnell] (pictures may be used commercially) | free daily allowance, no card | `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_API_TOKEN` (recommended) |
+| AI pictures (one per scene) | FLUX.1 [schnell] (pictures may be used commercially) on Hugging Face: works without a key, but only about 3 pictures a day per internet address; a free Hugging Face token allows many more | free, no card | `HF_TOKEN` (recommended) |
+| Backup AI pictures (up to 4 per Short) | the same model on Cloudflare Workers AI; its daily allowance is shared with your other project | free daily allowance, no card | `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_API_TOKEN` (optional) |
 | Trend data | YouTube Data API | free | `YT_API_KEY` |
 | Upload | YouTube Data API | free | `YT_CLIENT_ID`, `YT_CLIENT_SECRET` |
 | News, full text, Wikipedia, Google Trends | public feeds | free | none |
@@ -62,7 +64,9 @@ shows what is still missing, and sends each AI one tiny test request.
 
 1. **Gemini key (required, free):** sign in at <https://aistudio.google.com/apikey>, click **Create API key**, and paste it after `GEMINI_API_KEY=` in `.env`.
 2. **OpenRouter key (recommended, free):** <https://openrouter.ai/settings/keys> → **Create key** → `OPENROUTER_API_KEY=`. In <https://openrouter.ai/settings/privacy>, allow free models.
-3. **AI pictures (recommended, free):** sign up at <https://dash.cloudflare.com> (no card). Open **AI → Workers AI → Use REST API**, copy the **Account ID** into `CLOUDFLARE_ACCOUNT_ID=`, click **Create a Workers AI API Token**, and paste the token into `CLOUDFLARE_API_TOKEN=`. The script writer then describes a picture for every scene, and an AI draws 4 of them per Short (never real people, logos or written words): the opening scene gets its own, and the other scenes share the rest in order. Each picture slowly zooms and drifts behind the text, carrying on across the scenes it covers. The free daily allowance (10,000 "neurons", resetting at 05:30 IST) covers about 17 pictures, so `visuals.maxImages` is 4; tests you run on this PC use the same allowance. If it runs out, the Short still posts, reusing the pictures it has or the plain background. These Shorts are marked on YouTube as containing AI-made content, as YouTube requires. Set `visuals.source` to `"stock"` in `config.json` to turn AI pictures off.
+3. **AI pictures (free):** the script writer describes a picture for every scene, and FLUX.1 [schnell] draws one per scene (never real people, logos or written words). Each picture slowly zooms and drifts behind the text. The pictures come from the official FLUX.1 [schnell] page on Hugging Face, which needs no key, but without one it allows only about 3 pictures a day per internet address. **Recommended:** make a free account at <https://huggingface.co/join>, open <https://huggingface.co/settings/tokens>, click **Create new token**, choose **Read**, and paste it after `HF_TOKEN=` in `.env` (and upload it with `node bin/shorts.mjs cloud-secrets`).
+   **Backup (optional):** Cloudflare Workers AI draws up to 4 pictures for a Short when Hugging Face cannot (`visuals.maxCloudflare`). Sign up at <https://dash.cloudflare.com> (no card), open **AI → Workers AI → Use REST API**, copy the **Account ID** into `CLOUDFLARE_ACCOUNT_ID=`, click **Create a Workers AI API Token**, and paste the token into `CLOUDFLARE_API_TOKEN=`. Its free daily allowance (10,000 "neurons", about 58 per picture) is shared by everything on that Cloudflare account.
+   The first four pictures are spread over the whole Short, so if the free limits run out part-way, the scenes without a picture of their own reuse the one before, and the Short still posts. These Shorts are marked on YouTube as containing AI-made content, as YouTube requires. Set `visuals.source` to `"stock"` in `config.json` to turn AI pictures off.
    **Pexels key (optional, free):** <https://www.pexels.com/api/> → `PEXELS_API_KEY=`. Used only when AI pictures are unavailable. Without either, Shorts use the animated background.
 4. **Music (optional):** in YouTube Studio → **Audio library**, filter for **Attribution not required**, download 10-30 tracks and put them in a `music` folder here. One is picked at random for each Short, very quietly under the voice.
 5. **YouTube sign-in that does not expire:** while the Google app is in "Testing", the sign-in stops working after 7 days. In the Google Cloud Console open **Google Auth Platform → Branding**, fill in every required field, then **Audience → Publish app**, then run `node bin/shorts.mjs login` once more.
@@ -134,6 +138,8 @@ Every run is logged in `data/shorts.log`, and each slot's story is in `data/slot
 | Setting | What it does |
 |---|---|
 | `publish.slots` | posting times in India time. Fewer or more slots = fewer or more Shorts a day. |
+| `publish.hashtags` / `publish.maxHashtags` | the channel's own hashtags, added to every description after the story's own and its category's (plus `#Shorts`). At most 15 in all: YouTube ignores every hashtag on a video that has too many. |
+| `visuals.maxImages` / `visuals.maxCloudflare` | AI pictures per Short (10 = one per scene) and how many of them may come from Cloudflare. |
 | `pipeline.leadMinutes` | how long before a slot the run starts (60). Making a Short takes 5-10 minutes. |
 | `pipeline.maxLateMinutes` | a Short finished this late after its slot is not posted (20). |
 | `pipeline.topicAttempts` | stories tried per slot before giving up (3). |
