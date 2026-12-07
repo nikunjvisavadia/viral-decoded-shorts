@@ -212,13 +212,20 @@ async function geminiScenes(texts, voice, log, state) {
 
         let cuts;
         let note;
+        let samples = audio.samples;
         try {
           const heard = await transcribe(audio.samples, audio.sampleRate, {log});
-          // More words than the script means it also read something else aloud.
-          if (heard.length > scriptWords * 1.2 + 6) throw badOutput(`Google voice ${model} said more than the script`);
           const found = cutsFromWords(texts, heard, audio.samples, audio.sampleRate);
           if (!found || found.matched < 0.75) throw badOutput(`could not find where each scene starts in Google's recording`);
-          cuts = found.cuts;
+          // The voice sometimes reads its instructions aloud. Before or after the
+          // script they are cut off; inside it, or far too many, the take is redone.
+          const {lead, tail, inside} = found.extra;
+          if (inside >= 4) throw badOutput(`Google voice ${model} said ${inside} words that are not in the script, in the middle of it`);
+          if (heard.length - lead - tail > scriptWords * 1.2 + 6) throw badOutput(`Google voice ${model} said more than the script`);
+          if (lead) log(`  cut ${lead} words read before the script: "${found.leadText.slice(0, 160)}"`);
+          if (tail) log(`  cut ${tail} words read after the script: "${found.tailText.slice(0, 160)}"`);
+          samples = samples.slice(Math.round(found.start * audio.sampleRate), Math.round(found.end * audio.sampleRate));
+          cuts = found.cuts.map((t) => t - found.start);
           note = `${Math.round(found.matched * 100)}% of words recognised`;
         } catch (error) {
           if (error instanceof ProviderError) throw error;
@@ -228,8 +235,8 @@ async function geminiScenes(texts, voice, log, state) {
           if (!cuts) throw badOutput(`could not find where each scene starts in Google's recording`);
           note = 'cut at the pauses';
         }
-        log(`  Google voice ${model} (${g.voice}): ${seconds.toFixed(1)}s, ${note}`);
-        return splitAt(audio.samples, audio.sampleRate, cuts).map((samples) => ({samples, sampleRate: audio.sampleRate}));
+        log(`  Google voice ${model} (${g.voice}): ${(samples.length / audio.sampleRate).toFixed(1)}s, ${note}`);
+        return splitAt(samples, audio.sampleRate, cuts).map((piece) => ({samples: piece, sampleRate: audio.sampleRate}));
       } catch (error) {
         lastError = error;
         const daily = error.daily || /per.?day|daily|PerDay/i.test(error.message);

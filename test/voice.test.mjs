@@ -7,7 +7,7 @@ import {test} from 'node:test';
 process.env.TRENDSHORTS_DATA_DIR = fs.mkdtempSync(path.join(os.tmpdir(), 'trendshorts-voice-'));
 const {DEFAULTS, merge} = await import('../src/config.mjs');
 const {geminiAudio, narrationPrompt, plausibleLength, splitAt, synthesizeEpisode} = await import('../src/voice.mjs');
-const {alignWords, cutsFromWords, pieces, wordSimilarity} = await import('../src/align.mjs');
+const {alignWords, cutsFromWords, extraWords, pieces, wordSimilarity} = await import('../src/align.mjs');
 const {concatSamples, encodeWav, timeStretch} = await import('../src/wav.mjs');
 
 const RATE = 24000;
@@ -158,12 +158,51 @@ test('Google models: a spent daily quota moves to the next model; a per-minute l
   assert.deepEqual(asked, ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.8-flash-lite-tts']);
 });
 
-test('a recording that says more than the script (e.g. the notes read aloud) is asked for again', async () => {
+test('extra heard words are counted before, after and inside the script, allowing for misheard script words', () => {
+  const count = (script, heard) => extraWords(alignWords(script, heard), heard.length);
+  assert.deepEqual(count(['a', 'big', 'win'], ['read', 'this', 'a', 'big', 'win', 'thanks']), {lead: 2, tail: 1, inside: 0});
+  // "one" was misheard as "xx": it belongs to the script, so only two words are extra.
+  assert.deepEqual(count(['one', 'two', 'three'], ['notes', 'here', 'xx', 'two', 'three']), {lead: 2, tail: 0, inside: 0});
+  assert.deepEqual(count(['a', 'b', 'c'], ['a', 'w', 'x', 'y', 'z', 'b', 'c']), {lead: 0, tail: 0, inside: 4});
+  assert.deepEqual(count(['a', 'b', 'c'], ['a', 'b', 'c']), {lead: 0, tail: 0, inside: 0});
+});
+
+const NOTES = 'read this like a young indian presenter on a trending news short energetic and upbeat'.split(' ');
+
+test('words read before the script (the notes read aloud) are cut off in the pause before its first word', () => {
+  // notes: 0-2 s, pause, scene 1: 2.5-4.5 s, pause, scene 2: 5-7 s, pause, scene 3: 7.5-9.5 s
+  const samples = concatSamples([tone(2), quiet(0.5), tone(2), quiet(0.5), tone(2), quiet(0.5), tone(2)]);
+  const notes = NOTES.map((text, i) => ({text, start: i * 0.14, end: i * 0.14 + 0.12}));
+  const words = texts.flatMap((t) => t.split(' '));
+  const heard = [...notes, ...words.map((text, i) => ({text, start: 2.5 + Math.floor(i / 5) * 2.5 + (i % 5) * 0.4, end: 2.5 + Math.floor(i / 5) * 2.5 + (i % 5) * 0.4 + 0.35}))];
+  const found = cutsFromWords(texts, heard, samples, RATE);
+  assert.equal(found.extra.lead, NOTES.length);
+  assert.equal(found.leadText, NOTES.join(' '));
+  assert.ok(found.start > 2 && found.start < 2.5, `start ${found.start}`);
+  assert.equal(found.end, samples.length / RATE);
+  assert.ok(found.cuts[0] > 4.5 && found.cuts[0] < 5 && found.cuts[1] > 7 && found.cuts[1] < 7.5);
+});
+
+test('a recording that starts with the notes read aloud is used without them, with no second request', async () => {
+  const leaked = encodeWav(concatSamples([tone(2), quiet(0.5), tone(2), quiet(0.5), tone(2), quiet(0.5), tone(2)]), RATE).toString('base64');
+  const reply = [200, {candidates: [{content: {parts: [{inlineData: {mimeType: 'audio/wav', data: leaked}}]}}]}];
+  const transcribeImpl = async () => [
+    ...NOTES.map((text, i) => ({text, start: i * 0.14, end: i * 0.14 + 0.12})),
+    ...heardEvenly(texts.flatMap((t) => t.split(' ')), 7).map((w) => ({...w, start: w.start + 2.5, end: w.end + 2.5})),
+  ];
+  const {result, asked} = await withFakeGoogle(() => reply, transcribeImpl);
+  assert.deepEqual(asked, ['gemini-3.8-flash-tts']);
+  assert.equal(result.engine, 'gemini');
+  // 9.5 s recorded; the 2 s of notes and their pause are gone.
+  assert.ok(result.timeline.totalSeconds < 8.5, `total ${result.timeline.totalSeconds}`);
+});
+
+test('a recording with extra words inside the script is asked for again', async () => {
   let transcriptions = 0;
   const transcribeImpl = async () => {
     transcriptions++;
-    const extra = transcriptions === 1 ? 'read this like a young indian presenter on a trending news short energetic and upbeat'.split(' ') : [];
-    return heardEvenly([...extra, ...texts.flatMap((t) => t.split(' '))], 7);
+    const words = texts.flatMap((t) => t.split(' '));
+    return heardEvenly(transcriptions === 1 ? [...words.slice(0, 5), ...NOTES, ...words.slice(5)] : words, 7);
   };
   const {result, asked} = await withFakeGoogle(() => audioReply, transcribeImpl);
   assert.equal(result.engine, 'gemini');

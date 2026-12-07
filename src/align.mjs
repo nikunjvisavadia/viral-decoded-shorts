@@ -132,10 +132,35 @@ export function alignWords(scriptWords, heardWords) {
 }
 
 /**
+ * Heard words that are not in the script, from an alignment: `lead` words
+ * before the script's first word, `tail` words after its last, and `inside`,
+ * the longest run of extra words in between. Script words that were not
+ * recognised are allowed for: only words beyond them count as extra.
+ */
+export function extraWords(match, heardCount) {
+  const pairs = match.map((j, i) => [i, j]).filter(([, j]) => j >= 0);
+  if (!pairs.length) return {lead: 0, tail: 0, inside: 0};
+  const [i0, j0] = pairs[0];
+  const [i1, j1] = pairs.at(-1);
+  let inside = 0;
+  for (let k = 1; k < pairs.length; k++) {
+    inside = Math.max(inside, pairs[k][1] - pairs[k - 1][1] - (pairs[k][0] - pairs[k - 1][0]));
+  }
+  return {
+    lead: Math.max(0, j0 - i0),
+    tail: Math.max(0, heardCount - 1 - j1 - (match.length - 1 - i1)),
+    inside,
+  };
+}
+
+/**
  * Cut times (seconds) between scenes, from heard words. Each cut sits in the
  * quietest moment between the last heard word of one scene and the first of the
- * next. Returns {cuts, matched} (matched: share of script words found), or null
- * when a scene could not be located.
+ * next. Returns null when a scene could not be located, otherwise
+ * {cuts, matched, start, end, extra, leadText, tailText}: matched is the share
+ * of script words found; start and end (seconds) leave out words heard before
+ * the script's first word or after its last (a voice AI sometimes reads its
+ * instructions aloud), cutting in the quietest moment next to them.
  */
 export function cutsFromWords(texts, heard, samples, sampleRate) {
   const perScene = texts.map(wordsOf);
@@ -159,5 +184,24 @@ export function cutsFromWords(texts, heard, samples, sampleRate) {
     cuts.push(cut);
     offset = end;
   }
-  return {cuts, matched};
+
+  const between = (a, b) => {
+    const from = heard[a].end ?? heard[a].start;
+    const to = heard[b].start;
+    return to > from ? findQuietest(samples, sampleRate, from, to) : (from + to) / 2;
+  };
+  const extra = extraWords(match, heard.length);
+  const start = extra.lead ? between(extra.lead - 1, extra.lead) : 0;
+  const end = extra.tail ? between(heard.length - 1 - extra.tail, heard.length - extra.tail) : samples.length / sampleRate;
+  if (start >= (cuts[0] ?? end) || end <= (cuts.at(-1) ?? start)) return null;
+  const text = (words) => words.map((w) => w.text.trim()).join(' ');
+  return {
+    cuts,
+    matched,
+    start,
+    end,
+    extra,
+    leadText: text(heard.slice(0, extra.lead)),
+    tailText: text(heard.slice(heard.length - extra.tail)),
+  };
 }
