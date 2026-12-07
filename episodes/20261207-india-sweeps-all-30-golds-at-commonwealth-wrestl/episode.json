@@ -1,0 +1,204 @@
+{
+  "id": "20261207-india-sweeps-all-30-golds-at-commonwealth-wrestl",
+  "createdAt": "2026-12-07T07:00:33.663Z",
+  "status": "published",
+  "topic": "India Sweeps All 30 Golds at Commonwealth Wrestling",
+  "category": "Sports",
+  "title": "How India swept all 30 golds at Commonwealth Wrestling",
+  "summary": "Indian wrestlers made history at the 2026 Commonwealth Wrestling Championships in South Africa by winning all 30 senior gold medals. Here is how they dominated Greco-Roman and freestyle to finish with 59 medals overall.",
+  "description": "Indian wrestlers made history at the 2026 Commonwealth Wrestling Championships in South Africa by winning all 30 senior gold medals. Here is how they dominated Greco-Roman and freestyle to finish with 59 medals overall.\n\nSources:\nThe Tribune: https://www.tribuneindia.com/news/sports/india-dominate-2026-commonwealth-wrestling-championships-sweep-all-30-senior-gold-medals-to-finish-with-59-medals/\nNKTV: https://www.nktv.in/indias-historic-achievement-in-commonwealth-wrestling-30-gold-medals-india-tops-the-championships-with-59-medals-in-south-africa/\nAsianet Newsable: https://newsable.asianetnews.com/sports/india-sweeps-all-10-greco-roman-gold-at-commonwealth-championships-articleshow-gcog119",
+  "tags": [
+    "Commonwealth Wrestling",
+    "Indian Wrestling",
+    "Aman Sehrawat",
+    "Sujeet Kalkal",
+    "Deepak Punia",
+    "India Sports",
+    "Wrestling Championships",
+    "Gold Medal Sweep"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S3",
+    "S4"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Imagine a tournament where one country wins every single gold medal on offer.",
+      "show": "Total Wrestling Sweep",
+      "emoji": "🥇",
+      "visual": "wrestling mat spotlight",
+      "picture": "A dramatic overhead spotlight shining onto the centre of an empty circular wrestling mat inside a dark, packed indoor arena.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "point",
+      "say": "Indian wrestlers just pulled off a historic sweep at the 2026 Commonwealth Wrestling Championships in South Africa.",
+      "show": "Historic Win In South Africa",
+      "emoji": "🏆",
+      "visual": "sports arena lights",
+      "picture": "Rows of gleaming gold medals arranged neatly in the centre of a dark wooden podium under warm stadium lights.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "stat",
+      "say": "India won all 30 senior gold medals, finishing with 59 medals overall, including 27 silver and 2 bronze.",
+      "show": "59 Total Medals",
+      "emoji": "🏅",
+      "visual": "gold medals podium",
+      "picture": "A tall three-tiered victory podium glowing under bright arena beams in the centre of a cheering stadium crowd seen from behind.",
+      "statValue": "30/30",
+      "statLabel": "Senior Gold Medals Won",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "list",
+      "say": "They swept every style: 10 golds in Greco-Roman, plus 20 across men's and women's freestyle.",
+      "show": "Every Category Dominated",
+      "emoji": "💪",
+      "visual": "athlete training gym",
+      "picture": "Two silhouetted wrestlers grappling in the centre of a bright indoor mat with blurred stadium seats in the background.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "10 Greco-Roman",
+        "10 Men's Freestyle",
+        "10 Women's Freestyle"
+      ],
+      "bg": null
+    },
+    {
+      "layout": "point",
+      "say": "Stars like Aman Sehrawat and Sujeet Kalkal won gold, while Indian women took the top 2 spots in every weight class.",
+      "show": "Top Stars Shine",
+      "emoji": "⭐",
+      "visual": "celebrating athlete arena",
+      "picture": "A silhouetted wrestler standing tall in the centre of a lit mat with both arms raised high in victory.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "point",
+      "say": "In 4 women's categories, both competitors were Indian, and Deepak Punia also powered to gold.",
+      "show": "All-Indian Finals",
+      "emoji": "🔥",
+      "visual": "indoor stadium crowd",
+      "picture": "Golden confetti raining down over the centre of a wrestling arena as spectators stand and applaud in the background.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "outro",
+      "say": "Which Indian wrestler impressed you the most? Tell us in the comments, and follow for more updates.",
+      "show": "Comment & Follow",
+      "emoji": "👇",
+      "visual": "sports trophy spotlight",
+      "picture": "A glowing golden trophy resting in the centre of a smooth dark surface surrounded by soft celebratory light flares.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    }
+  ],
+  "angle": "How did Indian wrestlers pull off a clean sweep of all 30 senior gold medals in South Africa?",
+  "whyNow": "India made headlines today after winning every single senior gold medal at the 2026 Commonwealth Wrestling Championships in South Africa.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "India 30 gold Commonwealth Wrestling Championships",
+    "trend": {
+      "title": "India win all 30 Senior Gold medals at 2026 Commonwealth Wrestling Championships in South Africa",
+      "kind": "news:sports",
+      "detail": "sports news, News On AIR, 6h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "India dominate 2026 Commonwealth Wrestling Championships, sweep all 30 senior gold medals to finish with 59 medals",
+        "publisher": "The Tribune",
+        "date": "2026-12-06T22:43:00.000Z",
+        "url": "https://www.tribuneindia.com/news/sports/india-dominate-2026-commonwealth-wrestling-championships-sweep-all-30-senior-gold-medals-to-finish-with-59-medals/"
+      },
+      {
+        "id": "S2",
+        "title": "India sweeps all 30 gold medals at Commonwealth Wrestling Championships 2026: Check full list of winners",
+        "publisher": "Jagran Josh on MSN",
+        "date": "2026-12-06T22:18:09.000Z",
+        "url": "https://www.msn.com/en-in/news/other/india-sweeps-all-30-gold-medals-at-commonwealth-wrestling-championships-2026-check-full-list-of-winners/ar-AA2j0Mnl"
+      },
+      {
+        "id": "S3",
+        "title": "India’s Historic Achievement in Commonwealth Wrestling: 30 Gold Medals; India Tops the Championships with 59 Medals in South Africa",
+        "publisher": "NKTV",
+        "date": "2026-12-06T16:00:00.000Z",
+        "url": "https://www.nktv.in/indias-historic-achievement-in-commonwealth-wrestling-30-gold-medals-india-tops-the-championships-with-59-medals-in-south-africa/"
+      },
+      {
+        "id": "S4",
+        "title": "India Sweeps All 10 Greco-Roman Gold at Commonwealth Championships",
+        "publisher": "Asianet Newsable",
+        "date": "2026-12-06T04:30:00.000Z",
+        "url": "https://newsable.asianetnews.com/sports/india-sweeps-all-10-greco-roman-gold-at-commonwealth-championships-articleshow-gcog119"
+      },
+      {
+        "id": "S5",
+        "title": "Commonwealth Wrestling Championships 2026: Aman Sehrawat, Sujeet Kalkal crowned champions as India complete golden 30",
+        "publisher": "Olympics",
+        "date": "2026-12-06T02:40:00.000Z",
+        "url": "https://www.olympics.com/en/news/commonwealth-wrestling-championships-2026-india-medal-winners-list"
+      },
+      {
+        "id": "S6",
+        "title": "Vinesh Phogat (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Vinesh_Phogat"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-07T07:05:14.472Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 47.05
+  },
+  "music": null,
+  "credits": [],
+  "aiImages": false,
+  "video": {
+    "seconds": 47.07
+  },
+  "reviewedAt": "2026-12-07T07:05:12.143Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "f2gcnny7P4w",
+    "url": "https://youtube.com/shorts/f2gcnny7P4w",
+    "privacy": "private",
+    "publishAt": "2026-12-07T07:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-07",
+    "uploadedAt": "2026-12-07T07:05:14.472Z"
+  }
+}
