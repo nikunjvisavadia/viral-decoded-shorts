@@ -1,0 +1,253 @@
+{
+  "id": "20261208-spider-man-beyond-the-spider-verse-trailer-trend",
+  "createdAt": "2026-12-08T07:00:33.885Z",
+  "status": "published",
+  "topic": "Spider-Man Beyond the Spider-Verse trailer trending",
+  "category": "Film & Animation",
+  "title": "Spider-Man Beyond the Spider-Verse trailer: what we know",
+  "summary": "Sony Pictures just dropped the first trailer for Spider-Man: Beyond the Spider-Verse. Here is what happens to Miles Morales in the trilogy finale and when it releases in India.",
+  "description": "Sony Pictures just dropped the first trailer for Spider-Man: Beyond the Spider-Verse. Here is what happens to Miles Morales in the trilogy finale and when it releases in India.\n\nSources:\nIndia Today: https://www.indiatoday.in/movies/hollywood/story/spider-man-beyond-the-spider-verse-trailer-miles-morales-faces-his-darkest-enemy-yet-3056474-2026-12-08\nCNBCTV18: https://www.cnbctv18.com/entertainment/spider-man-beyond-the-spider-verse-to-end-trilogy-trailer-shows-miles-morales-fighting-his-alternate-self-20049817.htm\nNews18: https://www.news18.com/movies/hollywood/spider-man-beyond-the-spider-verse-trailer-out-miles-morales-battles-spider-society-india-release-date-revealed-ws-kl-10456778.html\nIGN India: https://in.ign.com/spider-man-beyond-the-spider-verse/278724/spider-man-beyond-the-spider-verse-trailer-promises-emotional-send-off-for-the-trilogy\nThe Times of India: https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/spider-man-beyond-the-spider-verse-trailer-is-finally-here-miles-morales-is-trapped-in-a-universe-with-the-prowler-as-the-animated-trilogy-heads-for-its-grand-finale/articleshow/136528387.cms\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Spider-Man Beyond the Spider-Verse",
+    "Beyond the Spider-Verse trailer",
+    "Miles Morales",
+    "Spider-Verse trilogy",
+    "Sony Pictures Animation",
+    "Spider-Man India release",
+    "Spider-Verse 3",
+    "Beyond the Spider-Verse 2027"
+  ],
+  "hashtags": [
+    "BeyondTheSpiderVerse",
+    "SpiderMan",
+    "MilesMorales",
+    "SpiderVerse",
+    "SonyPictures",
+    "AnimatedMovies",
+    "HollywoodMovies"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S6",
+    "S7"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Miles Morales is finally back, and his biggest battle is against himself!",
+      "show": "Miles vs Himself",
+      "emoji": "🕸️",
+      "visual": "neon city night",
+      "picture": "A dramatic silhouette of a masked figure in a vibrant neon-lit futuristic city at night, with glowing purple and red energy swirling around the centre.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Sony Pictures just dropped the first trailer for Spider-Man Beyond the Spider-Verse, the final chapter of the trilogy.",
+      "show": "The Trilogy Finale",
+      "emoji": "🎬",
+      "visual": "cinema projector beam",
+      "picture": "A bright cinema projector beam cutting through a dark theatre, illuminating colourful swirling multiverse portals in the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Picking up from the cliffhanger, Miles is trapped in another universe, trying to save his family while dodging the Spider Society.",
+      "show": "Trapped Across Universes",
+      "emoji": "🌀",
+      "visual": "abstract glowing portal",
+      "picture": "Swirling geometric portals of blue, pink and gold light opening in midair above a bustling night city, with a lone silhouette leaping between them.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "Fans are hyped for the emotional family stakes, multiverse action, and Miles facing his Earth 42 counterpart.",
+      "show": "Why Fans Are Hyped",
+      "emoji": "🔥",
+      "visual": "excited crowd cheering",
+      "picture": "A silhouette of an excited crowd raising their hands in a glowing dark auditorium bathed in warm red and orange light.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Family Stakes",
+        "Multiverse Action",
+        "Earth-42 Rival"
+      ],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "For India, the film arrives in cinemas on June 18, 2027, in six languages!",
+      "show": "Six Indian Languages",
+      "emoji": "🎟️",
+      "visual": "movie theatre seats",
+      "picture": "A vibrant circular kaleidoscope of six glowing colours spinning in the centre of a dark theatre, surrounded by silhouettes of empty red seats.",
+      "statValue": "6",
+      "statLabel": "Languages for India release",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "After delays since 2023, it is also the first animated feature shot entirely for Imax.",
+      "show": "Shot For Imax",
+      "emoji": "🎥",
+      "visual": "film camera lens",
+      "picture": "A colossal golden camera lens floating in the centre of a starry cosmic void, surrounded by swirling trails of neon light.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Are you watching it in theatres? Tell us in the comments, and follow for more!",
+      "show": "Comment And Follow",
+      "emoji": "💬",
+      "visual": "glowing light orb",
+      "picture": "Two hands in silhouette holding a glowing warm light orb in the centre of a soft purple and orange gradient background.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "What is in the new Spider-Man trailer and why are fans excited?",
+  "whyNow": "The official trailer is on YouTube’s most-popular chart in India with over 3,62,000 views per hour.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Spider-Man Beyond the Spider-Verse official trailer",
+    "trend": {
+      "title": "Spider-Man: Beyond the Spider-Verse - Official Trailer",
+      "kind": "youtube",
+      "detail": "YouTube most-popular chart, Film & Animation, 3,62,441 views/hour"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Spider-Man Beyond the Spider-Verse trailer: Miles Morales faces his darkest enemy yet",
+        "publisher": "India Today",
+        "date": "2026-12-07T19:46:00.000Z",
+        "url": "https://www.indiatoday.in/movies/hollywood/story/spider-man-beyond-the-spider-verse-trailer-miles-morales-faces-his-darkest-enemy-yet-3056474-2026-12-08"
+      },
+      {
+        "id": "S2",
+        "title": "'Spider-Man: Beyond the Spider-Verse' to end trilogy, trailer shows Miles Morales fighting his alternate self",
+        "publisher": "CNBCTV18",
+        "date": "2026-12-07T18:18:00.000Z",
+        "url": "https://www.cnbctv18.com/entertainment/spider-man-beyond-the-spider-verse-to-end-trilogy-trailer-shows-miles-morales-fighting-his-alternate-self-20049817.htm"
+      },
+      {
+        "id": "S3",
+        "title": "Spider-Man: Beyond The Spider-Verse Trailer Out, Miles Morales Battles Spider Society; India Release Date Revealed",
+        "publisher": "News18",
+        "date": "2026-12-07T14:13:00.000Z",
+        "url": "https://www.news18.com/movies/hollywood/spider-man-beyond-the-spider-verse-trailer-out-miles-morales-battles-spider-society-india-release-date-revealed-ws-kl-10456778.html"
+      },
+      {
+        "id": "S4",
+        "title": "Spider-Man: Beyond the Spider-Verse Trailer Promises Emotional Send-Off for the Trilogy",
+        "publisher": "IGN India",
+        "date": "2026-12-07T12:58:00.000Z",
+        "url": "https://in.ign.com/spider-man-beyond-the-spider-verse/278724/spider-man-beyond-the-spider-verse-trailer-promises-emotional-send-off-for-the-trilogy"
+      },
+      {
+        "id": "S5",
+        "title": "Spider-Man: Beyond The Spider-Verse Trailer Out: Mile’s Will Stop At Nothing To Save His Dad.",
+        "publisher": "Filmfare",
+        "date": "2026-12-07T05:25:00.000Z",
+        "url": "https://www.filmfare.com/news/hollywood/spider-man-beyond-the-spider-verse-trailer-out-miles-will-stop-at-nothing-to-save-his-dad-87596.html"
+      },
+      {
+        "id": "S6",
+        "title": "'Spider-Man: Beyond the Spider-Verse' trailer is finally here: Miles Morales is 'trapped in a universe' with the Prowler as the animated trilogy heads for its grand finale",
+        "publisher": "The Times of India",
+        "date": "2026-12-07T04:50:00.000Z",
+        "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/spider-man-beyond-the-spider-verse-trailer-is-finally-here-miles-morales-is-trapped-in-a-universe-with-the-prowler-as-the-animated-trilogy-heads-for-its-grand-finale/articleshow/136528387.cms"
+      },
+      {
+        "id": "S7",
+        "title": "Spider-Man: Beyond the Spider-Verse (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Beyond_the_Spider-Verse"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-08T07:10:58.111Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 37.87
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 37.87
+  },
+  "reviewedAt": "2026-12-08T07:10:55.701Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "xAJQI1SWq4Y",
+    "url": "https://youtube.com/shorts/xAJQI1SWq4Y",
+    "privacy": "private",
+    "publishAt": "2026-12-08T07:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-08",
+    "uploadedAt": "2026-12-08T07:10:58.111Z"
+  }
+}

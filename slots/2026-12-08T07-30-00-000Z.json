@@ -1,0 +1,16 @@
+{
+  "slot": "2026-12-08T07:30:00.000Z",
+  "status": "published",
+  "pid": 2328,
+  "attempts": 1,
+  "startedAt": "2026-12-08T07:00:33.688Z",
+  "updatedAt": "2026-12-08T07:10:58.116Z",
+  "notes": [
+    "2026-12-08T07:08:35.058Z script 20261208-spider-man-beyond-the-spider-verse-trailer-trend",
+    "2026-12-08T07:10:58.116Z scheduled"
+  ],
+  "episodeId": "20261208-spider-man-beyond-the-spider-verse-trailer-trend",
+  "videoId": "xAJQI1SWq4Y",
+  "url": "https://youtube.com/shorts/xAJQI1SWq4Y",
+  "error": null
+}

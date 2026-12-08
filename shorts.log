@@ -544,3 +544,54 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-08T03:47:19.921Z   uploading 16.3 MB...
 2026-12-08T03:47:20.685Z   done: https://youtube.com/shorts/Xo-lzz4_dT0 (public) on channel "Viral Decoded"
 2026-12-08T03:50:01.089Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-08T07:00:33.703Z 
+=== Slot Tue, 8 Dec, 01:00 pm ===
+2026-12-08T07:00:33.703Z --- attempt 1 of 4
+2026-12-08T07:00:33.886Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-08T07:00:33.886Z Collecting trends...
+2026-12-08T07:01:44.030Z   trend sources: Google Trends: 10, source 2 failed: HTTP 503, source 3 failed: HTTP 503, source 4 failed: HTTP 503, source 5 failed: HTTP 503, source 6 failed: HTTP 503, Wikipedia most-read: 25, YouTube: 21
+2026-12-08T07:01:44.030Z   38 candidate topics kept, 14 filtered out as sensitive or already covered
+2026-12-08T07:02:23.883Z   Gemini gemini-4-hydrogen could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-08T07:05:29.731Z   Gemini gemini-3.8-flash could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-08T07:06:40.209Z   topics picked by OpenRouter nvidia/nemotron-3.5-super-vl:free: Spider-Man Beyond the Spider-Verse trailer trending | Amitabh Bachchan post about Prabhas trends | Mumbai’s Leopold Cafe loses licence
+2026-12-08T07:06:40.209Z Topic: Spider-Man Beyond the Spider-Verse trailer trending
+2026-12-08T07:06:47.488Z   fact pack: 7 sources (2 full articles, plus Wikipedia)
+2026-12-08T07:08:14.231Z   script by Gemini gemini-4-hydrogen: 112 words
+2026-12-08T07:08:35.056Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-08T07:08:35.056Z AI usage: OpenRouter nvidia/nemotron-3.5-super-vl:free: 2 requests, 6,469 tokens in, 8,384 out; Gemini gemini-4-hydrogen: 1 requests, 4,436 tokens in, 1,188 out (all free tiers, $0)
+2026-12-08T07:08:35.058Z Script saved: 20261208-spider-man-beyond-the-spider-verse-trailer-trend (112 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-08T07:08:35.059Z Recording the narration for 20261208-spider-man-beyond-the-spider-verse-trailer-trend...
+2026-12-08T07:08:46.522Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-08T07:08:52.769Z   Google voice gemini-3.8-flash-tts said 21 words that are not in the script, in the middle of it; asking again
+2026-12-08T07:09:07.051Z   Google voice gemini-3.8-flash-tts (Kore): 37.1s, 100% of words recognised
+2026-12-08T07:09:07.053Z   scene 1/7: 4.4s
+2026-12-08T07:09:07.053Z   scene 2/7: 6.0s
+2026-12-08T07:09:07.054Z   scene 3/7: 5.9s
+2026-12-08T07:09:07.055Z   scene 4/7: 5.9s
+2026-12-08T07:09:07.055Z   scene 5/7: 5.1s
+2026-12-08T07:09:07.056Z   scene 6/7: 5.5s
+2026-12-08T07:09:07.056Z   scene 7/7: 2.9s
+2026-12-08T07:09:07.057Z   voice: Google gemini-3.8-flash-tts x2 (free tier, $0)
+2026-12-08T07:09:26.360Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-08T07:09:26.571Z   picture for scene 6: Cloudflare image generation failed (HTTP 429): AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (ba9c2830-1fc7-432f-88dd-6ca1f58b53f6)
+2026-12-08T07:09:26.733Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-08T07:09:26.734Z   AI pictures: 3 of 7 made (3 from Hugging Face)
+2026-12-08T07:09:26.734Z   tip: a free Hugging Face token (HF_TOKEN) allows many more pictures a day
+2026-12-08T07:09:26.735Z Rendering the video for 20261208-spider-man-beyond-the-spider-verse-trailer-trend...
+2026-12-08T07:09:27.135Z   bundling the video project...
+2026-12-08T07:09:37.937Z   rendering 1136 frames (37.9s)...
+2026-12-08T07:09:38.105Z   0%
+2026-12-08T07:09:47.342Z   10%
+2026-12-08T07:09:56.171Z   20%
+2026-12-08T07:10:04.077Z   30%
+2026-12-08T07:10:12.082Z   40%
+2026-12-08T07:10:20.089Z   50%
+2026-12-08T07:10:27.731Z   60%
+2026-12-08T07:10:35.600Z   70%
+2026-12-08T07:10:43.450Z   80%
+2026-12-08T07:10:51.109Z   90%
+2026-12-08T07:10:55.001Z   100%
+2026-12-08T07:10:55.700Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261208-spider-man-beyond-the-spider-verse-trailer-trend/video.mp4
+2026-12-08T07:10:55.708Z Uploading 20261208-spider-man-beyond-the-spider-verse-trailer-trend: "Spider-Man Beyond the Spider-Verse trailer: what we know"
+2026-12-08T07:10:57.276Z   uploading 9.6 MB...
+2026-12-08T07:10:58.116Z   done: https://youtube.com/shorts/xAJQI1SWq4Y (goes public Tue, 8 Dec, 01:00 pm) on channel "Viral Decoded"
