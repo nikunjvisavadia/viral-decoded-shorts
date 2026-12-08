@@ -1,0 +1,232 @@
+{
+  "id": "20261208-nasa-s-roman-telescope-shares-first-cosmic-image",
+  "createdAt": "2026-12-08T03:41:41.821Z",
+  "status": "published",
+  "topic": "NASA's Roman telescope shares first cosmic images",
+  "category": "Science & Technology",
+  "title": "NASA's Roman Telescope Shares First Cosmic Images",
+  "summary": "NASA's Nancy Grace Roman Space Telescope has released its first images, showing the crowded centre of the Milky Way, distant galaxies and stellar nurseries in stunning detail. One frame alone holds more than 10 billion pixels, and the telescope uses infrared vision to see through cosmic dust. Its first science images are expected in early 2027 as it hunts for exoplanets and studies dark energy.",
+  "description": "NASA's Nancy Grace Roman Space Telescope has released its first images, showing the crowded centre of the Milky Way, distant galaxies and stellar nurseries in stunning detail. One frame alone holds more than 10 billion pixels, and the telescope uses infrared vision to see through cosmic dust. Its first science images are expected in early 2027 as it hunts for exoplanets and studies dark energy.\n\nSources:\nIndia Today: https://www.indiatoday.in/technology/video/nasa-unveils-first-images-from-the-nancy-grace-roman-space-telescope-ytvd-3056464-2026-12-08\nThe Economic Times: https://economictimes.indiatimes.com/science/nasa-releases-breathtaking-first-set-of-images-from-nancy-grace-roman-telescope-to-remind-humanity-of-its-place-in-universe/articleshow/136546141.cms\nThe Times of India: https://timesofindia.indiatimes.com/science/nothing-short-of-magical-nasa-unveils-first-images-from-roman-space-telescope-captures-300-million-stars-in-milky-way/articleshow/136544397.cms\nWikipedia: https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "roman space telescope",
+    "nasa roman telescope",
+    "milky way center",
+    "exoplanet search",
+    "infrared telescope",
+    "deep space images",
+    "first light images",
+    "space telescope 2026"
+  ],
+  "hashtags": [
+    "RomanSpaceTelescope",
+    "NancyGraceRoman",
+    "NasaRomanTelescope",
+    "MilkyWayCenter",
+    "ExoplanetHunt",
+    "DeepSpaceImages",
+    "InfraredVision",
+    "SpaceScience2026"
+  ],
+  "theme": "ocean",
+  "sourceIds": [
+    "S1",
+    "S3",
+    "S5",
+    "S7"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "NASA's newest space telescope just sent back a 10 billion pixel photo.",
+      "show": "Ten Billion Pixels",
+      "emoji": "🔭",
+      "visual": "deep space telescope",
+      "picture": "A futuristic space telescope floats in the center of the frame against a starry cosmic background, glowing gently as it captures light from distant galaxies.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "The Nancy Grace Roman Space Telescope has released its first images of the universe. They show the crowded heart of our own galaxy.",
+      "show": "First Roman Images",
+      "emoji": "🌌",
+      "visual": "space nebula",
+      "picture": "A colourful cosmic nebula sits in the center of the frame, with bright stars and swirling gas clouds filling the view around it.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "One single frame holds more than 10 billion pixels and shows 300 million stars in our galaxy's center.",
+      "show": "Three Hundred Million Stars",
+      "emoji": "✨",
+      "visual": "dense star cluster",
+      "picture": "A dense cluster of glowing stars fills the center of the frame against a deep violet space background, representing the crowded heart of the Milky Way.",
+      "statValue": "300M",
+      "statLabel": "stars in galaxy center",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Roman sees infrared light, so it pierces through cosmic dust to reveal hidden bubbles and nurseries.",
+      "show": "Sees Through Dust",
+      "emoji": "🌫️",
+      "visual": "cosmic dust clouds",
+      "picture": "Swirling clouds of cosmic dust float in the center of the frame, with faint glowing structures becoming visible behind them in soft infrared light.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Its first science pictures arrive early next year, and it will hunt for faint exoplanets and study dark energy.",
+      "show": "Early Twenty Twenty Seven",
+      "emoji": "🔭",
+      "visual": "space observatory",
+      "picture": "A silhouette of a person stands in the center looking up at a star-filled night sky, representing humanity waiting for new discoveries from space.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Which cosmic view amazed you most? Follow for more science stories decoded.",
+      "show": "What Do You Think",
+      "emoji": "💬",
+      "visual": "glowing comment bubble",
+      "picture": "A glowing speech bubble floats in the center of the frame against a soft purple gradient, inviting viewers to share their thoughts.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "What did NASA's new telescope capture?",
+  "whyNow": "NASA just released its first images from the Nancy Grace Roman Space Telescope, sparking searches across India.",
+  "writtenBy": "OpenRouter nvidia/nemotron-3.5-super-vl:free",
+  "research": {
+    "query": "NASA Roman telescope first images",
+    "trend": {
+      "title": "Nasa releases stunning first images from Nancy Grace Roman telescope",
+      "kind": "news:science",
+      "detail": "science news, The Guardian, 4h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "NASA releases first images from Nancy Grace Roman Space Telescope capturing cosmic scenes",
+        "publisher": "India Today",
+        "date": "2026-12-07T19:26:00.000Z",
+        "url": "https://www.indiatoday.in/technology/video/nasa-unveils-first-images-from-the-nancy-grace-roman-space-telescope-ytvd-3056464-2026-12-08"
+      },
+      {
+        "id": "S2",
+        "title": "First pictures from NASA's Roman Space Telescope reveal vast beauty of universe",
+        "publisher": "Press Trust of India on MSN",
+        "date": "2026-12-07T19:16:31.000Z",
+        "url": "https://www.msn.com/en-in/science/astronomy/first-pictures-from-nasa-s-roman-space-telescope-reveal-vast-beauty-of-universe/ar-AA2j3kbW"
+      },
+      {
+        "id": "S3",
+        "title": "NASA releases breathtaking first set of images from Nancy Grace Roman telescope to remind humanity of its ‘place’ in universe",
+        "publisher": "The Economic Times",
+        "date": "2026-12-07T18:47:00.000Z",
+        "url": "https://economictimes.indiatimes.com/science/nasa-releases-breathtaking-first-set-of-images-from-nancy-grace-roman-telescope-to-remind-humanity-of-its-place-in-universe/articleshow/136546141.cms"
+      },
+      {
+        "id": "S4",
+        "title": "NASA reveals first images from Roman Space Telescope: ‘Hundreds of thousands of light-years in view’",
+        "publisher": "Hindustan Times",
+        "date": "2026-12-07T18:19:00.000Z",
+        "url": "https://www.hindustantimes.com/trending/nasa-reveals-first-images-from-roman-space-telescope-hundreds-of-thousands-of-light-years-in-view-101796695174495.html"
+      },
+      {
+        "id": "S5",
+        "title": "‘Nothing short of magical’: Nasa unveils first images from Roman Space Telescope, captures 300 million stars in Milky Way",
+        "publisher": "The Times of India",
+        "date": "2026-12-07T15:02:00.000Z",
+        "url": "https://timesofindia.indiatimes.com/science/nothing-short-of-magical-nasa-unveils-first-images-from-roman-space-telescope-captures-300-million-stars-in-milky-way/articleshow/136544397.cms"
+      },
+      {
+        "id": "S6",
+        "title": "First pictures from NASA’s Roman Space Telescope reveal the vast beauty of the universe",
+        "publisher": "The Hindu",
+        "date": "2026-12-07T14:16:00.000Z",
+        "url": "https://www.thehindu.com/sci-tech/science/first-pictures-from-nasas-roman-space-telescope-reveal-the-vast-beauty-of-the-universe/article71789048.ece"
+      },
+      {
+        "id": "S7",
+        "title": "Nancy Grace Roman Space Telescope (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "Gemini gemini-3.5-flash-lite"
+  },
+  "updatedAt": "2026-12-08T03:47:20.683Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 37
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 37
+  },
+  "reviewedAt": "2026-12-08T03:47:18.857Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "Xo-lzz4_dT0",
+    "url": "https://youtube.com/shorts/Xo-lzz4_dT0",
+    "privacy": "public",
+    "publishAt": null,
+    "scheduleConfirmed": false,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-08",
+    "uploadedAt": "2026-12-08T03:47:20.683Z"
+  }
+}

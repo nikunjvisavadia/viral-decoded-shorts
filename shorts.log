@@ -495,3 +495,51 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-08T00:40:41.773Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-08T00:50:01.163Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-08T01:00:37.279Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-08T03:41:41.614Z 
+=== Slot Tue, 8 Dec, 09:00 am ===
+2026-12-08T03:41:41.614Z --- attempt 1 of 4
+2026-12-08T03:41:41.822Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-08T03:41:41.822Z Collecting trends...
+2026-12-08T03:41:43.610Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-08T03:41:43.610Z   40 candidate topics kept, 30 filtered out as sensitive or already covered
+2026-12-08T03:42:19.958Z   Gemini gemini-4-hydrogen could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-08T03:42:56.836Z   Gemini gemini-3.8-flash could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-08T03:43:30.525Z   topics picked by OpenRouter nvidia/nemotron-3.5-super-vl:free: NASA's Roman telescope shares first cosmic images | Salman Khan's Maatrubhumi sees 69% drop on day 4 | Spider-Man Beyond the Spider-Verse official trailer released
+2026-12-08T03:43:30.526Z Topic: NASA's Roman telescope shares first cosmic images
+2026-12-08T03:43:39.064Z   fact pack: 7 sources (2 full articles, plus Wikipedia)
+2026-12-08T03:44:31.224Z   script by OpenRouter nvidia/nemotron-3.5-super-vl:free: 100 words
+2026-12-08T03:45:08.981Z   Gemini gemini-4-hydrogen could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-08T03:45:09.856Z   fact-check by Gemini gemini-3.5-flash-lite: PASS
+2026-12-08T03:45:09.857Z AI usage: OpenRouter nvidia/nemotron-3.5-super-vl:free: 2 requests, 6,637 tokens in, 10,347 out; Gemini gemini-3.5-flash-lite: 1 requests, 2,879 tokens in, 11 out (all free tiers, $0)
+2026-12-08T03:45:09.858Z Script saved: 20261208-nasa-s-roman-telescope-shares-first-cosmic-image (100 words, written by OpenRouter nvidia/nemotron-3.5-super-vl:free, checked by Gemini gemini-3.5-flash-lite)
+2026-12-08T03:45:09.859Z Recording the narration for 20261208-nasa-s-roman-telescope-shares-first-cosmic-image...
+2026-12-08T03:45:19.227Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-08T03:45:23.338Z   Google voice gemini-3.8-flash-tts (Kore): 36.3s, 99% of words recognised
+2026-12-08T03:45:23.338Z   scene 1/6: 4.9s
+2026-12-08T03:45:23.339Z   scene 2/6: 7.2s
+2026-12-08T03:45:23.339Z   scene 3/6: 7.6s
+2026-12-08T03:45:23.340Z   scene 4/6: 5.5s
+2026-12-08T03:45:23.340Z   scene 5/6: 5.9s
+2026-12-08T03:45:23.340Z   scene 6/6: 3.8s
+2026-12-08T03:45:23.342Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-08T03:45:33.311Z   picture for scene 4: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-08T03:45:34.772Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-08T03:45:38.812Z   AI pictures: 6 of 6 made (2 from Hugging Face, 4 from Cloudflare)
+2026-12-08T03:45:38.813Z Rendering the video for 20261208-nasa-s-roman-telescope-shares-first-cosmic-image...
+2026-12-08T03:45:38.984Z   bundling the video project...
+2026-12-08T03:45:49.300Z   rendering 1110 frames (37.0s)...
+2026-12-08T03:45:49.496Z   0%
+2026-12-08T03:46:00.651Z   10%
+2026-12-08T03:46:09.940Z   20%
+2026-12-08T03:46:18.977Z   30%
+2026-12-08T03:46:28.522Z   40%
+2026-12-08T03:46:37.673Z   50%
+2026-12-08T03:46:46.543Z   60%
+2026-12-08T03:46:55.185Z   70%
+2026-12-08T03:47:04.561Z   80%
+2026-12-08T03:47:13.738Z   90%
+2026-12-08T03:47:18.159Z   100%
+2026-12-08T03:47:18.856Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261208-nasa-s-roman-telescope-shares-first-cosmic-image/video.mp4
+2026-12-08T03:47:18.861Z Uploading 20261208-nasa-s-roman-telescope-shares-first-cosmic-image: "NASA's Roman Telescope Shares First Cosmic Images"
+2026-12-08T03:47:19.921Z   uploading 16.3 MB...
+2026-12-08T03:47:20.685Z   done: https://youtube.com/shorts/Xo-lzz4_dT0 (public) on channel "Viral Decoded"
