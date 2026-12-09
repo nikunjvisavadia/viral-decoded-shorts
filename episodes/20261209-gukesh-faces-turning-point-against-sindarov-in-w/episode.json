@@ -1,0 +1,188 @@
+{
+  "id": "20261209-gukesh-faces-turning-point-against-sindarov-in-w",
+  "createdAt": "2026-12-09T15:22:13.810Z",
+  "status": "published",
+  "topic": "Gukesh Faces Turning Point Against Sindarov in World Championship",
+  "category": "Sports",
+  "title": "Sindarov stuns Gukesh with queen sacrifice in Game 12",
+  "summary": "Javokhir Sindarov defeated reigning champion D Gukesh in Game 12 of the 2026 World Chess Championship with a brilliant queen sacrifice. Now leading 7 to 5, Sindarov is just half a point away from taking the title.",
+  "description": "Javokhir Sindarov defeated reigning champion D Gukesh in Game 12 of the 2026 World Chess Championship with a brilliant queen sacrifice. Now leading 7 to 5, Sindarov is just half a point away from taking the title.\n\nSources:\nKhel Now: https://khelnow.com/chess/gukesh-vs-sindarov-game-12-fide-world-championship-202612\nHindustan Times: https://www.hindustantimes.com/sports/world-chess-championship/i-was-basically-resigned-to-a-draw-how-sindarovs-mistake-helped-gukesh-fight-back-101796703652821.html\nWikipedia: https://en.wikipedia.org/wiki/Candidates_Tournament_2026",
+  "tags": [
+    "Gukesh",
+    "Javokhir Sindarov",
+    "World Chess Championship 2026",
+    "FIDE World Championship",
+    "Game 12",
+    "Queen Sacrifice",
+    "Indian Chess",
+    "Candidates Tournament 2026"
+  ],
+  "hashtags": [
+    "WorldChessChampionship",
+    "Gukesh",
+    "Sindarov",
+    "Chess",
+    "FIDE",
+    "QueenSacrifice",
+    "Game12"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "A stunning queen sacrifice just pushed reigning champion Gukesh to the brink of defeat.",
+      "show": "Stunning Queen Sacrifice",
+      "emoji": "👑",
+      "visual": "chess board closeup",
+      "picture": "A dramatic close up of a wooden chess board under a warm spotlight, with a fallen queen piece resting in the centre.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "point",
+      "say": "In Game 12 of the World Chess Championship, challenger Javokhir Sindarov stunned Gukesh on his own birthday.",
+      "show": "Game 12 Upset",
+      "emoji": "♟️",
+      "visual": "chess match table",
+      "picture": "Two shadowy silhouettes of chess players sitting across a glowing wooden chess board in a quiet, dimly lit tournament hall.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "stat",
+      "say": "That single victory puts Sindarov 7 to 5 ahead, needing just half a point to claim the crown.",
+      "show": "Half Point Away",
+      "emoji": "🏆",
+      "visual": "golden trophy spotlight",
+      "picture": "A gleaming golden championship trophy standing alone in the centre of a dark stage, illuminated by a bright overhead spotlight.",
+      "statValue": "7 - 5",
+      "statLabel": "Sindarov leads the championship",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "point",
+      "say": "Just a day earlier, Gukesh had fought back after Sindarov made a mistake, breathing new life into the match.",
+      "show": "Gukesh Fought Back",
+      "emoji": "🔥",
+      "visual": "dramatic chess game",
+      "picture": "A lone white king piece standing upright in the centre of a chess board, surrounded by dramatic shadows and warm amber light.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "point",
+      "say": "Sindarov has been unstoppable all year, winning the 2026 Candidates Tournament in Cyprus with a record points total.",
+      "show": "Record Breaking Run",
+      "emoji": "⚡",
+      "visual": "chess pieces row",
+      "picture": "A neat row of polished wooden chess pieces in the centre of a reflective table, bathed in vibrant orange and dark blue light.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "point",
+      "say": "Now the reigning champion faces a massive turning point with almost no room left for error.",
+      "show": "No Room Left",
+      "emoji": "⏳",
+      "visual": "hourglass sand falling",
+      "picture": "A classic glass hourglass sitting in the centre of a dark wooden table, with golden sand running low in the top bulb.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    },
+    {
+      "layout": "outro",
+      "say": "Can Gukesh pull off a miracle comeback, or will Sindarov take the title? Follow for the next update.",
+      "show": "Miracle Or New Champ?",
+      "emoji": "💬",
+      "visual": "chess board hands",
+      "picture": "Two hands hovering thoughtfully above a wooden chess board in the centre of the frame, bathed in dramatic warm light.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": null
+    }
+  ],
+  "angle": "What happened in Game 12 that put Sindarov on the brink of the title?",
+  "whyNow": "Game 12 of the 2026 FIDE World Championship is trending on YouTube and Indian sports news after a decisive turning point.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Gukesh Sindarov FIDE World Championship 2026",
+    "trend": {
+      "title": "Gukesh vs Sindarov | Game 12 | Salesforce FIDE World Championship 2026",
+      "kind": "youtube",
+      "detail": "YouTube most-popular chart, Sports, 1,75,730 views/hour"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "FIDE World Championship 2026: Birthday boy Sindarov stuns Gukesh with brilliant queen sacrifice",
+        "publisher": "Khel Now",
+        "date": "2026-12-08T20:07:00.000Z",
+        "url": "https://khelnow.com/chess/gukesh-vs-sindarov-game-12-fide-world-championship-202612"
+      },
+      {
+        "id": "S2",
+        "title": "I was basically resigned to a draw: How Sindarov's mistake helped Gukesh fight back",
+        "publisher": "Hindustan Times",
+        "date": "2026-12-07T20:58:00.000Z",
+        "url": "https://www.hindustantimes.com/sports/world-chess-championship/i-was-basically-resigned-to-a-draw-how-sindarovs-mistake-helped-gukesh-fight-back-101796703652821.html"
+      },
+      {
+        "id": "S3",
+        "title": "Candidates Tournament 2026 (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Candidates_Tournament_2026"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-09T15:25:20.381Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 37.03
+  },
+  "music": null,
+  "credits": [],
+  "aiImages": false,
+  "video": {
+    "seconds": 37.03
+  },
+  "reviewedAt": "2026-12-09T15:25:18.502Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "K5pjcxvS8GM",
+    "url": "https://youtube.com/shorts/K5pjcxvS8GM",
+    "privacy": "public",
+    "publishAt": null,
+    "scheduleConfirmed": false,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-09",
+    "uploadedAt": "2026-12-09T15:25:20.381Z"
+  }
+}

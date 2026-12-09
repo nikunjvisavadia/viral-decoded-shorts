@@ -1,0 +1,17 @@
+{
+  "slot": "2026-12-09T15:30:00.000Z",
+  "status": "published",
+  "pid": 2508,
+  "attempts": 1,
+  "startedAt": "2026-12-09T15:07:12.945Z",
+  "updatedAt": "2026-12-09T15:25:20.382Z",
+  "notes": [
+    "2026-12-09T15:18:13.764Z attempt 1 failed: No story passed every check (Gukesh Faces Setback Against Sindarov in World Chess Championship: No free AI could answer:).",
+    "2026-12-09T15:23:48.252Z script 20261209-gukesh-faces-turning-point-against-sindarov-in-w",
+    "2026-12-09T15:25:20.382Z published straight away (close to the slot)"
+  ],
+  "error": null,
+  "episodeId": "20261209-gukesh-faces-turning-point-against-sindarov-in-w",
+  "videoId": "K5pjcxvS8GM",
+  "url": "https://youtube.com/shorts/K5pjcxvS8GM"
+}
