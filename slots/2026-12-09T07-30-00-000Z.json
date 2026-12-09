@@ -1,0 +1,16 @@
+{
+  "slot": "2026-12-09T07:30:00.000Z",
+  "status": "published",
+  "pid": 2335,
+  "attempts": 1,
+  "startedAt": "2026-12-09T07:00:38.826Z",
+  "updatedAt": "2026-12-09T07:05:59.054Z",
+  "notes": [
+    "2026-12-09T07:03:18.220Z script 20261209-harry-potter-hbo-series-drops-official-final-tra",
+    "2026-12-09T07:05:59.054Z scheduled"
+  ],
+  "episodeId": "20261209-harry-potter-hbo-series-drops-official-final-tra",
+  "videoId": "lqrPPZ9BtIg",
+  "url": "https://youtube.com/shorts/lqrPPZ9BtIg",
+  "error": null
+}

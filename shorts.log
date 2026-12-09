@@ -610,3 +610,51 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-09T00:53:01.839Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-09T01:00:21.999Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-09T01:00:41.422Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-09T07:00:39.054Z Missed slot(s) with no run: Wed, 9 Dec, 09:00 am
+2026-12-09T07:00:40.435Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
+2026-12-09T07:00:40.438Z 
+=== Slot Wed, 9 Dec, 01:00 pm ===
+2026-12-09T07:00:40.438Z --- attempt 1 of 4
+2026-12-09T07:00:40.552Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-09T07:00:40.553Z Collecting trends...
+2026-12-09T07:00:42.895Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-09T07:00:42.895Z   40 candidate topics kept, 27 filtered out as sensitive or already covered
+2026-12-09T07:01:01.733Z   topics picked by Gemini gemini-4-hydrogen: Harry Potter HBO Series Drops Official Final Trailer | Gukesh Faces Crucial Turn In World Chess Championship | Nothing Launches Ear Note AI Notetaking Earbuds
+2026-12-09T07:01:01.734Z Topic: Harry Potter HBO Series Drops Official Final Trailer
+2026-12-09T07:01:20.633Z   fact pack: 7 sources (1 full articles, plus Wikipedia)
+2026-12-09T07:03:02.709Z   script by Gemini gemini-4-hydrogen: 116 words
+2026-12-09T07:03:18.218Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-09T07:03:18.219Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 7,232 tokens in, 1,188 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 2,774 tokens in, 1,896 out (all free tiers, $0)
+2026-12-09T07:03:18.220Z Script saved: 20261209-harry-potter-hbo-series-drops-official-final-tra (116 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-09T07:03:18.220Z Recording the narration for 20261209-harry-potter-hbo-series-drops-official-final-tra...
+2026-12-09T07:03:29.820Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-09T07:03:34.686Z   Google voice gemini-3.8-flash-tts (Kore): 43.6s, 96% of words recognised
+2026-12-09T07:03:34.687Z   scene 1/7: 4.5s
+2026-12-09T07:03:34.688Z   scene 2/7: 6.2s
+2026-12-09T07:03:34.688Z   scene 3/7: 6.9s
+2026-12-09T07:03:34.689Z   scene 4/7: 7.1s
+2026-12-09T07:03:34.689Z   scene 5/7: 5.4s
+2026-12-09T07:03:34.689Z   scene 6/7: 7.3s
+2026-12-09T07:03:34.689Z   scene 7/7: 5.0s
+2026-12-09T07:03:34.691Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-09T07:03:53.112Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-09T07:03:55.399Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-09T07:03:59.311Z   AI pictures: 7 of 7 made (3 from Hugging Face, 4 from Cloudflare)
+2026-12-09T07:03:59.312Z Rendering the video for 20261209-harry-potter-hbo-series-drops-official-final-tra...
+2026-12-09T07:03:59.577Z   bundling the video project...
+2026-12-09T07:04:10.477Z   rendering 1337 frames (44.6s)...
+2026-12-09T07:04:10.661Z   0%
+2026-12-09T07:04:22.696Z   10%
+2026-12-09T07:04:34.945Z   20%
+2026-12-09T07:04:45.667Z   30%
+2026-12-09T07:04:56.205Z   40%
+2026-12-09T07:05:07.419Z   50%
+2026-12-09T07:05:18.224Z   60%
+2026-12-09T07:05:28.975Z   70%
+2026-12-09T07:05:39.752Z   80%
+2026-12-09T07:05:50.760Z   90%
+2026-12-09T07:05:56.290Z   100%
+2026-12-09T07:05:57.048Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261209-harry-potter-hbo-series-drops-official-final-tra/video.mp4
+2026-12-09T07:05:57.054Z Uploading 20261209-harry-potter-hbo-series-drops-official-final-tra: "Peeves Finally Debuts in New Harry Potter HBO Trailer"
+2026-12-09T07:05:58.260Z   uploading 16.1 MB...
+2026-12-09T07:05:59.054Z   done: https://youtube.com/shorts/lqrPPZ9BtIg (goes public Wed, 9 Dec, 01:00 pm) on channel "Viral Decoded"

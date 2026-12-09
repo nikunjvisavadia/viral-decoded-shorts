@@ -1,0 +1,253 @@
+{
+  "id": "20261209-harry-potter-hbo-series-drops-official-final-tra",
+  "createdAt": "2026-12-09T07:00:40.552Z",
+  "status": "published",
+  "topic": "Harry Potter HBO Series Drops Official Final Trailer",
+  "category": "Entertainment",
+  "title": "Peeves Finally Debuts in New Harry Potter HBO Trailer",
+  "summary": "HBO has released the official final trailer for its upcoming Harry Potter and the Philosopher's Stone series, giving fans a first look at Peeves the Poltergeist. The 8-episode first season premieres globally on HBO Max on December 25, 2026.",
+  "description": "HBO has released the official final trailer for its upcoming Harry Potter and the Philosopher's Stone series, giving fans a first look at Peeves the Poltergeist. The 8-episode first season premieres globally on HBO Max on December 25, 2026.\n\nSources:\nABP News: https://news.abplive.com/entertainment/celebrities/harry-potter-final-trailer-peeves-makes-long-awaited-debut-as-hbo-reveals-new-hogwarts-moments-1879506\nZoom on MSN: https://www.msn.com/en-in/news/other/hbo-s-harry-potter-reboot-final-trailer-reveals-first-look-at-peeves/ar-AA2javEl\nPragativadi: https://pragativadi.com/hbos-harry-potter-final-trailer-highlights-harrys-hogwarts-fame-and-gives-poltergeist-peeves-screen-debut/\nIndia TV News: https://www.indiatvnews.com/entertainment/ott/harry-potter-and-the-philosopher-s-stone-final-trailer-shows-harry-s-fame-at-hogwarts-introduces-peeves-2026-12-09-1061404\nMoneycontrol: https://www.moneycontrol.com/entertainment/harry-potter-and-the-philosopher-s-stone-trailer-peeves-hermione-s-parents-and-more-make-their-debut-in-the-series-ahead-of-december-25-premiere-article-14099283.html\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Harry Potter",
+    "Harry Potter HBO",
+    "Peeves",
+    "Peeves the Poltergeist",
+    "Harry Potter trailer",
+    "HBO Max",
+    "Hogwarts",
+    "Philosopher's Stone"
+  ],
+  "hashtags": [
+    "HarryPotter",
+    "Peeves",
+    "HarryPotterHBO",
+    "Hogwarts",
+    "HBOMax",
+    "PhilosophersStone"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "A fan-favourite Harry Potter book character is finally making his long-awaited screen debut.",
+      "show": "A Long-Awaited Debut",
+      "emoji": "👻",
+      "visual": "magic castle night",
+      "picture": "A misty ancient stone castle glowing with warm golden window lights under a starry night sky, framed in the centre.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "HBO just dropped the final trailer for Harry Potter and the Philosopher's Stone, revealing Peeves the Poltergeist.",
+      "show": "Peeves Joins Hogwarts",
+      "emoji": "✨",
+      "visual": "foggy hallway candles",
+      "picture": "Floating glowing candles drifting down a grand stone castle corridor filled with soft mist and warm golden light in the centre.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "Along with Peeves, the final preview teases Hermione's parents, Harry's sudden fame at Hogwarts, and warnings of danger ahead.",
+      "show": "Inside The Trailer",
+      "emoji": "🎬",
+      "visual": "cinema projector beam",
+      "picture": "A bright golden projector beam cutting through a dark room, casting magical swirling sparks across the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Peeves the Poltergeist",
+        "Hermione's parents",
+        "Harry's Hogwarts fame"
+      ],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "The new show stars fresh leads chosen after considering 40,000 actors, alongside stars like John Lithgow as Dumbledore.",
+      "show": "Massive Casting Search",
+      "emoji": "🎭",
+      "visual": "theatre stage spotlight",
+      "picture": "A single bright spotlight shining onto the centre of an empty wooden theatre stage surrounded by deep red curtains.",
+      "statValue": "40,000",
+      "statLabel": "actors considered for main roles",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Nick Frost also joins as Hagrid, with Paapa Essiedu as Snape and Janet McTeer as McGonagall.",
+      "show": "Star-Studded Cast",
+      "emoji": "🪄",
+      "visual": "antique wooden wand",
+      "picture": "An ornate carved wooden wand resting on dark velvet cloth, surrounded by tiny floating golden sparks in the centre.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "The 8-episode first season premieres globally on HBO Max on December 25, 2026, with season 2 already confirmed.",
+      "show": "Premieres Dec 25",
+      "emoji": "📺",
+      "visual": "cozy living room",
+      "picture": "A cosy living room at night with a glowing fireplace and warm fairy lights twinkling around the centre.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Are you excited to finally see Peeves on screen? Follow for more trending entertainment updates.",
+      "show": "Share Your Thoughts",
+      "emoji": "💬",
+      "visual": "glowing magic orb",
+      "picture": "A luminous crystal orb glowing with warm amber and blue light in the centre of a dark room.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-7.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "What fan-favourite book character is finally making his screen debut in the new Harry Potter series?",
+  "whyNow": "The official final trailer for the HBO Max Harry Potter series just dropped, gaining over half a million views per hour on YouTube and trending in entertainment news.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Harry Potter HBO final trailer Peeves",
+    "trend": {
+      "title": "Harry Potter and the Philosopher’s Stone | Official Final Trailer | HBO Max",
+      "kind": "youtube",
+      "detail": "YouTube rising short, Entertainment, 5,69,865 views/hour"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Harry Potter Final Trailer: Peeves Makes Long-Awaited Debut As HBO Reveals New Hogwarts Moments",
+        "publisher": "ABP News",
+        "date": "2026-12-08T22:04:00.000Z",
+        "url": "https://news.abplive.com/entertainment/celebrities/harry-potter-final-trailer-peeves-makes-long-awaited-debut-as-hbo-reveals-new-hogwarts-moments-1879506"
+      },
+      {
+        "id": "S2",
+        "title": "HBO’s Harry Potter Reboot Final Trailer Reveals First Look at Peeves",
+        "publisher": "Zoom on MSN",
+        "date": "2026-12-08T20:07:00.000Z",
+        "url": "https://www.msn.com/en-in/news/other/hbo-s-harry-potter-reboot-final-trailer-reveals-first-look-at-peeves/ar-AA2javEl"
+      },
+      {
+        "id": "S3",
+        "title": "HBO’s ‘Harry Potter’ Final Trailer Highlights Harry’s Hogwarts Fame and Gives Poltergeist Peeves Screen Debut",
+        "publisher": "Pragativadi",
+        "date": "2026-12-08T20:05:00.000Z",
+        "url": "https://pragativadi.com/hbos-harry-potter-final-trailer-highlights-harrys-hogwarts-fame-and-gives-poltergeist-peeves-screen-debut/"
+      },
+      {
+        "id": "S4",
+        "title": "Harry Potter and the Philosopher's Stone final trailer shows Harry's fame at Hogwarts; introduces Peeves",
+        "publisher": "India TV News",
+        "date": "2026-12-08T19:49:00.000Z",
+        "url": "https://www.indiatvnews.com/entertainment/ott/harry-potter-and-the-philosopher-s-stone-final-trailer-shows-harry-s-fame-at-hogwarts-introduces-peeves-2026-12-09-1061404"
+      },
+      {
+        "id": "S5",
+        "title": "Harry Potter and the Philosopher's Stone trailer: Peeves, Hermione's parents and more make their debut in the series ahead of December 25 premiere",
+        "publisher": "Moneycontrol",
+        "date": "2026-12-08T18:16:00.000Z",
+        "url": "https://www.moneycontrol.com/entertainment/harry-potter-and-the-philosopher-s-stone-trailer-peeves-hermione-s-parents-and-more-make-their-debut-in-the-series-ahead-of-december-25-premiere-article-14099283.html"
+      },
+      {
+        "id": "S6",
+        "title": "Harry Potter And The Philosopher’s Stone Final Trailer: HBO Introduces Harry To The World Of Magic, Danger | Watch",
+        "publisher": "Outlook India",
+        "date": "2026-12-08T12:47:00.000Z",
+        "url": "https://www.outlookindia.com/art-entertainment/harry-potter-and-the-philosophers-stone-trailer-hbo-unveils-quidditch-peeves-and-dumbledores-warning"
+      },
+      {
+        "id": "S7",
+        "title": "Harry Potter (TV series) (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-09T07:05:59.051Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 44.56
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 44.57
+  },
+  "reviewedAt": "2026-12-09T07:05:57.049Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "lqrPPZ9BtIg",
+    "url": "https://youtube.com/shorts/lqrPPZ9BtIg",
+    "privacy": "private",
+    "publishAt": "2026-12-09T07:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-09",
+    "uploadedAt": "2026-12-09T07:05:59.051Z"
+  }
+}
