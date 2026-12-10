@@ -792,3 +792,49 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-10T16:59:33.389Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
 2026-12-10T16:59:33.391Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-10T17:20:53.282Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-10T18:30:51.489Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-10T18:30:51.490Z Collecting trends...
+2026-12-10T18:30:53.335Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-10T18:30:53.335Z   40 candidate topics kept, 23 filtered out as sensitive or already covered
+2026-12-10T18:34:08.992Z   topics picked by Gemini gemini-4-hydrogen: Lakshya Sen Stuns Top Seeds at BWF World Tour | Geminid Meteor Shower Brings 150 Shooting Stars Hourly | Sonic the Hedgehog 4 Drops Official 2027 Trailer
+2026-12-10T18:34:08.992Z Topic: Lakshya Sen Stuns Top Seeds at BWF World Tour
+2026-12-10T18:34:18.369Z   fact pack: 7 sources (2 full articles, plus Wikipedia)
+2026-12-10T18:35:12.477Z   script by Gemini gemini-4-hydrogen: 122 words
+2026-12-10T18:35:45.312Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-10T18:35:45.313Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 7,581 tokens in, 1,607 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 3,121 tokens in, 2,415 out (all free tiers, $0)
+2026-12-10T18:35:45.314Z Script saved: 20261210-lakshya-sen-stuns-top-seeds-at-bwf-world-tour (122 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-10T18:35:45.314Z Recording the narration for 20261210-lakshya-sen-stuns-top-seeds-at-bwf-world-tour...
+2026-12-10T18:35:55.066Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-10T18:36:01.490Z   Google voice gemini-3.8-flash-tts (Kore): 34.8s, 94% of words recognised
+2026-12-10T18:36:01.491Z   scene 1/7: 3.9s
+2026-12-10T18:36:01.492Z   scene 2/7: 5.6s
+2026-12-10T18:36:01.493Z   scene 3/7: 6.1s
+2026-12-10T18:36:01.493Z   scene 4/7: 4.3s
+2026-12-10T18:36:01.493Z   scene 5/7: 5.7s
+2026-12-10T18:36:01.494Z   scene 6/7: 5.2s
+2026-12-10T18:36:01.494Z   scene 7/7: 3.5s
+2026-12-10T18:36:01.496Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-10T18:36:10.584Z   picture for scene 4: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-10T18:36:10.900Z   picture for scene 4: Cloudflare image generation failed (HTTP 429): AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (a7b33b53-2ccf-47e3-bad8-19f34a74108f)
+2026-12-10T18:36:11.048Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-10T18:36:11.048Z   AI pictures: 2 of 7 made (2 from Hugging Face)
+2026-12-10T18:36:11.048Z   tip: a free Hugging Face token (HF_TOKEN) allows many more pictures a day
+2026-12-10T18:36:11.049Z Rendering the video for 20261210-lakshya-sen-stuns-top-seeds-at-bwf-world-tour...
+2026-12-10T18:36:11.474Z   bundling the video project...
+2026-12-10T18:36:24.753Z   rendering 1094 frames (36.5s)...
+2026-12-10T18:36:24.996Z   0%
+2026-12-10T18:36:37.169Z   10%
+2026-12-10T18:36:49.993Z   20%
+2026-12-10T18:37:00.332Z   30%
+2026-12-10T18:37:11.252Z   40%
+2026-12-10T18:37:22.300Z   50%
+2026-12-10T18:37:33.119Z   60%
+2026-12-10T18:37:43.525Z   70%
+2026-12-10T18:37:54.151Z   80%
+2026-12-10T18:38:04.229Z   90%
+2026-12-10T18:38:09.439Z   100%
+2026-12-10T18:38:10.175Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261210-lakshya-sen-stuns-top-seeds-at-bwf-world-tour/video.mp4
+2026-12-10T18:38:10.178Z Passed every check: posting it now.
+2026-12-10T18:38:10.187Z Uploading 20261210-lakshya-sen-stuns-top-seeds-at-bwf-world-tour: "How Lakshya Sen Stunned World No. 1 and No. 3 Back to Back"
+2026-12-10T18:38:11.551Z   uploading 11.2 MB...
+2026-12-10T18:38:12.229Z   done: https://youtube.com/shorts/1_g3DD3wy7U (public) on channel "Viral Decoded"

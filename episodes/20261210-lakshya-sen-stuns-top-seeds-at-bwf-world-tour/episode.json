@@ -1,0 +1,249 @@
+{
+  "id": "20261210-lakshya-sen-stuns-top-seeds-at-bwf-world-tour",
+  "createdAt": "2026-12-10T18:30:51.488Z",
+  "status": "published",
+  "topic": "Lakshya Sen Stuns Top Seeds at BWF World Tour",
+  "category": "Sports",
+  "title": "How Lakshya Sen Stunned World No. 1 and No. 3 Back to Back",
+  "summary": "Indian shuttler Lakshya Sen pulled off two massive upsets at the BWF World Tour Finals in Hangzhou. After beating world number 1 Kunlavut Vitidsarn, he rallied from a game down to defeat world number 3 Anders Antonsen in a gruelling three-game thriller.",
+  "description": "Indian shuttler Lakshya Sen pulled off two massive upsets at the BWF World Tour Finals in Hangzhou. After beating world number 1 Kunlavut Vitidsarn, he rallied from a game down to defeat world number 3 Anders Antonsen in a gruelling three-game thriller.\n\nSources:\nRediff.com: https://www.rediff.com/sports/report/lakshya-sen-stuns-antonsen-books-semifinal-at-world-tour-finals/20261210.htm\nDeccan Herald: https://www.deccanherald.com/sports/badminton/bwf-world-tour-finals-lakshya-sen-stuns-world-no-3-antonsen-in-three-games-to-book-semis-berth-4249495\nMint: https://www.livemint.com/sports/news/lakshya-sen-fights-back-to-beat-world-no-3-anders-antonsen-at-bwf-world-tour-finals-pv-sindhu-badminton-11796908423467.html\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Lakshya Sen",
+    "BWF World Tour Finals",
+    "Indian Badminton",
+    "Anders Antonsen",
+    "Kunlavut Vitidsarn",
+    "Badminton Highlights",
+    "Hangzhou Badminton",
+    "Alex Lanier"
+  ],
+  "hashtags": [
+    "LakshyaSen",
+    "BWFWorldTourFinals",
+    "Badminton",
+    "IndianBadminton",
+    "AndersAntonsen",
+    "KunlavutVitidsarn",
+    "Hangzhou"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S2",
+    "S3",
+    "S6"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "How did world number 11 Lakshya Sen beat badminton's top stars back to back?",
+      "show": "Giant Killer Returns",
+      "emoji": "🏸",
+      "visual": "badminton court",
+      "picture": "A lone badminton player silhouette standing ready under bright arena spotlights on a green court at night with a blurred cheering crowd behind.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "At the B W F World Tour Finals in Hangzhou, Indian shuttler Lakshya Sen is on fire.",
+      "show": "Hangzhou Showdown",
+      "emoji": "🔥",
+      "visual": "indoor sports arena",
+      "picture": "A dramatic wide view of a glowing indoor badminton arena with high spotlights illuminating a central green court and empty stands in shadow.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "On Wednesday, he stunned world number 1 Kunlavut Vitidsarn. On Thursday, he defeated world number 3 Anders Antonsen.",
+      "show": "Two Huge Upsets",
+      "emoji": "⚡",
+      "visual": "badminton shuttlecock",
+      "picture": "A white feathered shuttlecock flying fast across a net in midair under sharp stadium lights with a dark blurred background.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "World No. 1",
+        "World No. 3"
+      ],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "Against Antonsen, Lakshya lost the first game, then fought back for 1 hour and 21 minutes.",
+      "show": "Gruelling Comeback",
+      "emoji": "⏱️",
+      "visual": "athlete resting",
+      "picture": "A badminton racket resting beside a towel on a wooden bench near a court sideline under warm overhead lights.",
+      "statValue": "1h 21m",
+      "statLabel": "Match duration against Antonsen",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "He took the next 2 games 21 to 19 and 21 to 15, avenging his earlier Hong Kong Open loss.",
+      "show": "Three-Game Thriller",
+      "emoji": "💥",
+      "visual": "badminton smash",
+      "picture": "A dynamic silhouette of a badminton player leaping high to smash a shuttlecock over the net bathed in bright orange and gold light.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Next up, Lakshya faces world number 6 Alex Lanier of France in his final Group B match on Friday.",
+      "show": "Next Challenge Awaits",
+      "emoji": "🎯",
+      "visual": "sports spotlight",
+      "picture": "Two badminton rackets crossed on a clean green court surface illuminated by a single focused beam of white spotlight.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Can Lakshya Sen go all the way and win the title? Tell us below and follow for more.",
+      "show": "Title Bound?",
+      "emoji": "🏆",
+      "visual": "golden trophy",
+      "picture": "A gleaming golden trophy cup sitting on a dark pedestal in the centre of a spotlight with soft bokeh lights in the background.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "How did Lakshya Sen beat both the world number one and number three back to back?",
+  "whyNow": "Indian shuttler Lakshya Sen just upset world number three Anders Antonsen right after beating world number one Kunlavut Vitidsarn at the BWF World Tour.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Lakshya Sen BWF World Tour",
+    "trend": {
+      "title": "After upsetting world No. 1 Vitidsarn, Lakshya Sen stuns world No. 3 Antonsen to storm into BWF World Tou",
+      "kind": "news:sports",
+      "detail": "sports news, The Times of India, 5h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Lakshya Sen stuns world No. 3 Anders Antonsen, moves closer to BWF World Tour Finals semis",
+        "publisher": "India.com on MSN",
+        "date": "2026-12-10T08:01:00.000Z",
+        "url": "https://www.msn.com/en-in/sports/badminton/lakshya-sen-stuns-world-no-3-anders-antonsen-moves-closer-to-bwf-world-tour-finals-semis/ar-AA2jhMuA"
+      },
+      {
+        "id": "S2",
+        "title": "BWF Finals: Lakshya Sen Stuns Antonsen, Closes In On Semi Spot",
+        "publisher": "Rediff.com",
+        "date": "2026-12-10T07:12:00.000Z",
+        "url": "https://www.rediff.com/sports/report/lakshya-sen-stuns-antonsen-books-semifinal-at-world-tour-finals/20261210.htm"
+      },
+      {
+        "id": "S3",
+        "title": "BWF World Tour Finals | Lakshya Sen stuns World No. 3 Antonsen in three games to book semis berth",
+        "publisher": "Deccan Herald",
+        "date": "2026-12-10T06:27:00.000Z",
+        "url": "https://www.deccanherald.com/sports/badminton/bwf-world-tour-finals-lakshya-sen-stuns-world-no-3-antonsen-in-three-games-to-book-semis-berth-4249495"
+      },
+      {
+        "id": "S4",
+        "title": "After upsetting world No. 1 Vitidsarn, Lakshya Sen stuns world No. 3 Antonsen to storm into BWF World Tour Finals semis",
+        "publisher": "The Times of India",
+        "date": "2026-12-10T05:49:00.000Z",
+        "url": "https://timesofindia.indiatimes.com/sports/badminton/after-upsetting-world-no-1-vitidsarn-lakshya-sen-stuns-world-no-3-antonsen-to-storm-into-bwf-world-tour-finals-semis/articleshow/136626120.cms"
+      },
+      {
+        "id": "S5",
+        "title": "Lakshya Sen stuns world No. 3 Antonsen in three games to book semis berth at World Tour Finals",
+        "publisher": "The Print",
+        "date": "2026-12-10T05:18:00.000Z",
+        "url": "https://theprint.in/sport/lakshya-sen-stuns-world-no-3-antonsen-in-three-games-to-book-semis-berth-at-world-tour-finals/3123186/"
+      },
+      {
+        "id": "S6",
+        "title": "Lakshya Sen fights back to beat world No. 3 Anders Antonsen at BWF World Tour Finals",
+        "publisher": "Mint",
+        "date": "2026-12-10T05:17:00.000Z",
+        "url": "https://www.livemint.com/sports/news/lakshya-sen-fights-back-to-beat-world-no-3-anders-antonsen-at-bwf-world-tour-finals-pv-sindhu-badminton-11796908423467.html"
+      },
+      {
+        "id": "S7",
+        "title": "2026 BWF World Tour (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/2026_BWF_World_Tour"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-10T18:38:12.227Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 36.44
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 36.47
+  },
+  "reviewedAt": "2026-12-10T18:38:10.178Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "1_g3DD3wy7U",
+    "url": "https://youtube.com/shorts/1_g3DD3wy7U",
+    "privacy": "public",
+    "publishAt": null,
+    "scheduleConfirmed": false,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-11",
+    "uploadedAt": "2026-12-10T18:38:12.227Z"
+  }
+}
