@@ -1,0 +1,245 @@
+{
+  "id": "20261210-kl-rahul-replaces-axar-patel-as-delhi-capitals-c",
+  "createdAt": "2026-12-10T07:00:32.999Z",
+  "status": "published",
+  "topic": "KL Rahul Replaces Axar Patel as Delhi Capitals Captain",
+  "category": "Sports",
+  "title": "Why KL Rahul Is Replacing Axar Patel as Delhi Capitals Captain",
+  "summary": "Axar Patel is stepping down as Delhi Capitals captain after two seasons to focus on his batting and overall game. Even with Rishabh Pant back at the franchise, KL Rahul is set to take over as skipper for IPL 2027.",
+  "description": "Axar Patel is stepping down as Delhi Capitals captain after two seasons to focus on his batting and overall game. Even with Rishabh Pant back at the franchise, KL Rahul is set to take over as skipper for IPL 2027.\n\nSources:\nthedailyjagran.com: https://www.thedailyjagran.com/cricket/news/not-rishabh-pant-kl-rahul-set-to-replace-axar-patel-as-delhi-capitals-captain-ahead-of-ipl-2027-report-10339356\nRediff.com: https://www.rediff.com/cricket/report/kl-rahul-set-to-replace-axar-patel-as-delhi-capitals-captain-in-ipl-2027/20261210.htm\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "KL Rahul",
+    "Axar Patel",
+    "Delhi Capitals",
+    "IPL 2027",
+    "Rishabh Pant",
+    "Indian Premier League",
+    "Cricket News",
+    "DC Captain"
+  ],
+  "hashtags": [
+    "DelhiCapitals",
+    "KLRahul",
+    "AxarPatel",
+    "IPL2027",
+    "RishabhPant",
+    "Cricket",
+    "IndianPremierLeague"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S3"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Not Rishabh Pant, KL Rahul is set to captain Delhi Capitals in IPL 2027.",
+      "show": "New Delhi Captain",
+      "emoji": "🏏",
+      "visual": "cricket stadium night",
+      "picture": "A brightly lit cricket stadium at night seen from behind a cheering crowd, with a glowing spotlight shining onto the centre pitch.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Reports say Axar Patel is stepping down after leading the franchise for two seasons.",
+      "show": "Axar Steps Down",
+      "emoji": "🔄",
+      "visual": "cricket pitch",
+      "picture": "A clean cricket pitch under stadium floodlights with wooden stumps in the centre and a red leather ball resting nearby.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Axar told the team owners he wants to focus on his batting and overall game.",
+      "show": "Focus On Batting",
+      "emoji": "🎯",
+      "visual": "cricket bat ball",
+      "picture": "A silhouette of a batter in the centre of a sunlit cricket ground, swinging a wooden bat through the air.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Even with Rishabh Pant back at Delhi via trade, management chose KL Rahul to lead.",
+      "show": "Pant Returns Too",
+      "emoji": "⚡",
+      "visual": "stadium floodlights",
+      "picture": "Dramatic golden floodlights glowing over a misty cricket field at dusk, with empty green grass stretching across the centre.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "Delhi Capitals will be the third IPL franchise Rahul captains, after Punjab Kings and Lucknow.",
+      "show": "Third IPL Team",
+      "emoji": "🏆",
+      "visual": "cricket trophy",
+      "picture": "A gleaming golden cricket trophy standing in the centre of a dark pedestal, surrounded by warm celebratory sparks.",
+      "statValue": "3rd",
+      "statLabel": "IPL team Rahul will captain",
+      "items": [],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Bought for 14 crore rupees in 2025, he had actually declined their captaincy offer in 2024.",
+      "show": "Declined In 2024",
+      "emoji": "💰",
+      "visual": "cricket celebration",
+      "picture": "Hands raised in celebration in front of a blurred stadium crowd, bathed in warm orange and blue stadium lights.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Do you think KL Rahul is the right choice for Delhi? Follow for more cricket updates.",
+      "show": "Right Choice?",
+      "emoji": "💬",
+      "visual": "cheering crowd",
+      "picture": "A sea of excited spectators seen from behind in a packed stadium, waving hands under bright evening lights.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-7.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Why is Delhi Capitals replacing Axar Patel with KL Rahul as captain?",
+  "whyNow": "Cricket news and Indian Google searches are surging today after reports that KL Rahul will take over as Delhi Capitals captain.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "KL Rahul Delhi Capitals captain",
+    "trend": {
+      "title": "KL Rahul to replace Axar Patel as Delhi Capitals captain",
+      "kind": "news:sports",
+      "detail": "sports news, Cricinfo, 4h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Not Rishabh Pant, KL Rahul Set To Replace Axar Patel As Delhi Capitals Captain Ahead Of IPL 2027: Report",
+        "publisher": "thedailyjagran.com",
+        "date": "2026-12-09T22:34:00.000Z",
+        "url": "https://www.thedailyjagran.com/cricket/news/not-rishabh-pant-kl-rahul-set-to-replace-axar-patel-as-delhi-capitals-captain-ahead-of-ipl-2027-report-10339356"
+      },
+      {
+        "id": "S2",
+        "title": "Not Rishabh Pant, KL Rahul set to take over as new Delhi Capitals captain for IPL 2027 season",
+        "publisher": "India.com on MSN",
+        "date": "2026-12-09T21:17:03.000Z",
+        "url": "https://www.msn.com/en-in/sports/cricket/not-rishabh-pant-kl-rahul-set-to-take-over-as-new-delhi-capitals-captain-for-ipl-2027-season/ar-AA2jfgVg"
+      },
+      {
+        "id": "S3",
+        "title": "KL Rahul Set To Replace Axar Patel As Delhi Capitals Captain In IPL 2027",
+        "publisher": "Rediff.com",
+        "date": "2026-12-09T21:14:00.000Z",
+        "url": "https://www.rediff.com/cricket/report/kl-rahul-set-to-replace-axar-patel-as-delhi-capitals-captain-in-ipl-2027/20261210.htm"
+      },
+      {
+        "id": "S4",
+        "title": "Axar steps down, Rishabh Pant returns: Why KL Rahul is set to lead Delhi Capitals",
+        "publisher": "Mathrubhumi English",
+        "date": "2026-12-09T20:49:00.000Z",
+        "url": "https://english.mathrubhumi.com/sports/cricket/kl-rahul-delhi-capitals-captain-ipl-2027-axar-patel-steps-down-rishabh-pant-myihfu24"
+      },
+      {
+        "id": "S5",
+        "title": "KL Rahul set to take over as Delhi Capitals captain for IPL 2027 after Axar Patel steps down",
+        "publisher": "India TV News",
+        "date": "2026-12-09T20:22:00.000Z",
+        "url": "https://www.indiatvnews.com/sports/cricket/kl-rahul-set-to-take-over-as-delhi-capitals-captain-for-ipl-2027-after-axar-patel-steps-down-2026-12-10-1061479"
+      },
+      {
+        "id": "S6",
+        "title": "KL Rahul set to replace Axar Patel as Delhi Capitals captain For IPL 2027? Here's full story",
+        "publisher": "News24",
+        "date": "2026-12-09T19:30:00.000Z",
+        "url": "https://news24online.com/sports/cricket/kl-rahul-set-to-replace-axar-patel-as-delhi-capitals-captain-for-ipl-2027-heres-full-story/961747/"
+      },
+      {
+        "id": "S7",
+        "title": "KL Rahul (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/KL_Rahul"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-10T07:04:21.540Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 31.65
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 31.67
+  },
+  "reviewedAt": "2026-12-10T07:04:18.950Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "rmlT1M1mLTQ",
+    "url": "https://youtube.com/shorts/rmlT1M1mLTQ",
+    "privacy": "private",
+    "publishAt": "2026-12-10T07:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-10",
+    "uploadedAt": "2026-12-10T07:04:21.540Z"
+  }
+}

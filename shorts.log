@@ -739,3 +739,49 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-10T05:08:30.430Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
 2026-12-10T05:08:30.432Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-10T05:18:46.759Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-10T07:00:32.844Z 
+=== Slot Thu, 10 Dec, 01:00 pm ===
+2026-12-10T07:00:32.844Z --- attempt 1 of 4
+2026-12-10T07:00:32.999Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-10T07:00:33.000Z Collecting trends...
+2026-12-10T07:00:35.301Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-10T07:00:35.301Z   40 candidate topics kept, 24 filtered out as sensitive or already covered
+2026-12-10T07:01:09.735Z   topics picked by Gemini gemini-4-hydrogen: KL Rahul Replaces Axar Patel as Delhi Capitals Captain | Sonic the Hedgehog 4 Official Trailer Drops | Chandra Confirms Record Breaking Black Hole Pair
+2026-12-10T07:01:09.735Z Topic: KL Rahul Replaces Axar Patel as Delhi Capitals Captain
+2026-12-10T07:01:22.893Z   fact pack: 7 sources (2 full articles, plus Wikipedia)
+2026-12-10T07:01:59.077Z   script by Gemini gemini-4-hydrogen: 105 words
+2026-12-10T07:02:26.146Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-10T07:02:26.147Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 7,450 tokens in, 1,444 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 3,103 tokens in, 3,135 out (all free tiers, $0)
+2026-12-10T07:02:26.148Z Script saved: 20261210-kl-rahul-replaces-axar-patel-as-delhi-capitals-c (105 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-10T07:02:26.149Z Recording the narration for 20261210-kl-rahul-replaces-axar-patel-as-delhi-capitals-c...
+2026-12-10T07:02:36.687Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-10T07:02:40.636Z   Google voice gemini-3.8-flash-tts (Kore): 31.3s, 96% of words recognised
+2026-12-10T07:02:40.637Z   scene 1/7: 4.5s
+2026-12-10T07:02:40.638Z   scene 2/7: 3.5s
+2026-12-10T07:02:40.639Z   scene 3/7: 3.4s
+2026-12-10T07:02:40.640Z   scene 4/7: 4.6s
+2026-12-10T07:02:40.640Z   scene 5/7: 4.6s
+2026-12-10T07:02:40.640Z   scene 6/7: 5.6s
+2026-12-10T07:02:40.640Z   scene 7/7: 3.3s
+2026-12-10T07:02:40.642Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-10T07:02:54.191Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-10T07:02:56.454Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-10T07:03:02.671Z   AI pictures: 7 of 7 made (3 from Hugging Face, 4 from Cloudflare)
+2026-12-10T07:03:02.727Z Rendering the video for 20261210-kl-rahul-replaces-axar-patel-as-delhi-capitals-c...
+2026-12-10T07:03:02.941Z   bundling the video project...
+2026-12-10T07:03:13.727Z   rendering 950 frames (31.7s)...
+2026-12-10T07:03:13.873Z   0%
+2026-12-10T07:03:21.098Z   10%
+2026-12-10T07:03:28.791Z   20%
+2026-12-10T07:03:35.656Z   30%
+2026-12-10T07:03:42.336Z   40%
+2026-12-10T07:03:48.795Z   50%
+2026-12-10T07:03:55.667Z   60%
+2026-12-10T07:04:01.955Z   70%
+2026-12-10T07:04:08.087Z   80%
+2026-12-10T07:04:14.799Z   90%
+2026-12-10T07:04:18.321Z   100%
+2026-12-10T07:04:18.949Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261210-kl-rahul-replaces-axar-patel-as-delhi-capitals-c/video.mp4
+2026-12-10T07:04:18.957Z Uploading 20261210-kl-rahul-replaces-axar-patel-as-delhi-capitals-c: "Why KL Rahul Is Replacing Axar Patel as Delhi Capitals Captain"
+2026-12-10T07:04:20.738Z   uploading 11.5 MB...
+2026-12-10T07:04:21.542Z   done: https://youtube.com/shorts/rmlT1M1mLTQ (goes public Thu, 10 Dec, 01:00 pm) on channel "Viral Decoded"
