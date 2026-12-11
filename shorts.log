@@ -846,3 +846,53 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-11T04:34:56.519Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
 2026-12-11T04:34:56.520Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-11T04:49:02.500Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-11T07:00:35.797Z 
+=== Slot Fri, 11 Dec, 01:00 pm ===
+2026-12-11T07:00:35.798Z --- attempt 1 of 4
+2026-12-11T07:00:36.005Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-11T07:00:36.006Z Collecting trends...
+2026-12-11T07:00:38.837Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-11T07:00:38.837Z   40 candidate topics kept, 23 filtered out as sensitive or already covered
+2026-12-11T07:01:23.954Z   Gemini gemini-4-hydrogen could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-11T07:02:33.372Z   topics picked by Gemini gemini-3.8-flash: GTA 6 Dominates The Game Awards 2026 | Angelina Jolie Visits Varanasi After Twenty Years | Geminid Meteor Shower 2026 Peaks Over India
+2026-12-11T07:02:33.372Z Topic: GTA 6 Dominates The Game Awards 2026
+2026-12-11T07:02:44.261Z   fact pack: 7 sources (3 full articles, plus Wikipedia)
+2026-12-11T07:03:22.385Z   script by Gemini gemini-3.8-flash: 114 words
+2026-12-11T07:03:55.670Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: 2 problem(s)
+2026-12-11T07:03:55.670Z   rewriting to fix them...
+2026-12-11T07:05:02.936Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-11T07:05:02.936Z AI usage: Gemini gemini-3.8-flash: 2 requests, 7,154 tokens in, 1,469 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 2 requests, 8,029 tokens in, 6,890 out; Gemini gemini-4-hydrogen: 1 requests, 5,467 tokens in, 1,126 out (all free tiers, $0)
+2026-12-11T07:05:02.938Z Script saved: 20261211-gta-6-dominates-the-game-awards-2026 (114 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-11T07:05:02.938Z Recording the narration for 20261211-gta-6-dominates-the-game-awards-2026...
+2026-12-11T07:05:14.135Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-11T07:05:20.354Z   cut 25 words read before the script: "One game just made history by a young Indian presenter on a trending news YouTube short, energetic and upbeat, clear Indian English accent, "Briske -Pace.""
+2026-12-11T07:05:20.356Z   Google voice gemini-3.8-flash-tts (Kore): 36.6s, 97% of words recognised
+2026-12-11T07:05:20.359Z   scene 1/7: 4.4s
+2026-12-11T07:05:20.359Z   scene 2/7: 6.2s
+2026-12-11T07:05:20.360Z   scene 3/7: 5.0s
+2026-12-11T07:05:20.361Z   scene 4/7: 6.5s
+2026-12-11T07:05:20.361Z   scene 5/7: 3.7s
+2026-12-11T07:05:20.362Z   scene 6/7: 4.4s
+2026-12-11T07:05:20.362Z   scene 7/7: 4.4s
+2026-12-11T07:05:20.364Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-11T07:05:56.880Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-11T07:05:59.284Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-11T07:06:07.744Z   AI pictures: 7 of 7 made (3 from Hugging Face, 4 from Cloudflare)
+2026-12-11T07:06:07.745Z Rendering the video for 20261211-gta-6-dominates-the-game-awards-2026...
+2026-12-11T07:06:08.055Z   bundling the video project...
+2026-12-11T07:06:21.983Z   rendering 1104 frames (36.8s)...
+2026-12-11T07:06:22.216Z   0%
+2026-12-11T07:06:33.910Z   10%
+2026-12-11T07:06:47.119Z   20%
+2026-12-11T07:06:57.856Z   30%
+2026-12-11T07:07:08.864Z   40%
+2026-12-11T07:07:20.004Z   50%
+2026-12-11T07:07:30.481Z   60%
+2026-12-11T07:07:41.044Z   70%
+2026-12-11T07:07:51.745Z   80%
+2026-12-11T07:08:02.831Z   90%
+2026-12-11T07:08:08.513Z   100%
+2026-12-11T07:08:09.455Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261211-gta-6-dominates-the-game-awards-2026/video.mp4
+2026-12-11T07:08:09.468Z Uploading 20261211-gta-6-dominates-the-game-awards-2026: "GTA 6 Dominates The Game Awards 2026 With 8 Awards, 10 All-Time"
+2026-12-11T07:08:11.158Z   uploading 11.9 MB...
+2026-12-11T07:08:11.967Z   done: https://youtube.com/shorts/zgStJSKqdnk (goes public Fri, 11 Dec, 01:00 pm) on channel "Viral Decoded"
