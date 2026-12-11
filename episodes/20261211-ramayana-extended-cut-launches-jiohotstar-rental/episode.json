@@ -1,0 +1,253 @@
+{
+  "id": "20261211-ramayana-extended-cut-launches-jiohotstar-rental",
+  "createdAt": "2026-12-11T12:48:16.074Z",
+  "status": "published",
+  "topic": "Ramayana Extended Cut Launches JioHotstar Rental Service",
+  "category": "Entertainment",
+  "title": "Why JioHotstar is charging extra for Ramayana",
+  "summary": "Ramayana: Part One arrives on JioHotstar on December 17 as the platform's first pay-per-view rental release. Viewers will have to pay separately to watch an extended cut with unseen footage and seven language options. Here is why JioHotstar is testing this new model with a massive box office hit.",
+  "description": "Ramayana: Part One arrives on JioHotstar on December 17 as the platform's first pay-per-view rental release. Viewers will have to pay separately to watch an extended cut with unseen footage and seven language options. Here is why JioHotstar is testing this new model with a massive box office hit.\n\nSources:\nNewsX: https://www.newsx.com/entertainment/ramayana-ott-release-date-out-ranbir-kapoors-film-gets-extended-cut-and-bhojpuri-version-but-theres-a-catch-298414/\nIndia Today on MSN: https://www.msn.com/en-in/news/other/ranbir-kapoor-yashs-ramayana-to-stream-on-jiohotstar-with-extended-cut/ar-AA2jl5kY\nOdisha TV: https://odishatv.in/entertainment/ramayana-ott-release-ranbir-kapoor-yashs-epic-to-premiere-on-jiohotstar-with-extended-cut-but-12899112\nCNBCTV18: https://www.cnbctv18.com/entertainment/ramayana-part-one-to-premiere-on-jiohotstar-on-december-17-as-platforms-first-pay-per-view-release-20052917.htm\nMensXP: https://www.mensxp.com/entertainment/bollywood/187217-ramayana-jiohotstar-ott-premiere-avengers-doomsday-release-day-paid-rental-film.html\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Ramayana",
+    "Ramayana Part One",
+    "JioHotstar",
+    "JioHotstar Rental",
+    "Ranbir Kapoor",
+    "Yash",
+    "Ramayana OTT release",
+    "TVoD India"
+  ],
+  "hashtags": [
+    "Ramayana",
+    "RamayanaPartOne",
+    "JioHotstar",
+    "RanbirKapoor",
+    "Yash",
+    "OTTRelease",
+    "BoxOffice",
+    "Cinema"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S5",
+    "S6"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "You already pay for JioHotstar, so why is it charging extra for Ramayana?",
+      "show": "Extra Charge on OTT?",
+      "emoji": "🎬",
+      "visual": "cinema theater dark",
+      "picture": "A glowing golden spotlight shining onto an empty velvet cinema chair in the centre of a dark room, dramatic mood, rich warm lighting.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Ramayana Part One arrives on JioHotstar on December 17, just 6 weeks after theatres.",
+      "show": "Streaming December 17",
+      "emoji": "📅",
+      "visual": "home cinema sofa",
+      "picture": "A cozy living room with a warm glowing aura illuminating a modern couch in the centre, dimmed lights for movie night, warm cinematic tones.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Instead of a normal subscription, it launches the platform's first pay-per-view rental model.",
+      "show": "First Pay-Per-View Release",
+      "emoji": "🎟️",
+      "visual": "golden ticket glow",
+      "picture": "A single shimmering golden coin floating in the centre of a dark royal purple space, surrounded by soft glowing light beams.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "The film earned over 1,926 crore rupees worldwide, making it a massive test for rentals.",
+      "show": "Massive Box Office",
+      "emoji": "💰",
+      "visual": "gold coins sparkle",
+      "picture": "A tall stack of glowing golden discs rising in the centre against a deep dark background, surrounded by bright rising light particles.",
+      "statValue": "₹1926Cr",
+      "statLabel": "Worldwide box office collection",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "JioHotstar's release adds an extended cut with unseen footage and 7 languages including Bhojpuri.",
+      "show": "Why Pay Extra?",
+      "emoji": "✨",
+      "visual": "film reel light",
+      "picture": "A classic metallic film reel sitting in the centre on a dark stage, wrapped in glowing golden light ribbons and sparkles.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Extended cut",
+        "Unseen footage",
+        "7 languages"
+      ],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "The rental price is not out yet, and it drops the same day Avengers Doomsday hits theatres.",
+      "show": "Big Holiday Clash",
+      "emoji": "🍿",
+      "visual": "popcorn cinema lights",
+      "picture": "A glowing bucket of popcorn sitting in the centre of a dark frame, with dramatic golden spotlights crossing behind it.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Would you pay extra to rent an extended cut at home? Tell us in the comments, and follow for more!",
+      "show": "Would You Rent It?",
+      "emoji": "💬",
+      "visual": "cinema lights night",
+      "picture": "A glowing golden star floating above open hands in the centre of a dark cozy room, soft warm light reflecting gently.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Why is JioHotstar launching a new rental service with an extended cut of Ramayana?",
+  "whyNow": "Variety reported six hours ago that India's $205 million blockbuster Ramayana will launch JioHotstar's rental service with an extended cut, trending in both entertainment and top news.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Ramayana JioHotstar rental extended cut",
+    "trend": {
+      "title": "‘Ramayana,’ India’s $205 Million Blockbuster, to Launch JioHotstar’s Rental Service With Extended Cut",
+      "kind": "news:entertainment",
+      "detail": "entertainment news, Variety, 6h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Ramayana OTT Release Date Out: Ranbir Kapoor’s Film Gets Extended Cut And Bhojpuri Version, But There’s A Catch",
+        "publisher": "NewsX",
+        "date": "2026-12-11T03:30:00.000Z",
+        "url": "https://www.newsx.com/entertainment/ramayana-ott-release-date-out-ranbir-kapoors-film-gets-extended-cut-and-bhojpuri-version-but-theres-a-catch-298414/"
+      },
+      {
+        "id": "S2",
+        "title": "Ranbir Kapoor-Yash's Ramayana to stream on JioHotstar with extended cut",
+        "publisher": "India Today on MSN",
+        "date": "2026-12-11T02:35:06.000Z",
+        "url": "https://www.msn.com/en-in/news/other/ranbir-kapoor-yashs-ramayana-to-stream-on-jiohotstar-with-extended-cut/ar-AA2jl5kY"
+      },
+      {
+        "id": "S3",
+        "title": "Ramayana OTT release: Ranbir Kapoor-Yash's epic to premiere on JioHotstar with extended cut, but...!",
+        "publisher": "Odisha TV",
+        "date": "2026-12-11T02:23:00.000Z",
+        "url": "https://odishatv.in/entertainment/ramayana-ott-release-ranbir-kapoor-yashs-epic-to-premiere-on-jiohotstar-with-extended-cut-but-12899112"
+      },
+      {
+        "id": "S4",
+        "title": "Ramayana Part 1 to premiere on JioHotstar on December 17",
+        "publisher": "India News Network",
+        "date": "2026-12-11T02:15:00.000Z",
+        "url": "https://www.indianewsnetwork.com/en/ramayana-part-1-premiere-jiohotstar-december-17-20261211"
+      },
+      {
+        "id": "S5",
+        "title": "Ramayana: Part One to premiere on JioHotstar on December 17 as platform’s first pay-per-view release",
+        "publisher": "CNBCTV18",
+        "date": "2026-12-11T01:10:00.000Z",
+        "url": "https://www.cnbctv18.com/entertainment/ramayana-part-one-to-premiere-on-jiohotstar-on-december-17-as-platforms-first-pay-per-view-release-20052917.htm"
+      },
+      {
+        "id": "S6",
+        "title": "Ramayana To Premiere As Rental Film On JioHotstar On Avengers: Doomsday Release Day Only 6 Weeks After Theatrical Run",
+        "publisher": "MensXP",
+        "date": "2026-12-11T00:46:00.000Z",
+        "url": "https://www.mensxp.com/entertainment/bollywood/187217-ramayana-jiohotstar-ott-premiere-avengers-doomsday-release-day-paid-rental-film.html"
+      },
+      {
+        "id": "S7",
+        "title": "Ramayana (2026 film) (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-11T12:54:07.024Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 36.88
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 36.9
+  },
+  "reviewedAt": "2026-12-11T12:54:04.501Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "Fbaxy8kU6OA",
+    "url": "https://youtube.com/shorts/Fbaxy8kU6OA",
+    "privacy": "public",
+    "publishAt": null,
+    "scheduleConfirmed": false,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-11",
+    "uploadedAt": "2026-12-11T12:54:07.024Z"
+  }
+}
