@@ -1,0 +1,254 @@
+{
+  "id": "20261212-geminid-meteor-shower-peaks-with-150-meteors-per",
+  "createdAt": "2026-12-12T17:04:13.209Z",
+  "status": "published",
+  "topic": "Geminid Meteor Shower Peaks With 150 Meteors Per Hour",
+  "category": "Science & Technology",
+  "title": "Geminid Meteor Shower 2026: Why It's So Bright & How to Watch",
+  "summary": "The annual Geminid meteor shower peaks on December 13 and 14 with up to 120 shooting stars per hour. Find out why this asteroid-powered light show glows in multiple colours and the best time to spot it from India.",
+  "description": "The annual Geminid meteor shower peaks on December 13 and 14 with up to 120 shooting stars per hour. Find out why this asteroid-powered light show glows in multiple colours and the best time to spot it from India.\n\nSources:\nNDTV on MSN: https://www.msn.com/en-in/science/astronomy/geminid-meteor-shower-2026-best-viewing-tips-and-schedule-for-india/ar-AA2jpKTI\nForbes: https://www.forbes.com/sites/jamiecartereurope/2026/12/12/geminid-meteor-shower-peaks-this-weekend-heres-the-best-times-to-look/\nMint: https://www.livemint.com/science/geminid-meteor-shower-2026-when-to-watch-shooting-stars-and-where-to-go-camping-near-visakhapatnam-11797060954787.html\nNews18: https://www.news18.com/lifestyle/events/geminid-meteor-shower-2026-peaks-tomorrow-watch-up-to-120-shooting-stars-every-hour-at-these-spots-in-delhi-mumbai-and-bengaluru-10464050.html\nThe Times of India: https://timesofindia.indiatimes.com/etimes/trending/geminid-meteor-showers-are-set-to-paint-the-december-2026-skies-this-weekend-when-where-and-how-to-watch-the-biggest-meteor-showers-of-the-year/articleshow/136672533.cms\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Geminid meteor shower",
+    "Geminids 2026",
+    "shooting stars India",
+    "3200 Phaethon",
+    "meteor shower tonight",
+    "stargazing India",
+    "night sky 2026",
+    "astronomy"
+  ],
+  "hashtags": [
+    "GeminidMeteorShower",
+    "Geminids2026",
+    "3200Phaethon",
+    "ShootingStars",
+    "MeteorShower",
+    "Stargazing",
+    "NightSky",
+    "Astronomy"
+  ],
+  "theme": "ocean",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S7"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Up to 120 shooting stars an hour are lighting up Indian skies tonight.",
+      "show": "120 Meteors Per Hour",
+      "emoji": "🌠",
+      "visual": "night sky stars",
+      "picture": "A wide dark night sky over a quiet hillside with bright glowing meteor streaks shooting across the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "The Geminid meteor shower peaks on December 13 and 14 as the biggest show of the year.",
+      "show": "Peaks Dec 13-14",
+      "emoji": "✨",
+      "visual": "meteor shower sky",
+      "picture": "Dozens of luminous shooting stars streaking downward in the centre of a deep indigo starry night sky above distant dark hills.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Unlike most showers from comets, the Geminids come from rocky debris left by asteroid 3200 Phaethon.",
+      "show": "From Asteroid Debris",
+      "emoji": "🪨",
+      "visual": "asteroid space",
+      "picture": "A rocky asteroid floating in deep space in the centre of the frame, leaving a glowing trail of dust and bright particles behind it.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "As fragments burn in our atmosphere, they streak in white, yellow, green, and blue.",
+      "show": "Four Bright Colours",
+      "emoji": "🌈",
+      "visual": "colourful light trails",
+      "picture": "Vibrant glowing meteor trails in white, yellow, green, and blue streaking across the centre of a dark starry night sky.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "White and yellow",
+        "Green",
+        "Blue"
+      ],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "For the best view in India, look up between 2 and 3 in the morning after moonset.",
+      "show": "Best Viewing Window",
+      "emoji": "⏰",
+      "visual": "stargazing night",
+      "picture": "A silhouette of a person standing on a dark hilltop looking up at a bright meteor shower in the centre of the night sky.",
+      "statValue": "2-3 AM",
+      "statLabel": "Best time to watch in India",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Find a dark spot away from city lights, and watch for a few nights around the peak.",
+      "show": "Escape City Lights",
+      "emoji": "🏕️",
+      "visual": "camping night sky",
+      "picture": "A small glowing camping tent on a dark grassy hill far from city lights, with bright meteors streaking across the sky above the centre.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Are you staying up to watch the Geminids? Comment below and follow for more!",
+      "show": "Staying Up Tonight?",
+      "emoji": "👀",
+      "visual": "people stargazing",
+      "picture": "Two silhouettes sitting on a blanket under a starry sky in the centre of the frame, pointing upward at a bright shooting star.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Why are the Geminids the brightest meteor shower of the year and how can you spot them?",
+  "whyNow": "The annual Geminid meteor shower peaks on December 13 and 14, making tonight and tomorrow the best window to watch it.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Geminid meteor shower December 2026",
+    "trend": {
+      "title": "The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it",
+      "kind": "news:science",
+      "detail": "science news, Space, 6h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Geminid meteor shower 2026: Best viewing tips and schedule for India",
+        "publisher": "NDTV on MSN",
+        "date": "2026-12-12T06:58:00.000Z",
+        "url": "https://www.msn.com/en-in/science/astronomy/geminid-meteor-shower-2026-best-viewing-tips-and-schedule-for-india/ar-AA2jpKTI"
+      },
+      {
+        "id": "S2",
+        "title": "Geminid Meteor Shower Peaks This Weekend—Here’s The Best Times To Look",
+        "publisher": "Forbes",
+        "date": "2026-12-12T00:30:00.000Z",
+        "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/12/geminid-meteor-shower-peaks-this-weekend-heres-the-best-times-to-look/"
+      },
+      {
+        "id": "S3",
+        "title": "Geminid meteor shower 2026: When to watch shooting stars and where to go camping near Visakhapatnam",
+        "publisher": "Mint",
+        "date": "2026-12-11T23:45:00.000Z",
+        "url": "https://www.livemint.com/science/geminid-meteor-shower-2026-when-to-watch-shooting-stars-and-where-to-go-camping-near-visakhapatnam-11797060954787.html"
+      },
+      {
+        "id": "S4",
+        "title": "Geminid Meteor Shower 2026 Peaks Tomorrow: Watch Up To 120 Shooting Stars Every Hour At These Spots In Delhi, Mumbai And Bengaluru",
+        "publisher": "News18",
+        "date": "2026-12-11T21:14:00.000Z",
+        "url": "https://www.news18.com/lifestyle/events/geminid-meteor-shower-2026-peaks-tomorrow-watch-up-to-120-shooting-stars-every-hour-at-these-spots-in-delhi-mumbai-and-bengaluru-10464050.html"
+      },
+      {
+        "id": "S5",
+        "title": "Geminid Meteor showers are set to paint the December 2026 skies this weekend: When, where, and how to watch the biggest meteor showers of the year",
+        "publisher": "The Times of India",
+        "date": "2026-12-11T20:46:00.000Z",
+        "url": "https://timesofindia.indiatimes.com/etimes/trending/geminid-meteor-showers-are-set-to-paint-the-december-2026-skies-this-weekend-when-where-and-how-to-watch-the-biggest-meteor-showers-of-the-year/articleshow/136672533.cms"
+      },
+      {
+        "id": "S6",
+        "title": "Geminid meteor shower 2026: When and where to watch the 'shooting stars' in India",
+        "publisher": "Mathrubhumi English",
+        "date": "2026-12-11T04:29:00.000Z",
+        "url": "https://english.mathrubhumi.com/technology/science/geminid-meteor-shower-2026-india-peak-date-time-how-to-watch-jeyov3h1"
+      },
+      {
+        "id": "S7",
+        "title": "Geminids (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Geminids"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-12T17:08:34.615Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 34.58
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 34.6
+  },
+  "reviewedAt": "2026-12-12T17:08:32.270Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "DE3IEUSIcKo",
+    "url": "https://youtube.com/shorts/DE3IEUSIcKo",
+    "privacy": "public",
+    "publishAt": null,
+    "scheduleConfirmed": false,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-12",
+    "uploadedAt": "2026-12-12T17:08:34.615Z"
+  }
+}
