@@ -1,0 +1,253 @@
+{
+  "id": "20261212-netflix-wins-fifa-men-s-world-cup-broadcast-righ",
+  "createdAt": "2026-12-12T07:00:47.335Z",
+  "status": "published",
+  "topic": "Netflix Wins FIFA Men's World Cup Broadcast Rights",
+  "category": "Sports",
+  "title": "Netflix Wins US Rights for 2030 and 2034 FIFA World Cups",
+  "summary": "Netflix has reportedly outbid Fox Sports in a record-breaking deal to secure United States broadcasting and streaming rights for the 2030 and 2034 men's FIFA World Cups. Here is what the multibillion-dollar agreement includes and how it changes how fans watch live sports.",
+  "description": "Netflix has reportedly outbid Fox Sports in a record-breaking deal to secure United States broadcasting and streaming rights for the 2030 and 2034 men's FIFA World Cups. Here is what the multibillion-dollar agreement includes and how it changes how fans watch live sports.\n\nSources:\nNDTV Sports: https://sports.ndtv.com/football/netflix-beats-fox-sports-in-billion-dollar-battle-for-fifa-world-cup-rights-12452495\nMathrubhumi English: https://english.mathrubhumi.com/sports/football/netflix-wins-us-broadcast-rights-2030-2034-fifa-world-cup-outbids-fox-sports-vmf3igp8\nNewspoint on MSN: https://www.msn.com/en-in/sports/football/netflix-secures-exclusive-broadcast-rights-for-fifa-world-cup-2030-and-2034/ar-AA2joEII\nTimes Now: https://www.timesnownews.com/sports/football/netflix-wins-rights-to-stream-fifa-world-cup-record-deal-article-156656909\nCommunicate Online: https://communicateonline.me/news/netflix-wins-us-rights-for-2030-2034-fifa-world-cups/\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Netflix FIFA World Cup",
+    "FIFA World Cup 2030",
+    "FIFA World Cup 2034",
+    "Netflix Fox Sports",
+    "FIFA broadcast rights",
+    "Netflix live sports",
+    "World Cup streaming",
+    "US soccer rights"
+  ],
+  "hashtags": [
+    "FIFAWorldCup",
+    "Netflix",
+    "WorldCup2030",
+    "WorldCup2034",
+    "FoxSports",
+    "LiveSports",
+    "FootballStreaming"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Netflix just outbid Fox Sports for the men's FIFA World Cup.",
+      "show": "Netflix Wins World Cup",
+      "emoji": "⚽",
+      "visual": "football stadium night",
+      "picture": "A glowing golden football trophy sitting in the centre of a dark stadium under bright spotlights, with blurred cheering crowds in the background.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Netflix has reportedly secured the United States broadcasting and streaming rights for the 2030 and 2034 men's tournaments.",
+      "show": "2030 and 2034 Rights",
+      "emoji": "📺",
+      "visual": "soccer match stadium",
+      "picture": "A packed football stadium at night with bright green grass in the centre and glowing floodlights shining down on an empty pitch.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "The record-breaking deal is reportedly worth between 3.5 billion dollars and 4 billion dollars.",
+      "show": "Record Breaking Deal",
+      "emoji": "💰",
+      "visual": "stadium lights crowd",
+      "picture": "A sparkling football resting on a glowing pedestal in the centre of a dark studio, surrounded by golden light beams.",
+      "statValue": "$3.5B+",
+      "statLabel": "Reported value of the deal",
+      "items": [],
+      "bg": {
+        "file": "ai-2.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "This agreement gives Netflix exclusive rights for both English and Spanish broadcasts, unseating rival Fox Sports.",
+      "show": "English and Spanish",
+      "emoji": "🎙️",
+      "visual": "sports broadcast booth",
+      "picture": "Two sleek studio microphones side by side in the centre of a warmly lit broadcast booth overlooking a blurred green football pitch.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "English broadcasts",
+        "Spanish broadcasts",
+        "Exclusive streaming"
+      ],
+      "bg": {
+        "file": "ai-3.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "For American soccer fans, this marks a major shift in how they watch the tournament.",
+      "show": "A Major Shift",
+      "emoji": "📱",
+      "visual": "living room football",
+      "picture": "A glowing football resting on a wooden coffee table in the centre of a cosy living room at night, lit by warm lamp light.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Instead of watching on traditional television, fans in the United States will now need a streaming subscription.",
+      "show": "Subscription Needed",
+      "emoji": "🎟️",
+      "visual": "living room couch",
+      "picture": "A group of friends seen from behind sitting on a sofa in the centre of a dark room, illuminated by a warm golden glow from in front.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Would you pay for a streaming app to watch the World Cup? Follow for more trending stories.",
+      "show": "Follow For More",
+      "emoji": "👇",
+      "visual": "cheering football fans",
+      "picture": "Silhouettes of excited football fans raising their hands in celebration in the centre of a brightly lit stadium stand at night.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Why did Netflix outbid Fox for the FIFA Men's World Cup rights and what does it mean for live sports?",
+  "whyNow": "Netflix just won the broadcast rights to the FIFA Men's World Cup by outbidding Fox in a landmark deal for live sports streaming.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Netflix FIFA World Cup rights",
+    "trend": {
+      "title": "Netflix Wins Rights to FIFA Men’s World Cup, Outbidding Fox",
+      "kind": "news:sports",
+      "detail": "sports news, Bloomberg, 13h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Netflix Beats Fox Sports In Billion-Dollar Battle For FIFA World Cup Rights",
+        "publisher": "NDTV Sports",
+        "date": "2026-12-11T22:22:00.000Z",
+        "url": "https://sports.ndtv.com/football/netflix-beats-fox-sports-in-billion-dollar-battle-for-fifa-world-cup-rights-12452495"
+      },
+      {
+        "id": "S2",
+        "title": "Netflix wins FIFA World Cup US rights: Outbids Fox Sports with record $3.5B+ deal",
+        "publisher": "Mathrubhumi English",
+        "date": "2026-12-11T21:03:00.000Z",
+        "url": "https://english.mathrubhumi.com/sports/football/netflix-wins-us-broadcast-rights-2030-2034-fifa-world-cup-outbids-fox-sports-vmf3igp8"
+      },
+      {
+        "id": "S3",
+        "title": "Netflix secures exclusive broadcast rights for FIFA World Cup 2030 and 2034",
+        "publisher": "Newspoint on MSN",
+        "date": "2026-12-11T20:52:34.000Z",
+        "url": "https://www.msn.com/en-in/sports/football/netflix-secures-exclusive-broadcast-rights-for-fifa-world-cup-2030-and-2034/ar-AA2joEII"
+      },
+      {
+        "id": "S4",
+        "title": "Netflix Wins Rights To Stream FIFA World Cup In Record $3.5 Billion Deal",
+        "publisher": "Times Now",
+        "date": "2026-12-11T20:27:00.000Z",
+        "url": "https://www.timesnownews.com/sports/football/netflix-wins-rights-to-stream-fifa-world-cup-record-deal-article-156656909"
+      },
+      {
+        "id": "S5",
+        "title": "Netflix wins US rights for 2030, 2034 FIFA World Cups",
+        "publisher": "Communicate Online",
+        "date": "2026-12-11T15:59:00.000Z",
+        "url": "https://communicateonline.me/news/netflix-wins-us-rights-for-2030-2034-fifa-world-cups/"
+      },
+      {
+        "id": "S6",
+        "title": "Netflix reportedly bags 2030 and 2034 FIFA World Cup US rights, unseating Fox Sports",
+        "publisher": "Adgully",
+        "date": "2026-12-11T15:59:00.000Z",
+        "url": "https://www.adgully.com/post/25004/netflix-reportedly-bags-2030-and-2034-fifa-world-cup-us-rights-unseating-fox-sports"
+      },
+      {
+        "id": "S7",
+        "title": "2027 FIFA Women's World Cup (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/2027_FIFA_Women's_World_Cup"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-12T07:04:26.125Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 38.24
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 38.27
+  },
+  "reviewedAt": "2026-12-12T07:04:23.456Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "_avOaQS5HoM",
+    "url": "https://youtube.com/shorts/_avOaQS5HoM",
+    "privacy": "private",
+    "publishAt": "2026-12-12T07:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-12",
+    "uploadedAt": "2026-12-12T07:04:26.125Z"
+  }
+}

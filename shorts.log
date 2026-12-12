@@ -962,3 +962,63 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-12T04:25:22.660Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
 2026-12-12T04:25:22.662Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-12T04:33:40.235Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-12T07:00:47.184Z 
+=== Slot Sat, 12 Dec, 01:00 pm ===
+2026-12-12T07:00:47.184Z --- attempt 1 of 4
+2026-12-12T07:00:47.335Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-12T07:00:47.335Z Collecting trends...
+2026-12-12T07:00:49.292Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-12T07:00:49.292Z   40 candidate topics kept, 21 filtered out as sensitive or already covered
+2026-12-12T07:01:00.546Z   topics picked by Gemini gemini-4-hydrogen: Shraddha Kapoor Film Eetha Crosses 60 Crore Mark | Netflix Wins FIFA Men's World Cup Broadcast Rights | Godzilla x Kong Supernova Releases Official Teaser Trailer
+2026-12-12T07:01:00.546Z Topic: Shraddha Kapoor Film Eetha Crosses 60 Crore Mark
+2026-12-12T07:01:01.582Z   fact pack: 6 sources (0 full articles, plus Wikipedia)
+2026-12-12T07:01:01.582Z   too little news for "Eetha Shraddha Kapoor box office collection"
+2026-12-12T07:01:02.132Z   fact pack: 5 sources (0 full articles)
+2026-12-12T07:01:02.132Z   too little news for "Shraddha Kapoor Film Eetha Crosses 60 Crore Mark"
+2026-12-12T07:01:03.139Z   fact pack: 6 sources (0 full articles)
+2026-12-12T07:01:03.139Z   too little news for "Eetha box office collection day 8 Shraddha Kapoor film shows no signs of slowing down, cr"
+2026-12-12T07:01:03.139Z   not used: not enough news coverage to fact-check it
+2026-12-12T07:01:03.139Z Topic: Netflix Wins FIFA Men's World Cup Broadcast Rights
+2026-12-12T07:01:03.973Z   fact pack: 7 sources (0 full articles, plus Wikipedia)
+2026-12-12T07:01:21.156Z   script by Gemini gemini-4-hydrogen: 108 words
+2026-12-12T07:01:39.479Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 problem(s)
+2026-12-12T07:01:39.479Z   rewriting to fix them...
+2026-12-12T07:02:09.928Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-12T07:02:09.929Z AI usage: Gemini gemini-4-hydrogen: 3 requests, 9,713 tokens in, 2,138 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 2 requests, 3,670 tokens in, 6,058 out (all free tiers, $0)
+2026-12-12T07:02:09.930Z Script saved: 20261212-netflix-wins-fifa-men-s-world-cup-broadcast-righ (108 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-12T07:02:09.931Z Recording the narration for 20261212-netflix-wins-fifa-men-s-world-cup-broadcast-righ...
+2026-12-12T07:02:21.259Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-12T07:02:25.412Z   Google voice gemini-3.8-flash-tts said 13 words that are not in the script, in the middle of it; asking again
+2026-12-12T07:02:41.829Z   Google voice gemini-3.8-flash-tts said 17 words that are not in the script, in the middle of it; trying the next one
+2026-12-12T07:02:50.409Z   cut 2 words read before the script: "Kyaab Gubadha,"
+2026-12-12T07:02:50.409Z   Google voice gemini-3.8-flash-lite-tts (Kore): 36.6s, 97% of words recognised
+2026-12-12T07:02:50.410Z   scene 1/7: 3.0s
+2026-12-12T07:02:50.411Z   scene 2/7: 7.3s
+2026-12-12T07:02:50.411Z   scene 3/7: 6.3s
+2026-12-12T07:02:50.412Z   scene 4/7: 6.2s
+2026-12-12T07:02:50.412Z   scene 5/7: 4.2s
+2026-12-12T07:02:50.413Z   scene 6/7: 5.4s
+2026-12-12T07:02:50.413Z   scene 7/7: 3.7s
+2026-12-12T07:02:50.414Z   voice: Google gemini-3.8-flash-tts x2, gemini-3.8-flash-lite-tts x1 (free tier, $0)
+2026-12-12T07:02:50.882Z   picture for scene 1: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-12T07:02:52.469Z   picture for scene 2: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-12T07:02:56.854Z   AI pictures: 4 of 7 made (4 from Cloudflare)
+2026-12-12T07:02:56.854Z   tip: a free Hugging Face token (HF_TOKEN) allows many more pictures a day
+2026-12-12T07:02:56.855Z Rendering the video for 20261212-netflix-wins-fifa-men-s-world-cup-broadcast-righ...
+2026-12-12T07:02:57.021Z   bundling the video project...
+2026-12-12T07:03:08.581Z   rendering 1148 frames (38.3s)...
+2026-12-12T07:03:08.710Z   0%
+2026-12-12T07:03:17.021Z   10%
+2026-12-12T07:03:26.067Z   20%
+2026-12-12T07:03:33.801Z   30%
+2026-12-12T07:03:41.515Z   40%
+2026-12-12T07:03:48.992Z   50%
+2026-12-12T07:03:56.401Z   60%
+2026-12-12T07:04:03.981Z   70%
+2026-12-12T07:04:11.470Z   80%
+2026-12-12T07:04:18.985Z   90%
+2026-12-12T07:04:22.895Z   100%
+2026-12-12T07:04:23.456Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261212-netflix-wins-fifa-men-s-world-cup-broadcast-righ/video.mp4
+2026-12-12T07:04:23.463Z Uploading 20261212-netflix-wins-fifa-men-s-world-cup-broadcast-righ: "Netflix Wins US Rights for 2030 and 2034 FIFA World Cups"
+2026-12-12T07:04:25.272Z   uploading 13.6 MB...
+2026-12-12T07:04:26.126Z   done: https://youtube.com/shorts/_avOaQS5HoM (goes public Sat, 12 Dec, 01:00 pm) on channel "Viral Decoded"

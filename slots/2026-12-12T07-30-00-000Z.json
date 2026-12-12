@@ -1,0 +1,16 @@
+{
+  "slot": "2026-12-12T07:30:00.000Z",
+  "status": "published",
+  "pid": 2508,
+  "attempts": 1,
+  "startedAt": "2026-12-12T07:00:47.029Z",
+  "updatedAt": "2026-12-12T07:04:26.127Z",
+  "notes": [
+    "2026-12-12T07:02:09.930Z script 20261212-netflix-wins-fifa-men-s-world-cup-broadcast-righ",
+    "2026-12-12T07:04:26.127Z scheduled"
+  ],
+  "episodeId": "20261212-netflix-wins-fifa-men-s-world-cup-broadcast-righ",
+  "videoId": "_avOaQS5HoM",
+  "url": "https://youtube.com/shorts/_avOaQS5HoM",
+  "error": null
+}
