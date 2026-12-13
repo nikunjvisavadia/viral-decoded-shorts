@@ -1083,3 +1083,59 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-12T22:34:34.492Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-12T22:45:40.239Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-13T01:00:37.275Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-13T03:06:50.143Z 
+=== Slot Sun, 13 Dec, 09:00 am ===
+2026-12-13T03:06:50.143Z --- attempt 1 of 4
+2026-12-13T03:06:50.262Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-13T03:06:50.262Z Collecting trends...
+2026-12-13T03:06:52.469Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-13T03:06:52.469Z   40 candidate topics kept, 25 filtered out as sensitive or already covered
+2026-12-13T03:07:02.445Z   topics picked by Gemini gemini-4-hydrogen: Angelina Jolie Visits Mumbai in Indian Designer Kaftan | Ancient Turtle Species Found Under Lava in India | Perth Scorchers Win BBL Opener Played in Chennai
+2026-12-13T03:07:02.446Z Topic: Angelina Jolie Visits Mumbai in Indian Designer Kaftan
+2026-12-13T03:07:03.138Z   fact pack: 6 sources (0 full articles)
+2026-12-13T03:07:03.139Z   too little news for "Angelina Jolie Mumbai kaftan"
+2026-12-13T03:07:03.734Z   fact pack: 5 sources (0 full articles)
+2026-12-13T03:07:03.735Z   too little news for "Angelina Jolie Visits Mumbai in Indian Designer Kaftan"
+2026-12-13T03:07:04.377Z   fact pack: 2 sources (0 full articles)
+2026-12-13T03:07:04.377Z   too little news for "Angelina Jolie steps out in Mumbai wearing an ivory Abu Jani Sandeep Khosla Chikankari kaf"
+2026-12-13T03:07:04.377Z   not used: not enough news coverage to fact-check it
+2026-12-13T03:07:04.377Z Topic: Ancient Turtle Species Found Under Lava in India
+2026-12-13T03:07:05.162Z   fact pack: 5 sources (0 full articles, plus Wikipedia)
+2026-12-13T03:07:21.518Z   script by Gemini gemini-4-hydrogen: 108 words
+2026-12-13T03:07:54.389Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-13T03:07:54.390Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 6,381 tokens in, 1,547 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 1,903 tokens in, 3,309 out (all free tiers, $0)
+2026-12-13T03:07:54.391Z Script saved: 20261213-ancient-turtle-species-found-under-lava-in-india (108 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-13T03:07:54.392Z Recording the narration for 20261213-ancient-turtle-species-found-under-lava-in-india...
+2026-12-13T03:08:04.413Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-13T03:08:08.562Z   Google voice gemini-3.8-flash-tts (Kore): 38.4s, 97% of words recognised
+2026-12-13T03:08:08.563Z   scene 1/7: 3.6s
+2026-12-13T03:08:08.564Z   scene 2/7: 4.8s
+2026-12-13T03:08:08.565Z   scene 3/7: 5.4s
+2026-12-13T03:08:08.566Z   scene 4/7: 8.0s
+2026-12-13T03:08:08.566Z   scene 5/7: 6.3s
+2026-12-13T03:08:08.566Z   scene 6/7: 5.1s
+2026-12-13T03:08:08.566Z   scene 7/7: 3.9s
+2026-12-13T03:08:08.567Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-13T03:08:18.370Z   picture for scene 4: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-13T03:08:18.451Z   picture for scene 4: Cloudflare image generation failed (HTTP 429): AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (d38fa2a3-11fd-441c-a563-05b60d4ffecd)
+2026-12-13T03:08:18.653Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-13T03:08:18.653Z   AI pictures: 2 of 7 made (2 from Hugging Face)
+2026-12-13T03:08:18.653Z   tip: a free Hugging Face token (HF_TOKEN) allows many more pictures a day
+2026-12-13T03:08:18.654Z Rendering the video for 20261213-ancient-turtle-species-found-under-lava-in-india...
+2026-12-13T03:08:18.868Z   bundling the video project...
+2026-12-13T03:08:30.584Z   rendering 1183 frames (39.4s)...
+2026-12-13T03:08:30.769Z   0%
+2026-12-13T03:08:39.720Z   10%
+2026-12-13T03:08:48.250Z   20%
+2026-12-13T03:08:55.929Z   30%
+2026-12-13T03:09:03.700Z   40%
+2026-12-13T03:09:11.197Z   50%
+2026-12-13T03:09:18.386Z   60%
+2026-12-13T03:09:25.726Z   70%
+2026-12-13T03:09:33.231Z   80%
+2026-12-13T03:09:41.142Z   90%
+2026-12-13T03:09:45.001Z   100%
+2026-12-13T03:09:45.546Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261213-ancient-turtle-species-found-under-lava-in-india/video.mp4
+2026-12-13T03:09:45.553Z Uploading 20261213-ancient-turtle-species-found-under-lava-in-india: "66-million-year-old turtle skull found under lava in India"
+2026-12-13T03:09:47.399Z   uploading 17.8 MB...
+2026-12-13T03:09:48.458Z   done: https://youtube.com/shorts/IYHaueainCA (goes public Sun, 13 Dec, 09:00 am) on channel "Viral Decoded"

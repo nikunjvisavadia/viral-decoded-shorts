@@ -1,0 +1,237 @@
+{
+  "id": "20261213-ancient-turtle-species-found-under-lava-in-india",
+  "createdAt": "2026-12-13T03:06:50.261Z",
+  "status": "published",
+  "topic": "Ancient Turtle Species Found Under Lava in India",
+  "category": "Science & Technology",
+  "title": "66-million-year-old turtle skull found under lava in India",
+  "summary": "Scientists in southern India uncovered a 66-million-year-old fossil skull of a brand new turtle species, Gokakelys eos. Trapped between ancient Deccan lava flows, droughts, and flash floods, this tiny fossil reveals how unique wildlife evolved on India's wandering subcontinent.",
+  "description": "Scientists in southern India uncovered a 66-million-year-old fossil skull of a brand new turtle species, Gokakelys eos. Trapped between ancient Deccan lava flows, droughts, and flash floods, this tiny fossil reveals how unique wildlife evolved on India's wandering subcontinent.\n\nSources:\nAround Prague: https://aroundprague.cz/en/news/science/new-turtle-species-found-in-india-lay-under-lava-for-66-million-years\nScienceAlert on MSN: https://www.msn.com/en-us/science/biology/a-66-million-year-old-skull-fell-into-a-scientist-s-hand-it-turned-out-to-be-a-new-species-of-turtle/ar-AA2jpQ4B\nResearch Matters: https://researchmatters.in/news/prehistoric-dawn-turtle-fossil-shows-indias-wandering-subcontinent-created-unique-wildlife\nYahoo: https://www.yahoo.com/news/science/articles/trapped-between-volcanic-eruptions-flash-143300944.html\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Gokakelys eos",
+    "ancient turtle India",
+    "Deccan lava fossil",
+    "Dawn Turtle",
+    "prehistoric India",
+    "paleontology discovery",
+    "66 million years old",
+    "fossil skull India"
+  ],
+  "hashtags": [
+    "GokakelysEos",
+    "DawnTurtle",
+    "DeccanLava",
+    "PrehistoricIndia",
+    "Paleontology",
+    "FossilDiscovery",
+    "AncientTurtles"
+  ],
+  "theme": "ocean",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "A 66 million year old skull fell into a scientist's hand in southern India.",
+      "show": "66 Million Years Old",
+      "emoji": "🐢",
+      "visual": "fossil excavation rock",
+      "picture": "A close-up of gloved hands holding a small ancient fossilized skull in the centre above dark volcanic rock in bright sunlight.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "It belongs to a brand new species of ancient side-necked turtle, now named Gokakelys eos.",
+      "show": "Dawn Turtle Found",
+      "emoji": "🦴",
+      "visual": "prehistoric turtle fossil",
+      "picture": "A small ancient side-necked turtle walking in the centre of the frame beside a shallow muddy watering hole surrounded by prehistoric ferns.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "Its tiny 6.5 centimetre skull survived trapped between ancient Deccan lava flows.",
+      "show": "Trapped Under Lava",
+      "emoji": "🌋",
+      "visual": "volcanic lava rock",
+      "picture": "Glowing orange lava flowing slowly across dark basalt rock layers in the centre of an ancient volcanic landscape at dusk.",
+      "statValue": "6.5 cm",
+      "statLabel": "Size of the fossil skull",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "Paleontologists found a dozen tiny turtles alongside a vanished watering hole, caught between volcanic eruptions, drought, and flash floods.",
+      "show": "Brink Of Extinction",
+      "emoji": "🌊",
+      "visual": "ancient river flood",
+      "picture": "A small drying pond in the centre of a dramatic prehistoric landscape under dark stormy clouds and distant glowing volcanoes.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Volcanic eruptions",
+        "Severe drought",
+        "Flash floods"
+      ],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Back then, India was a wandering subcontinent, and that isolation helped spark completely unique wildlife.",
+      "show": "India's Shifting Land",
+      "emoji": "🌏",
+      "visual": "continental drift earth",
+      "picture": "A lush ancient tropical island continent in the centre of the frame surrounded by deep blue ocean seen from high above.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "This discovery gives scientists a rare window into how life survived right on the brink of mass extinction.",
+      "show": "Life Finds A Way",
+      "emoji": "🔬",
+      "visual": "science laboratory microscope",
+      "picture": "A paleontologist's workbench with brushes, magnifying tools, and dark rock fragments in the centre under a warm spotlight.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "What other ancient secrets do you think are hiding under India's soil? Follow for more!",
+      "show": "Comment And Follow",
+      "emoji": "👇",
+      "visual": "curious earth nature",
+      "picture": "Layered rocky cliffs in southern India in the centre of the frame bathed in warm golden sunset light.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "How did a 66-million-year-old turtle species end up preserved beneath ancient lava in India?",
+  "whyNow": "New science reports today highlight the discovery of a previously unknown prehistoric turtle fossil found under volcanic rock in India.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "new turtle species India lava",
+    "trend": {
+      "title": "New Turtle Species Found in India Lay Under Lava for 66 Million Years",
+      "kind": "news:science",
+      "detail": "science news, Around Prague, 7h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "New Turtle Species Found in India Lay Under Lava for 66 Million Years",
+        "publisher": "Around Prague",
+        "date": "2026-12-12T12:48:00.000Z",
+        "url": "https://aroundprague.cz/en/news/science/new-turtle-species-found-in-india-lay-under-lava-for-66-million-years"
+      },
+      {
+        "id": "S2",
+        "title": "A 66-million-year-old skull fell into a scientist's hand. It turned out to be a new species of turtle.",
+        "publisher": "ScienceAlert on MSN",
+        "date": "2026-12-12T08:00:00.000Z",
+        "url": "https://www.msn.com/en-us/science/biology/a-66-million-year-old-skull-fell-into-a-scientist-s-hand-it-turned-out-to-be-a-new-species-of-turtle/ar-AA2jpQ4B"
+      },
+      {
+        "id": "S3",
+        "title": "Prehistoric ‘Dawn Turtle’ fossil shows India’s wandering subcontinent created unique wildlife",
+        "publisher": "Research Matters",
+        "date": "2026-12-11T15:59:00.000Z",
+        "url": "https://researchmatters.in/news/prehistoric-dawn-turtle-fossil-shows-indias-wandering-subcontinent-created-unique-wildlife"
+      },
+      {
+        "id": "S4",
+        "title": "Trapped between volcanic eruptions and flash floods, these 66-million-year-old turtles reveal life on the brink of mass extinction",
+        "publisher": "Yahoo",
+        "date": "2026-12-11T06:33:00.000Z",
+        "url": "https://www.yahoo.com/news/science/articles/trapped-between-volcanic-eruptions-flash-143300944.html"
+      },
+      {
+        "id": "S5",
+        "title": "Green sea turtle (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Green_sea_turtle"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-13T03:09:48.457Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 39.41
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 39.43
+  },
+  "reviewedAt": "2026-12-13T03:09:45.548Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "IYHaueainCA",
+    "url": "https://youtube.com/shorts/IYHaueainCA",
+    "privacy": "private",
+    "publishAt": "2026-12-13T03:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-13",
+    "uploadedAt": "2026-12-13T03:09:48.457Z"
+  }
+}
