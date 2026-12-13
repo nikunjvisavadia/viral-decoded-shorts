@@ -1142,3 +1142,50 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-13T03:21:49.850Z Slot Sun, 13 Dec, 09:00 am: this slot is already published.
 2026-12-13T05:41:25.903Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-13T05:44:21.886Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-13T07:00:29.449Z 
+=== Slot Sun, 13 Dec, 01:00 pm ===
+2026-12-13T07:00:29.449Z --- attempt 1 of 4
+2026-12-13T07:00:29.601Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-13T07:00:29.601Z Collecting trends...
+2026-12-13T07:00:31.843Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-13T07:00:31.843Z   40 candidate topics kept, 22 filtered out as sensitive or already covered
+2026-12-13T07:02:26.363Z   topics picked by Gemini gemini-4-hydrogen: Mitchell Marsh Retires From IPL To Play PSL | Escaped Vandalur Tiger Recaptured Alive After Eight Days | ISRO Opens Free Online Space Training For 2027
+2026-12-13T07:02:26.363Z Topic: Mitchell Marsh Retires From IPL To Play PSL
+2026-12-13T07:02:36.981Z   fact pack: 7 sources (2 full articles, plus Wikipedia)
+2026-12-13T07:05:02.281Z   script by Gemini gemini-4-hydrogen: 110 words
+2026-12-13T07:05:35.119Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-13T07:05:35.120Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 8,151 tokens in, 1,127 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 3,469 tokens in, 3,121 out (all free tiers, $0)
+2026-12-13T07:05:35.121Z Script saved: 20261213-mitchell-marsh-retires-from-ipl-to-play-psl (110 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-13T07:05:35.122Z Recording the narration for 20261213-mitchell-marsh-retires-from-ipl-to-play-psl...
+2026-12-13T07:05:44.443Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-13T07:05:47.731Z   Google voice gemini-3.8-flash-tts said 9 words that are not in the script, in the middle of it; asking again
+2026-12-13T07:05:58.275Z   Google voice gemini-3.8-flash-tts (Kore): 30.7s, 85% of words recognised
+2026-12-13T07:05:58.276Z   scene 1/7: 2.7s
+2026-12-13T07:05:58.276Z   scene 2/7: 5.0s
+2026-12-13T07:05:58.277Z   scene 3/7: 3.6s
+2026-12-13T07:05:58.277Z   scene 4/7: 4.2s
+2026-12-13T07:05:58.278Z   scene 5/7: 4.8s
+2026-12-13T07:05:58.278Z   scene 6/7: 4.8s
+2026-12-13T07:05:58.278Z   scene 7/7: 3.9s
+2026-12-13T07:05:58.280Z   voice: Google gemini-3.8-flash-tts x2 (free tier, $0)
+2026-12-13T07:06:13.017Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-13T07:06:16.055Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-13T07:06:21.468Z   AI pictures: 7 of 7 made (3 from Hugging Face, 4 from Cloudflare)
+2026-12-13T07:06:21.469Z Rendering the video for 20261213-mitchell-marsh-retires-from-ipl-to-play-psl...
+2026-12-13T07:06:21.657Z   bundling the video project...
+2026-12-13T07:06:30.333Z   rendering 941 frames (31.4s)...
+2026-12-13T07:06:30.555Z   0%
+2026-12-13T07:06:38.222Z   10%
+2026-12-13T07:06:44.377Z   20%
+2026-12-13T07:06:50.507Z   30%
+2026-12-13T07:06:56.543Z   40%
+2026-12-13T07:07:03.099Z   50%
+2026-12-13T07:07:09.377Z   60%
+2026-12-13T07:07:15.404Z   70%
+2026-12-13T07:07:21.146Z   80%
+2026-12-13T07:07:27.355Z   90%
+2026-12-13T07:07:30.440Z   100%
+2026-12-13T07:07:31.099Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261213-mitchell-marsh-retires-from-ipl-to-play-psl/video.mp4
+2026-12-13T07:07:31.108Z Uploading 20261213-mitchell-marsh-retires-from-ipl-to-play-psl: "Why Mitchell Marsh left the IPL for the PSL"
+2026-12-13T07:07:32.874Z   uploading 11.2 MB...
+2026-12-13T07:07:33.647Z   done: https://youtube.com/shorts/qKdd4jYTw6E (goes public Sun, 13 Dec, 01:00 pm) on channel "Viral Decoded"

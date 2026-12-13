@@ -1,0 +1,253 @@
+{
+  "id": "20261213-mitchell-marsh-retires-from-ipl-to-play-psl",
+  "createdAt": "2026-12-13T07:00:29.600Z",
+  "status": "published",
+  "topic": "Mitchell Marsh Retires From IPL To Play PSL",
+  "category": "Sports",
+  "title": "Why Mitchell Marsh left the IPL for the PSL",
+  "summary": "Australian all-rounder Mitchell Marsh has retired from the IPL ahead of the 2027 season to join the Pakistan Super League. Here is why Lucknow Super Giants' top run-scorer made this surprising switch just days before the auction.",
+  "description": "Australian all-rounder Mitchell Marsh has retired from the IPL ahead of the 2027 season to join the Pakistan Super League. Here is why Lucknow Super Giants' top run-scorer made this surprising switch just days before the auction.\n\nSources:\nCNBCTV18: https://www.cnbctv18.com/sports/mitchell-marsh-retires-from-ipl-to-prioritise-family-opts-for-psl-20053544.htm\nIndia Today on MSN: https://www.msn.com/en-in/news/other/australias-mitchell-marsh-retires-from-ipl-chooses-psl-over-11-week-tournament/ar-AA2jrqMm\nMoneycontrol: https://www.moneycontrol.com/sports/cricket/ipl/4-mitchell-marsh-turns-down-ipl-2027-psl-emerges-as-potential-destination-report-article-14102549.html\nThe Tribune: https://www.tribuneindia.com/news/sports/mitchell-marsh-to-retire-from-ipl-opts-for-shorter-psl-stint/\nOutlook India: https://www.outlookindia.com/sports/cricket/mitchell-marsh-retires-from-ipl-higher-fee-psl-offer-leaves-lsg-contract\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Mitchell Marsh",
+    "IPL 2027",
+    "PSL",
+    "Lucknow Super Giants",
+    "cricket news",
+    "IPL retirement",
+    "Australia cricket",
+    "T20 leagues"
+  ],
+  "hashtags": [
+    "MitchellMarsh",
+    "IPL2027",
+    "PSL",
+    "LucknowSuperGiants",
+    "Cricket",
+    "T20Cricket",
+    "AustralianCricket"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Why did Mitchell Marsh just quit the I P L for the P S L?",
+      "show": "Marsh Quits IPL",
+      "emoji": "🏏",
+      "visual": "cricket stadium night",
+      "picture": "A dramatic silhouette of a cricket batter walking off a brightly lit stadium pitch at night with golden floodlights shining through light mist.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "The Australian all rounder told Lucknow Super Giants he is stepping away before the 2027 season.",
+      "show": "Big Blow For LSG",
+      "emoji": "😮",
+      "visual": "cricket pitch",
+      "picture": "An empty green cricket pitch under stadium lights with a single cricket bat resting against the wooden stumps in the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "This is a huge shock because Marsh was their leading run scorer last season.",
+      "show": "Top Run Scorer",
+      "emoji": "🔥",
+      "visual": "cricket bat ball",
+      "picture": "A red leather cricket ball flying past a wooden cricket bat in mid-swing with bright sparks of motion in a crowded stadium.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "He walked away from an 11 week tournament to play a 5 week league instead.",
+      "show": "11 Weeks vs 5",
+      "emoji": "⏱️",
+      "visual": "calendar clock",
+      "picture": "A glowing hourglass and a sleek modern calendar side by side on a dark wooden table, symbolising time saved and shorter schedules.",
+      "statValue": "5 wks",
+      "statLabel": "PSL schedule vs 11 weeks",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "Marsh cited family commitments and a shorter schedule, while reports also mention a bigger paycheque.",
+      "show": "Why He Switched",
+      "emoji": "💼",
+      "visual": "family home",
+      "picture": "A warm silhouette of a person holding hands with family members looking out a large window toward a glowing sunset sky.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Family time",
+        "Shorter schedule",
+        "Bigger offer"
+      ],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "His exit came just 3 days before the auction, leaving his team scrambling for a replacement.",
+      "show": "3 Days Before Auction",
+      "emoji": "⚡",
+      "visual": "stadium crowd",
+      "picture": "A tense cricket auction hall with an empty wooden gavel on a podium under a dramatic spotlight against a dark background.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Do you think more stars will skip the I P L for shorter leagues? Follow for more cricket updates.",
+      "show": "Your Take?",
+      "emoji": "💬",
+      "visual": "cricket fans",
+      "picture": "A vibrant crowd of cricket fans cheering from behind in a glowing stadium at night, waving hands under bright floodlights.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-7.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Why did Australian all-rounder Mitchell Marsh retire from the IPL to play in the Pakistan Super League?",
+  "whyNow": "It is breaking right now across Cricinfo and Google Search in India as a rare switch between the two rival T20 leagues.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Mitchell Marsh retires IPL PSL",
+    "trend": {
+      "title": "Mitchell Marsh retires from IPL to play PSL",
+      "kind": "news:sports",
+      "detail": "sports news, Cricinfo, 1h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Mitchell Marsh retires from IPL to prioritise family, opts for PSL",
+        "publisher": "CNBCTV18",
+        "date": "2026-12-12T22:55:00.000Z",
+        "url": "https://www.cnbctv18.com/sports/mitchell-marsh-retires-from-ipl-to-prioritise-family-opts-for-psl-20053544.htm"
+      },
+      {
+        "id": "S2",
+        "title": "Australia's Mitchell Marsh retires from IPL, chooses PSL over 11-week tournament",
+        "publisher": "India Today on MSN",
+        "date": "2026-12-12T22:36:26.000Z",
+        "url": "https://www.msn.com/en-in/news/other/australias-mitchell-marsh-retires-from-ipl-chooses-psl-over-11-week-tournament/ar-AA2jrqMm"
+      },
+      {
+        "id": "S3",
+        "title": "Mitchell Marsh retires from IPL ahead of 2027 season, confirms participation in PSL",
+        "publisher": "Moneycontrol",
+        "date": "2026-12-12T22:35:00.000Z",
+        "url": "https://www.moneycontrol.com/sports/cricket/ipl/4-mitchell-marsh-turns-down-ipl-2027-psl-emerges-as-potential-destination-report-article-14102549.html"
+      },
+      {
+        "id": "S4",
+        "title": "Mitchell Marsh to retire from IPL, opts for shorter PSL stint",
+        "publisher": "The Tribune",
+        "date": "2026-12-12T21:58:00.000Z",
+        "url": "https://www.tribuneindia.com/news/sports/mitchell-marsh-to-retire-from-ipl-opts-for-shorter-psl-stint/"
+      },
+      {
+        "id": "S5",
+        "title": "Mitchell Marsh Lured By Bigger PSL Paycheque? Report Reveals Reason Behind IPL Exit",
+        "publisher": "Outlook India",
+        "date": "2026-12-12T14:01:00.000Z",
+        "url": "https://www.outlookindia.com/sports/cricket/mitchell-marsh-retires-from-ipl-higher-fee-psl-offer-leaves-lsg-contract"
+      },
+      {
+        "id": "S6",
+        "title": "Mitchell Marsh announces IPL retirement, opts for Pakistan Super League",
+        "publisher": "Telangana Today",
+        "date": "2026-12-12T13:58:00.000Z",
+        "url": "https://telanganatoday.com/marsh-retires-from-ipl"
+      },
+      {
+        "id": "S7",
+        "title": "David Warner (cricketer) (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/David_Warner_(cricketer)"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-13T07:07:33.640Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 31.34
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 31.37
+  },
+  "reviewedAt": "2026-12-13T07:07:31.100Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "qKdd4jYTw6E",
+    "url": "https://youtube.com/shorts/qKdd4jYTw6E",
+    "privacy": "private",
+    "publishAt": "2026-12-13T07:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-13",
+    "uploadedAt": "2026-12-13T07:07:33.640Z"
+  }
+}
