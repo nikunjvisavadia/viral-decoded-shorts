@@ -1200,3 +1200,58 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-13T22:02:48.347Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-13T22:20:09.301Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-14T01:00:31.593Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-14T02:36:18.206Z 
+=== Slot Mon, 14 Dec, 09:00 am ===
+2026-12-14T02:36:18.206Z --- attempt 1 of 4
+2026-12-14T02:36:18.771Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-14T02:36:18.771Z Collecting trends...
+2026-12-14T02:36:21.372Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-14T02:36:21.372Z   40 candidate topics kept, 21 filtered out as sensitive or already covered
+2026-12-14T02:36:33.677Z   topics picked by Gemini gemini-4-hydrogen: Avengers Doomsday Breaks Hollywood Advance Booking Record in India | Virat Kohli Scores 56th ODI Hundred, Surpasses Tendulkar Record | Microsoft Azure Global Outage Cancels Over 250 IndiGo Flights
+2026-12-14T02:36:33.677Z Topic: Avengers Doomsday Breaks Hollywood Advance Booking Record in India
+2026-12-14T02:36:42.868Z   fact pack: 6 sources (2 full articles)
+2026-12-14T02:37:00.445Z   script by Gemini gemini-4-hydrogen: 106 words
+2026-12-14T02:37:25.160Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-14T02:37:25.160Z   not used: the script mentions tribute
+2026-12-14T02:37:25.160Z Topic: Virat Kohli Scores 56th ODI Hundred, Surpasses Tendulkar Record
+2026-12-14T02:37:33.640Z   fact pack: 7 sources (3 full articles, plus Wikipedia)
+2026-12-14T02:37:50.163Z   script by Gemini gemini-4-hydrogen: 119 words
+2026-12-14T02:38:23.066Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-14T02:38:23.066Z AI usage: Gemini gemini-4-hydrogen: 3 requests, 11,677 tokens in, 2,765 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 2 requests, 6,320 tokens in, 6,887 out (all free tiers, $0)
+2026-12-14T02:38:23.068Z Script saved: 20261214-virat-kohli-scores-56th-odi-hundred-surpasses-te (119 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-14T02:38:23.068Z Recording the narration for 20261214-virat-kohli-scores-56th-odi-hundred-surpasses-te...
+2026-12-14T02:38:36.255Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-14T02:38:42.791Z   Google voice gemini-3.8-flash-tts said 24 words that are not in the script, in the middle of it; asking again
+2026-12-14T02:39:00.597Z   Google voice gemini-3.8-flash-tts said 23 words that are not in the script, in the middle of it; trying the next one
+2026-12-14T02:39:11.386Z   Google voice gemini-3.8-flash-lite-tts (Kore): 47.9s, 91% of words recognised
+2026-12-14T02:39:11.387Z   scene 1/7: 4.3s
+2026-12-14T02:39:11.387Z   scene 2/7: 7.5s
+2026-12-14T02:39:11.387Z   scene 3/7: 6.2s
+2026-12-14T02:39:11.388Z   scene 4/7: 8.5s
+2026-12-14T02:39:11.388Z   scene 5/7: 7.4s
+2026-12-14T02:39:11.388Z   scene 6/7: 8.0s
+2026-12-14T02:39:11.389Z   scene 7/7: 5.5s
+2026-12-14T02:39:11.390Z   voice: Google gemini-3.8-flash-tts x2, gemini-3.8-flash-lite-tts x1 (free tier, $0)
+2026-12-14T02:39:32.125Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-14T02:39:32.265Z   picture for scene 6: Cloudflare image generation failed (HTTP 429): AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (2fcf8774-2c1c-408b-a389-de09272d6bef)
+2026-12-14T02:39:32.427Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-14T02:39:32.427Z   AI pictures: 3 of 7 made (3 from Hugging Face)
+2026-12-14T02:39:32.427Z   tip: a free Hugging Face token (HF_TOKEN) allows many more pictures a day
+2026-12-14T02:39:32.428Z Rendering the video for 20261214-virat-kohli-scores-56th-odi-hundred-surpasses-te...
+2026-12-14T02:39:32.851Z   bundling the video project...
+2026-12-14T02:39:45.445Z   rendering 1489 frames (49.6s)...
+2026-12-14T02:39:45.654Z   0%
+2026-12-14T02:39:59.395Z   10%
+2026-12-14T02:40:11.673Z   20%
+2026-12-14T02:40:23.236Z   30%
+2026-12-14T02:40:35.041Z   40%
+2026-12-14T02:40:46.044Z   50%
+2026-12-14T02:40:57.339Z   60%
+2026-12-14T02:41:08.701Z   70%
+2026-12-14T02:41:20.236Z   80%
+2026-12-14T02:41:31.247Z   90%
+2026-12-14T02:41:36.823Z   100%
+2026-12-14T02:41:37.523Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261214-virat-kohli-scores-56th-odi-hundred-surpasses-te/video.mp4
+2026-12-14T02:41:37.531Z Uploading 20261214-virat-kohli-scores-56th-odi-hundred-surpasses-te: "How Virat Kohli broke Sachin Tendulkar's record with his 56th ODI ton"
+2026-12-14T02:41:39.332Z   uploading 13.0 MB...
+2026-12-14T02:41:40.224Z   done: https://youtube.com/shorts/tZ3d0gUgCLg (goes public Mon, 14 Dec, 09:00 am) on channel "Viral Decoded"

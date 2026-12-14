@@ -1,0 +1,250 @@
+{
+  "id": "20261214-virat-kohli-scores-56th-odi-hundred-surpasses-te",
+  "createdAt": "2026-12-14T02:36:18.770Z",
+  "status": "published",
+  "topic": "Virat Kohli Scores 56th ODI Hundred, Surpasses Tendulkar Record",
+  "category": "Sports",
+  "title": "How Virat Kohli broke Sachin Tendulkar's record with his 56th ODI ton",
+  "summary": "Virat Kohli smashed his 56th ODI century against Sri Lanka in Visakhapatnam, scoring 136 off 96 balls. With this knock, he surpassed Sachin Tendulkar for the most List A hundreds and most international centuries in India.",
+  "description": "Virat Kohli smashed his 56th ODI century against Sri Lanka in Visakhapatnam, scoring 136 off 96 balls. With this knock, he surpassed Sachin Tendulkar for the most List A hundreds and most international centuries in India.\n\nSources:\nThe Hans India: https://www.thehansindia.com/sports/kohli-creates-history-surpasses-sachins-record-1151286\nOutlook India: https://www.outlookindia.com/sports/cricket/virat-kohli-all-records-india-vs-sri-lanka-1st-odi\nOneindia: https://www.oneindia.com/sports/cricket/virat-kohli-breaks-sachin-tendulkar-record-after-stunning-56th-odi-century-against-sri-lanka-8288135.html\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Virat Kohli",
+    "Sachin Tendulkar",
+    "Virat Kohli 56th ODI century",
+    "India vs Sri Lanka",
+    "Virat Kohli record",
+    "List A centuries",
+    "Rohit Sharma",
+    "Indian cricket"
+  ],
+  "hashtags": [
+    "ViratKohli",
+    "SachinTendulkar",
+    "INDvsSL",
+    "ODICricket",
+    "CricketRecords",
+    "TeamIndia",
+    "RohitSharma"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Virat Kohli just broke two Sachin Tendulkar records with his 56th O D I hundred.",
+      "show": "Two Records Broken",
+      "emoji": "🏏",
+      "visual": "cricket stadium crowd",
+      "picture": "A glowing wooden cricket bat raised high in the centre of a packed sunlit stadium, surrounded by cheering fans in soft focus and golden confetti in the air.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Playing against Sri Lanka in Visakhapatnam on December 13, Kohli hammered 136 runs off just 96 balls.",
+      "show": "136 Off 96 Balls",
+      "emoji": "🔥",
+      "visual": "cricket ball hitting bat",
+      "picture": "A shiny red leather cricket ball flying off the middle of a wooden bat in the centre of the frame, with bright stadium floodlights shining behind.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "This knock gave him 61 List A hundreds, passing Tendulkar's long-standing record of 60.",
+      "show": "Most List A 100s",
+      "emoji": "🏆",
+      "visual": "golden trophy spotlight",
+      "picture": "A gleaming golden trophy resting on a dark pedestal in the centre of a softly lit arena, with warm amber spotlights shining down from above.",
+      "statValue": "61",
+      "statLabel": "List A hundreds by Kohli",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Even more surprising, Kohli reached 61 hundreds in 345 innings, while Tendulkar took 538 innings for 60.",
+      "show": "345 vs 538 Innings",
+      "emoji": "⚡",
+      "visual": "fast motion blur",
+      "picture": "A glowing golden arrow shooting rapidly upward across a dark starry background in the centre of the frame, leaving a bright trail of light behind it.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "He also set records for most international hundreds in India at 43, and most O D I hundreds against one team at 11.",
+      "show": "More Milestones Set",
+      "emoji": "📋",
+      "visual": "cricket pitch aerial",
+      "picture": "An aerial view of a lush green cricket ground in the centre of the frame at dusk, with bright stadium towers illuminating the circular turf.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "61 List A 100s",
+        "43 Home 100s",
+        "11 vs Sri Lanka"
+      ],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "Kohli now has 87 international hundreds, while Rohit Sharma hit 116 in a massive 230-run partnership.",
+      "show": "87 International 100s",
+      "emoji": "🌟",
+      "visual": "stadium fireworks night",
+      "picture": "Two silhouetted batters tapping their wooden bats together in the centre of a glowing cricket pitch, with bright fireworks bursting in the night sky behind them.",
+      "statValue": "87",
+      "statLabel": "Kohli international centuries",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Can Kohli reach 100 international centuries like Tendulkar? Tell us in the comments and follow for more.",
+      "show": "Can He Hit 100?",
+      "emoji": "💬",
+      "visual": "cheering stadium fans",
+      "picture": "A massive crowd of fans seen from behind in a vibrant stadium at night, raising their hands in celebration toward a bright central spotlight.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Which Sachin Tendulkar record did Virat Kohli break with his 56th ODI century?",
+  "whyNow": "Cricket fans across India are celebrating and discussing Virat Kohli's 56th ODI hundred after he surpassed Sachin Tendulkar's record.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Virat Kohli 56th ODI hundred Tendulkar record",
+    "trend": {
+      "title": "Kohli scores 56th ODI hundred, surpasses Tendulkar’s record",
+      "kind": "news:sports",
+      "detail": "sports news, The Hindu, 15h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Kohli creates history, surpasses Sachin’s record",
+        "publisher": "The Hans India",
+        "date": "2026-12-13T15:32:00.000Z",
+        "url": "https://www.thehansindia.com/sports/kohli-creates-history-surpasses-sachins-record-1151286"
+      },
+      {
+        "id": "S2",
+        "title": "Virat Kohli's Record-Breaking Century: List Of Milestones Achieved Against Sri Lanka",
+        "publisher": "Outlook India",
+        "date": "2026-12-13T14:59:00.000Z",
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-all-records-india-vs-sri-lanka-1st-odi"
+      },
+      {
+        "id": "S3",
+        "title": "Virat Kohli Breaks Sachin Tendulkar's Record After Stunning 56th ODI Century Against Sri Lanka",
+        "publisher": "Oneindia",
+        "date": "2026-12-13T11:02:00.000Z",
+        "url": "https://www.oneindia.com/sports/cricket/virat-kohli-breaks-sachin-tendulkar-record-after-stunning-56th-odi-century-against-sri-lanka-8288135.html"
+      },
+      {
+        "id": "S4",
+        "title": "Kohli surpasses Tendulkar in three century records with 56th ODI hundred",
+        "publisher": "Central Chronicle",
+        "date": "2026-12-13T10:42:00.000Z",
+        "url": "https://www.centralchronicle.com/kohli-surpasses-tendulkar-in-three-century-records-with-56th-odi-hundred/"
+      },
+      {
+        "id": "S5",
+        "title": "Virat Kohli scripts history, breaks Sachin Tendulkar's two major records with a century against Sri Lanka",
+        "publisher": "The Times of India",
+        "date": "2026-12-13T06:00:00.000Z",
+        "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/virat-kohli-scripts-history-breaks-sachin-tendulkars-two-major-records-with-a-century-against-sri-lanka/articleshow/136699397.cms"
+      },
+      {
+        "id": "S6",
+        "title": "Kohli scores 56th ODI hundred, surpasses Tendulkar’s record",
+        "publisher": "The Hindu",
+        "date": "2026-12-13T04:46:00.000Z",
+        "url": "https://www.thehindu.com/sport/cricket/kohli-scores-56th-odi-hundred-surpasses-tendulkars-record/article71810621.ece"
+      },
+      {
+        "id": "S7",
+        "title": "English cricket team in India in 2024–25 (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/English_cricket_team_in_India_in_2024%E2%80%9325"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-14T02:41:40.223Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 49.62
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 49.63
+  },
+  "reviewedAt": "2026-12-14T02:41:37.524Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "tZ3d0gUgCLg",
+    "url": "https://youtube.com/shorts/tZ3d0gUgCLg",
+    "privacy": "private",
+    "publishAt": "2026-12-14T03:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-14",
+    "uploadedAt": "2026-12-14T02:41:40.223Z"
+  }
+}
