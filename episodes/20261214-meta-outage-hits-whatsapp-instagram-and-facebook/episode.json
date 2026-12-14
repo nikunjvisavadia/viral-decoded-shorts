@@ -1,0 +1,254 @@
+{
+  "id": "20261214-meta-outage-hits-whatsapp-instagram-and-facebook",
+  "createdAt": "2026-12-14T07:00:34.084Z",
+  "status": "published",
+  "topic": "Meta Outage Hits WhatsApp, Instagram, and Facebook Users",
+  "category": "Science & Technology",
+  "title": "Why WhatsApp, Instagram and Facebook stopped working today",
+  "summary": "WhatsApp, Instagram, and Facebook faced major disruptions on Monday, with thousands of users in India and worldwide reporting trouble sending messages and loading feeds. Meta confirmed issues with its WhatsApp Business Cloud API and said its engineering teams are investigating the cause.",
+  "description": "WhatsApp, Instagram, and Facebook faced major disruptions on Monday, with thousands of users in India and worldwide reporting trouble sending messages and loading feeds. Meta confirmed issues with its WhatsApp Business Cloud API and said its engineering teams are investigating the cause.\n\nSources:\nHindustan Times on MSN: https://www.msn.com/en-in/news/India/whatsapp-down-live-users-report-issues-sharing-media-files-accessing-instagram-feed/ar-AA2juzKb\nBusiness Standard: https://www.business-standard.com/technology/tech-news/meta-s-whatsapp-instagram-facebook-down-as-users-report-worldwide-outage-126121400257_1.html\nBusiness Today: https://www.businesstoday.in/technology/news/story/meta-outage-hits-whatsapp-instagram-and-facebook-thousands-of-users-report-global-disruption-573026-2026-12-14\nThe Logical Indian: https://thelogicalindian.com/meta-outage-for-users-137129/\nNews18: https://www.news18.com/world/whatsapp-instagram-facebook-down-for-many-users-meta-services-down-10465630.html\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Meta outage",
+    "WhatsApp down",
+    "Instagram down",
+    "Facebook down",
+    "WhatsApp outage India",
+    "Meta status",
+    "Downdetector Meta",
+    "tech news India"
+  ],
+  "hashtags": [
+    "MetaOutage",
+    "WhatsAppDown",
+    "InstagramDown",
+    "FacebookDown",
+    "WhatsApp",
+    "Instagram",
+    "Meta",
+    "TechUpdate"
+  ],
+  "theme": "ocean",
+  "sourceIds": [
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Did your WhatsApp or Instagram suddenly freeze up today? You are not alone.",
+      "show": "Meta Apps Down",
+      "emoji": "📱",
+      "visual": "person checking phone",
+      "picture": "A person holding a glowing smartphone in a dimly lit room, looking puzzled at the blank dark screen in the centre.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "On Monday morning, Meta platforms including WhatsApp, Instagram, and Facebook all hit major disruptions.",
+      "show": "Three Platforms Hit",
+      "emoji": "🌐",
+      "visual": "social media network",
+      "picture": "Three glowing abstract spheres floating in a dark blue digital space, connected by faint broken lines of light in the centre.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "WhatsApp",
+        "Instagram",
+        "Facebook"
+      ],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "In India alone, WhatsApp saw 12,444 outage reports, and Instagram recorded 6,920.",
+      "show": "Reports Spike",
+      "emoji": "📈",
+      "visual": "data chart rising",
+      "picture": "A glowing blue neon line graph rising sharply upward against a dark background, centred in the frame with soft light particles.",
+      "statValue": "12,444",
+      "statLabel": "WhatsApp outage reports in India",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Users struggled to send messages, share photos and videos, or load their feeds.",
+      "show": "Feeds And Media",
+      "emoji": "⏳",
+      "visual": "loading circle animation",
+      "picture": "A bright spinning loading ring floating in the centre of a dark room above an open hand, casting a soft blue glow.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Meta confirmed disruptions to its WhatsApp Business Cloud A P I on Monday morning, saying engineers are investigating.",
+      "show": "Meta Investigating",
+      "emoji": "🛠️",
+      "visual": "server room lights",
+      "picture": "Silhouettes of engineers standing in a modern dark server room, examining glowing blue data racks centred in the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "It recalls the major 2021 outage, when a routing issue knocked Meta apps offline for hours.",
+      "show": "Echoes Of 2021",
+      "emoji": "🔌",
+      "visual": "network cables",
+      "picture": "A bundle of glowing fibre optic cables with one disconnected plug in the centre against a dark metallic background.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Which app stopped working for you first today? Tell us in the comments, and follow for more quick tech updates.",
+      "show": "Share Your Experience",
+      "emoji": "💬",
+      "visual": "typing on phone",
+      "picture": "Hands holding a smartphone in a warm sunlit room, with soft glowing speech bubbles floating above the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-7.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Why did WhatsApp, Instagram, and Facebook suddenly stop working for users today, and what caused the disruption?",
+  "whyNow": "Users across India are actively searching and reporting access issues after Meta's major platforms went down within the last two hours.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Meta WhatsApp Instagram Facebook outage",
+    "trend": {
+      "title": "Meta Platforms Facebook Instagram WhatsApp Down Users Report Access Issues",
+      "kind": "news:top",
+      "detail": "top news, India News Network, 2h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Instagram, Facebook and WhatsApp down today for some users: What we know so far",
+        "publisher": "The Financial Express",
+        "date": "2026-12-13T22:57:00.000Z",
+        "url": "https://www.financialexpress.com/life/technology-instagram-facebook-and-whatsapp-down-today-for-some-users-what-we-know-so-far-4409194/"
+      },
+      {
+        "id": "S2",
+        "title": "WhatsApp down LIVE: Users report issues sharing media files, accessing Instagram feed",
+        "publisher": "Hindustan Times on MSN",
+        "date": "2026-12-13T22:42:00.000Z",
+        "url": "https://www.msn.com/en-in/news/India/whatsapp-down-live-users-report-issues-sharing-media-files-accessing-instagram-feed/ar-AA2juzKb"
+      },
+      {
+        "id": "S3",
+        "title": "Meta's WhatsApp, Instagram, Facebook down as users report worldwide outage",
+        "publisher": "Business Standard",
+        "date": "2026-12-13T21:59:00.000Z",
+        "url": "https://www.business-standard.com/technology/tech-news/meta-s-whatsapp-instagram-facebook-down-as-users-report-worldwide-outage-126121400257_1.html"
+      },
+      {
+        "id": "S4",
+        "title": "Meta outage hits WhatsApp, Instagram and Facebook: Thousands of users report global disruption",
+        "publisher": "Business Today",
+        "date": "2026-12-13T21:40:00.000Z",
+        "url": "https://www.businesstoday.in/technology/news/story/meta-outage-hits-whatsapp-instagram-and-facebook-thousands-of-users-report-global-disruption-573026-2026-12-14"
+      },
+      {
+        "id": "S5",
+        "title": "Meta Outage: WhatsApp, Instagram, Facebook Down For Users Across Multiple Regions",
+        "publisher": "The Logical Indian",
+        "date": "2026-12-13T16:00:00.000Z",
+        "url": "https://thelogicalindian.com/meta-outage-for-users-137129/"
+      },
+      {
+        "id": "S6",
+        "title": "Meta Down? WhatsApp, Facebook, Instagram Face Disruptions As Users Report Outage",
+        "publisher": "News18",
+        "date": "2026-12-13T14:19:00.000Z",
+        "url": "https://www.news18.com/world/whatsapp-instagram-facebook-down-for-many-users-meta-services-down-10465630.html"
+      },
+      {
+        "id": "S7",
+        "title": "2021 Facebook outage (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/2021_Facebook_outage"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-14T07:04:52.818Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 40.86
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 40.87
+  },
+  "reviewedAt": "2026-12-14T07:04:50.873Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "HNgCRH6xHws",
+    "url": "https://youtube.com/shorts/HNgCRH6xHws",
+    "privacy": "private",
+    "publishAt": "2026-12-14T07:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-14",
+    "uploadedAt": "2026-12-14T07:04:52.818Z"
+  }
+}

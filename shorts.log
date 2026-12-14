@@ -1258,3 +1258,49 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-14T02:42:05.573Z Slot Mon, 14 Dec, 09:00 am: this slot is already published.
 2026-12-14T05:11:24.722Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-14T05:20:54.550Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-14T07:00:33.979Z 
+=== Slot Mon, 14 Dec, 01:00 pm ===
+2026-12-14T07:00:33.979Z --- attempt 1 of 4
+2026-12-14T07:00:34.085Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-14T07:00:34.085Z Collecting trends...
+2026-12-14T07:00:36.012Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-14T07:00:36.012Z   40 candidate topics kept, 22 filtered out as sensitive or already covered
+2026-12-14T07:00:55.422Z   topics picked by Gemini gemini-4-hydrogen: Meta Outage Hits WhatsApp, Instagram, and Facebook Users | Shijin Wins Bigg Boss Malayalam Season 8 Finale | Apple Reportedly Planning Smart Glasses and New iPhones
+2026-12-14T07:00:55.422Z Topic: Meta Outage Hits WhatsApp, Instagram, and Facebook Users
+2026-12-14T07:00:59.795Z   fact pack: 7 sources (1 full articles, plus Wikipedia)
+2026-12-14T07:01:29.945Z   script by Gemini gemini-4-hydrogen: 106 words
+2026-12-14T07:01:47.558Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-14T07:01:47.559Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 6,956 tokens in, 1,539 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 2,377 tokens in, 2,231 out (all free tiers, $0)
+2026-12-14T07:01:47.560Z Script saved: 20261214-meta-outage-hits-whatsapp-instagram-and-facebook (106 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-14T07:01:47.561Z Recording the narration for 20261214-meta-outage-hits-whatsapp-instagram-and-facebook...
+2026-12-14T07:01:57.861Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-14T07:02:03.812Z   Google voice gemini-3.8-flash-tts (Kore): 39.4s, 96% of words recognised
+2026-12-14T07:02:03.814Z   scene 1/7: 4.2s
+2026-12-14T07:02:03.815Z   scene 2/7: 5.7s
+2026-12-14T07:02:03.816Z   scene 3/7: 7.1s
+2026-12-14T07:02:03.816Z   scene 4/7: 4.5s
+2026-12-14T07:02:03.816Z   scene 5/7: 6.4s
+2026-12-14T07:02:03.817Z   scene 6/7: 5.7s
+2026-12-14T07:02:03.817Z   scene 7/7: 5.1s
+2026-12-14T07:02:03.819Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-14T07:02:17.398Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-14T07:02:27.122Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-14T07:02:37.366Z   AI pictures: 7 of 7 made (3 from Hugging Face, 4 from Cloudflare)
+2026-12-14T07:02:37.367Z Rendering the video for 20261214-meta-outage-hits-whatsapp-instagram-and-facebook...
+2026-12-14T07:02:37.615Z   bundling the video project...
+2026-12-14T07:02:51.312Z   rendering 1226 frames (40.9s)...
+2026-12-14T07:02:51.568Z   0%
+2026-12-14T07:03:06.154Z   10%
+2026-12-14T07:03:19.583Z   20%
+2026-12-14T07:03:31.688Z   30%
+2026-12-14T07:03:43.497Z   40%
+2026-12-14T07:03:55.135Z   50%
+2026-12-14T07:04:07.395Z   60%
+2026-12-14T07:04:19.344Z   70%
+2026-12-14T07:04:31.445Z   80%
+2026-12-14T07:04:43.821Z   90%
+2026-12-14T07:04:50.090Z   100%
+2026-12-14T07:04:50.872Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261214-meta-outage-hits-whatsapp-instagram-and-facebook/video.mp4
+2026-12-14T07:04:50.884Z Uploading 20261214-meta-outage-hits-whatsapp-instagram-and-facebook: "Why WhatsApp, Instagram and Facebook stopped working today"
+2026-12-14T07:04:51.998Z   uploading 12.2 MB...
+2026-12-14T07:04:52.820Z   done: https://youtube.com/shorts/HNgCRH6xHws (goes public Mon, 14 Dec, 01:00 pm) on channel "Viral Decoded"

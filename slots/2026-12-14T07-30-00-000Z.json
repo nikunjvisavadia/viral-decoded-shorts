@@ -1,0 +1,16 @@
+{
+  "slot": "2026-12-14T07:30:00.000Z",
+  "status": "published",
+  "pid": 2574,
+  "attempts": 1,
+  "startedAt": "2026-12-14T07:00:33.957Z",
+  "updatedAt": "2026-12-14T07:04:52.820Z",
+  "notes": [
+    "2026-12-14T07:01:47.560Z script 20261214-meta-outage-hits-whatsapp-instagram-and-facebook",
+    "2026-12-14T07:04:52.820Z scheduled"
+  ],
+  "episodeId": "20261214-meta-outage-hits-whatsapp-instagram-and-facebook",
+  "videoId": "HNgCRH6xHws",
+  "url": "https://youtube.com/shorts/HNgCRH6xHws",
+  "error": null
+}
