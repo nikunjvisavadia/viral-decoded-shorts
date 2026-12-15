@@ -1,0 +1,250 @@
+{
+  "id": "20261215-openai-launches-skydive-for-real-time-computer-c",
+  "createdAt": "2026-12-15T02:24:55.855Z",
+  "status": "published",
+  "topic": "OpenAI Launches Skydive For Real Time Computer Control",
+  "category": "Science & Technology",
+  "title": "OpenAI's Skydive lets ChatGPT control your Mac in real time",
+  "summary": "OpenAI has launched Skydive, a new ChatGPT Mac feature that lets you control your computer using live voice and text commands. By streaming live video and audio instead of slow screenshots, it works up to 26 times faster than earlier tools while keeping built-in safety pauses.",
+  "description": "OpenAI has launched Skydive, a new ChatGPT Mac feature that lets you control your computer using live voice and text commands. By streaming live video and audio instead of slow screenshots, it works up to 26 times faster than earlier tools while keeping built-in safety pauses.\n\nSources:\npanews.io: https://panews.io/articles/01a27756-7cb3-772a-8b19-fa18d10760eb\nMacRumors: https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/\nBlaze Trends: https://blazetrends.com/openai-launches-chatgpt-skydive-on-mac-with-17x-faster-voice-control/\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "Skydive",
+    "AI",
+    "Mac",
+    "voice control",
+    "computer use",
+    "artificial intelligence"
+  ],
+  "hashtags": [
+    "Skydive",
+    "OpenAI",
+    "ChatGPT",
+    "AI",
+    "MacOS",
+    "VoiceControl",
+    "TechUpdate"
+  ],
+  "theme": "ocean",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "What if you could control your entire computer just by talking to it?",
+      "show": "Voice-Controlled Computer",
+      "emoji": "🎙️",
+      "visual": "person talking microphone",
+      "picture": "A glowing microphone sits in the centre of a dark desk, surrounded by soft blue sound waves flowing toward a sleek closed laptop.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "OpenAI just launched Skydive, a new ChatGPT Mac feature that operates your desktop in real time.",
+      "show": "Meet Skydive",
+      "emoji": "💻",
+      "visual": "modern laptop desk",
+      "picture": "A sleek silver laptop sits closed in the centre of a minimalist wooden desk, bathed in warm ambient light with soft glowing particles floating above it.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Earlier tools took slow screenshots after every click. Skydive streams live video and audio, so it watches and acts at once.",
+      "show": "Live Video Stream",
+      "emoji": "⚡",
+      "visual": "abstract digital waves",
+      "picture": "Vibrant cyan and purple light streams flow smoothly in parallel curves across a dark background, meeting at a bright glowing orb in the centre.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "OpenAI says this makes Skydive 17 times faster by default, and up to 26 times faster on its top tier.",
+      "show": "17x Faster Speed",
+      "emoji": "🚀",
+      "visual": "fast light trails",
+      "picture": "Bright golden and blue light streaks zoom forward from the centre of a dark tunnel, creating a strong sense of high speed and motion.",
+      "statValue": "17x",
+      "statLabel": "Faster than earlier computer use",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "Moving your mouse takes back control anytime, and it pauses before sending messages or deleting files.",
+      "show": "Built-In Safety Controls",
+      "emoji": "🛡️",
+      "visual": "computer mouse hand",
+      "picture": "A human hand rests gently over a glowing wireless mouse in the centre of a clean desk, with a soft protective light ring around it.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Mouse override",
+        "Pause before sending",
+        "Pause before deleting"
+      ],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Right now, it is rolling out only to Pro and Business Premium users, not free accounts.",
+      "show": "Pro Users Only",
+      "emoji": "🔒",
+      "visual": "glowing padlock icon",
+      "picture": "A sleek metallic padlock glows softly in the centre of a dark studio, surrounded by subtle blue circular ripples of light.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Would you let an AI control your laptop? Comment below, and follow for more tech updates.",
+      "show": "Would You Use It?",
+      "emoji": "💬",
+      "visual": "typing on laptop",
+      "picture": "Silhouetted hands hover above a softly backlit keyboard in the centre of a cozy dark room, with warm ambient light glowing around them.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "What is OpenAI's new Skydive feature and how does it let ChatGPT control your computer?",
+  "whyNow": "OpenAI just launched Skydive six hours ago, sparking major tech interest in real-time AI computer control.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "OpenAI Skydive ChatGPT control computer",
+    "trend": {
+      "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
+      "kind": "news:technology",
+      "detail": "technology news, Decrypt, 6h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "OpenAI Launches Skydive, a New AI Interface That Lets ChatGPT Control Your Computer on Voice Command",
+        "publisher": "panews.io",
+        "date": "2026-12-14T17:34:00.000Z",
+        "url": "https://panews.io/articles/01a27756-7cb3-772a-8b19-fa18d10760eb"
+      },
+      {
+        "id": "S2",
+        "title": "OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT",
+        "publisher": "MacRumors",
+        "date": "2026-12-14T16:29:00.000Z",
+        "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/"
+      },
+      {
+        "id": "S3",
+        "title": "OpenAI Launches ChatGPT Skydive on Mac With 17x Faster Voice Control",
+        "publisher": "Blaze Trends",
+        "date": "2026-12-14T16:00:00.000Z",
+        "url": "https://blazetrends.com/openai-launches-chatgpt-skydive-on-mac-with-17x-faster-voice-control/"
+      },
+      {
+        "id": "S4",
+        "title": "OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac",
+        "publisher": "SiliconANGLE",
+        "date": "2026-12-14T14:27:00.000Z",
+        "url": "https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/"
+      },
+      {
+        "id": "S5",
+        "title": "OpenAI unveils Skydive, giving ChatGPT real-time voice control of macOS apps",
+        "publisher": "iPhone",
+        "date": "2026-12-14T13:57:00.000Z",
+        "url": "https://www.gsmdome.com/openai-unveils-skydive-giving-chatgpt-real-time-voice-control-of-macos-apps"
+      },
+      {
+        "id": "S6",
+        "title": "OpenAI launches Skydive to let ChatGPT users control their computers just by talking",
+        "publisher": "International Business Times on MSN",
+        "date": "2026-12-14T13:35:00.000Z",
+        "url": "https://www.msn.com/en-us/news/other/openai-launches-skydive-to-let-chatgpt-users-control-their-computers-just-by-talking/ar-AA2jxA1n"
+      },
+      {
+        "id": "S7",
+        "title": "OpenAI (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/OpenAI"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-15T02:29:24.451Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 35.36
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 35.37
+  },
+  "reviewedAt": "2026-12-15T02:29:21.733Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "HtsVZ8iT2Zc",
+    "url": "https://youtube.com/shorts/HtsVZ8iT2Zc",
+    "privacy": "private",
+    "publishAt": "2026-12-15T03:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-15",
+    "uploadedAt": "2026-12-15T02:29:24.450Z"
+  }
+}

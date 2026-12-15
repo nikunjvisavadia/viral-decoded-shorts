@@ -1,0 +1,16 @@
+{
+  "slot": "2026-12-15T03:30:00.000Z",
+  "status": "published",
+  "pid": 2618,
+  "attempts": 1,
+  "startedAt": "2026-12-15T02:24:55.608Z",
+  "updatedAt": "2026-12-15T02:29:24.452Z",
+  "notes": [
+    "2026-12-15T02:26:34.731Z script 20261215-openai-launches-skydive-for-real-time-computer-c",
+    "2026-12-15T02:29:24.452Z scheduled"
+  ],
+  "episodeId": "20261215-openai-launches-skydive-for-real-time-computer-c",
+  "videoId": "HtsVZ8iT2Zc",
+  "url": "https://youtube.com/shorts/HtsVZ8iT2Zc",
+  "error": null
+}
