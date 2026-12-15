@@ -1,0 +1,16 @@
+{
+  "slot": "2026-12-15T12:30:00.000Z",
+  "status": "published",
+  "pid": 2523,
+  "attempts": 1,
+  "startedAt": "2026-12-15T11:35:00.523Z",
+  "updatedAt": "2026-12-15T11:46:30.705Z",
+  "notes": [
+    "2026-12-15T11:43:23.026Z script 20261215-shah-rukh-khan-king-movie-trailer-released",
+    "2026-12-15T11:46:30.705Z scheduled"
+  ],
+  "episodeId": "20261215-shah-rukh-khan-king-movie-trailer-released",
+  "videoId": "gvhAhrID-xc",
+  "url": "https://youtube.com/shorts/gvhAhrID-xc",
+  "error": null
+}

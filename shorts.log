@@ -1426,3 +1426,51 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-15T07:19:13.709Z   done: https://youtube.com/shorts/cHvOFhB_AKI (goes public Tue, 15 Dec, 01:00 pm) on channel "Viral Decoded"
 2026-12-15T08:51:07.268Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-15T08:57:56.120Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-15T11:35:00.547Z 
+=== Slot Tue, 15 Dec, 06:00 pm ===
+2026-12-15T11:35:00.547Z --- attempt 1 of 4
+2026-12-15T11:35:00.661Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-15T11:35:00.661Z Collecting trends...
+2026-12-15T11:35:02.950Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 21
+2026-12-15T11:35:02.950Z   40 candidate topics kept, 22 filtered out as sensitive or already covered
+2026-12-15T11:35:32.727Z   topics picked by Gemini gemini-4-hydrogen: Shah Rukh Khan King Movie Trailer Released | IPL 2027 Auction Timing and Live Streaming | Microsoft Outage Disrupts Hundreds of IndiGo Flights
+2026-12-15T11:35:32.727Z Topic: Shah Rukh Khan King Movie Trailer Released
+2026-12-15T11:35:44.050Z   fact pack: 7 sources (3 full articles, plus Wikipedia)
+2026-12-15T11:42:06.888Z   script by Gemini gemini-4-hydrogen: 109 words
+2026-12-15T11:43:23.021Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-15T11:43:23.024Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 8,690 tokens in, 1,448 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 4,173 tokens in, 7,237 out (all free tiers, $0)
+2026-12-15T11:43:23.026Z Script saved: 20261215-shah-rukh-khan-king-movie-trailer-released (109 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-15T11:43:23.027Z Recording the narration for 20261215-shah-rukh-khan-king-movie-trailer-released...
+2026-12-15T11:43:33.499Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-15T11:43:39.950Z   Google voice gemini-3.8-flash-tts (Kore): 39.0s, 97% of words recognised
+2026-12-15T11:43:39.951Z   scene 1/7: 4.3s
+2026-12-15T11:43:39.953Z   scene 2/7: 4.9s
+2026-12-15T11:43:39.954Z   scene 3/7: 5.5s
+2026-12-15T11:43:39.954Z   scene 4/7: 5.6s
+2026-12-15T11:43:39.955Z   scene 5/7: 5.3s
+2026-12-15T11:43:39.956Z   scene 6/7: 5.5s
+2026-12-15T11:43:39.956Z   scene 7/7: 4.8s
+2026-12-15T11:43:39.957Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-15T11:44:26.683Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-15T11:44:26.794Z   picture for scene 6: Cloudflare image generation failed (HTTP 429): AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (b94c9405-7d24-4a16-8b56-72f55c59c588)
+2026-12-15T11:44:26.951Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-15T11:44:26.952Z   AI pictures: 3 of 7 made (3 from Hugging Face)
+2026-12-15T11:44:26.952Z   tip: a free Hugging Face token (HF_TOKEN) allows many more pictures a day
+2026-12-15T11:44:26.953Z Rendering the video for 20261215-shah-rukh-khan-king-movie-trailer-released...
+2026-12-15T11:44:27.241Z   bundling the video project...
+2026-12-15T11:44:40.685Z   rendering 1140 frames (38.0s)...
+2026-12-15T11:44:40.940Z   0%
+2026-12-15T11:44:53.715Z   10%
+2026-12-15T11:45:07.132Z   20%
+2026-12-15T11:45:18.084Z   30%
+2026-12-15T11:45:29.325Z   40%
+2026-12-15T11:45:39.806Z   50%
+2026-12-15T11:45:50.579Z   60%
+2026-12-15T11:46:01.121Z   70%
+2026-12-15T11:46:11.699Z   80%
+2026-12-15T11:46:22.928Z   90%
+2026-12-15T11:46:28.360Z   100%
+2026-12-15T11:46:29.150Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261215-shah-rukh-khan-king-movie-trailer-released/video.mp4
+2026-12-15T11:46:29.161Z Uploading 20261215-shah-rukh-khan-king-movie-trailer-released: "Why Everyone Is Talking About Shah Rukh Khan's King Trailer"
+2026-12-15T11:46:30.142Z   uploading 9.8 MB...
+2026-12-15T11:46:30.704Z   done: https://youtube.com/shorts/gvhAhrID-xc (goes public Tue, 15 Dec, 06:00 pm) on channel "Viral Decoded"

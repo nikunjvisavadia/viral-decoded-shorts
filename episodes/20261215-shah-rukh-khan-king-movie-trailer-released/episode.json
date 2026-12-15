@@ -1,0 +1,254 @@
+{
+  "id": "20261215-shah-rukh-khan-king-movie-trailer-released",
+  "createdAt": "2026-12-15T11:35:00.660Z",
+  "status": "published",
+  "topic": "Shah Rukh Khan King Movie Trailer Released",
+  "category": "Entertainment",
+  "title": "Why Everyone Is Talking About Shah Rukh Khan's King Trailer",
+  "summary": "Shah Rukh Khan and Suhana Khan's new action thriller trailer for King dropped on December 15 and sparked massive online debate. From Suhana's striking resemblance to Deepika Padukone to menacing villain looks from Abhishek Bachchan and Anil Kapoor, here is why the internet cannot stop talking about it.",
+  "description": "Shah Rukh Khan and Suhana Khan's new action thriller trailer for King dropped on December 15 and sparked massive online debate. From Suhana's striking resemblance to Deepika Padukone to menacing villain looks from Abhishek Bachchan and Anil Kapoor, here is why the internet cannot stop talking about it.\n\nSources:\nTimes Now: https://www.timesnownews.com/entertainment-news/bollywood/king-trailer-suhana-khan-deepika-padukone-lookalike-resemblance-shah-rukh-khan-reactions-article-156678115\nThe Times of India: https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ram-gopal-varma-reviews-king-trailer-says-shah-rukh-khan-abhishek-bachchan-anil-kapoor-never-looked-better-this-is-siddharth-anands-ram-baan-against-/articleshow/136755920.cms\nMoneycontrol: https://www.moneycontrol.com/entertainment/king-trailer-reactions-abhishek-bachchan-s-menacing-entry-leaves-fans-stunned-netizens-say-suhana-khan-overacts-exactly-like-shah-rukh-khan-article-14104403.html\nIndia TV News: https://www.indiatvnews.com/entertainment/news/king-trailer-release-live-updates-shah-rukh-khan-december-15-siddharth-anand-deepika-padukone-suhana-khan-1061903\nThe Hindu: https://www.thehindu.com/entertainment/movies/king-trailer-shah-rukh-khan-king-srk-suhana-khan-deepika-padukone-siddharth-anand-anil-kapoor/article71816912.ece\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Shah Rukh Khan",
+    "King trailer",
+    "Suhana Khan",
+    "Deepika Padukone",
+    "Abhishek Bachchan",
+    "Anil Kapoor",
+    "Siddharth Anand",
+    "Bollywood"
+  ],
+  "hashtags": [
+    "King",
+    "ShahRukhKhan",
+    "SuhanaKhan",
+    "DeepikaPadukone",
+    "AbhishekBachchan",
+    "AnilKapoor",
+    "SiddharthAnand",
+    "Bollywood"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Why is everyone online talking about Shah Rukh Khan's new King trailer right now?",
+      "show": "King Trailer Buzz",
+      "emoji": "👑",
+      "visual": "cinema spotlight",
+      "picture": "A dramatic golden spotlight shines down onto an empty dark cinema stage, surrounded by swirling atmospheric smoke and glowing embers.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Dropped on December 15, Siddharth Anand's action thriller trailer has taken over social media.",
+      "show": "Out December 15",
+      "emoji": "🎬",
+      "visual": "movie theater",
+      "picture": "A packed dark movie theater auditorium seen from behind, with bright golden light reflecting off the excited audience faces.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "A massive talking point is Suhana Khan's theatrical debut alongside her superstar father, Shah Rukh Khan.",
+      "show": "Suhana's Big Debut",
+      "emoji": "🌟",
+      "visual": "stage lights",
+      "picture": "Two silhouettes standing side by side in the centre of a dimly lit stage, illuminated from behind by warm spotlights.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Fans say Suhana looks remarkably like Deepika Padukone, while others debate her intense action scenes.",
+      "show": "Deepika Resemblance?",
+      "emoji": "😲",
+      "visual": "glowing spotlights",
+      "picture": "Two luminous golden spotlights intersecting in the centre of a dark misty room, surrounded by floating sparks of light.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "The trailer also stunned viewers with menacing looks from Abhishek Bachchan, Anil Kapoor, and Jackie Shroff.",
+      "show": "Star-Studded Cast",
+      "emoji": "🔥",
+      "visual": "dark alley",
+      "picture": "Three shadowy figures in long dark coats standing in the centre of a misty street at night, creating an intense mood.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Abhishek Bachchan",
+        "Anil Kapoor",
+        "Jackie Shroff"
+      ],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Filmmakers Ram Gopal Varma and Karan Johar praised the trailer, calling it a new era for action.",
+      "show": "Industry Praise",
+      "emoji": "👏",
+      "visual": "red carpet",
+      "picture": "Bright camera flashes illuminating the centre of a sleek red carpet event from behind a velvet rope, with golden bokeh lights.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Did you love Suhana's action avatar, or were you more impressed by the villains? Follow for more!",
+      "show": "Share Your Thoughts",
+      "emoji": "💬",
+      "visual": "cinema crowd",
+      "picture": "A cheerful group of friends sitting in plush red cinema seats from behind, talking excitedly under warm ambient lights.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Why is Shah Rukh Khan and Suhana Khan's King trailer pulling millions of views per hour ahead of its December release?",
+  "whyNow": "The official Hindi trailer for King just launched and is trending simultaneously on Google News and YouTube's most-popular chart.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Shah Rukh Khan King trailer",
+    "trend": {
+      "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
+      "kind": "youtube",
+      "detail": "YouTube most-popular chart, Entertainment, 37,90,229 views/hour"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "King Trailer: 'Suhana Khan Looks Like Young Deepika' - Fans Discuss Uncanny Resemblance; Does She Play SRK's Daughter?",
+        "publisher": "Times Now",
+        "date": "2026-12-15T03:16:00.000Z",
+        "url": "https://www.timesnownews.com/entertainment-news/bollywood/king-trailer-suhana-khan-deepika-padukone-lookalike-resemblance-shah-rukh-khan-reactions-article-156678115"
+      },
+      {
+        "id": "S2",
+        "title": "Ram Gopal Varma reviews 'King' trailer, says Shah Rukh Khan, Abhishek Bachchan, Anil Kapoor never looked better: 'This is Siddharth Anand's Ram Baan against..'",
+        "publisher": "The Times of India",
+        "date": "2026-12-15T03:15:00.000Z",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ram-gopal-varma-reviews-king-trailer-says-shah-rukh-khan-abhishek-bachchan-anil-kapoor-never-looked-better-this-is-siddharth-anands-ram-baan-against-/articleshow/136755920.cms"
+      },
+      {
+        "id": "S3",
+        "title": "King trailer reactions: Abhishek Bachchan's menacing entry leaves fans stunned, netizens say Suhana Khan 'OVERACTS exactly like Shah Rukh Khan'",
+        "publisher": "Moneycontrol",
+        "date": "2026-12-15T01:27:00.000Z",
+        "url": "https://www.moneycontrol.com/entertainment/king-trailer-reactions-abhishek-bachchan-s-menacing-entry-leaves-fans-stunned-netizens-say-suhana-khan-overacts-exactly-like-shah-rukh-khan-article-14104403.html"
+      },
+      {
+        "id": "S4",
+        "title": "King Trailer Release Highlights: Shah Rukh Khan unleashes action-packed avatar, fans hail first promo",
+        "publisher": "India TV News",
+        "date": "2026-12-15T01:19:00.000Z",
+        "url": "https://www.indiatvnews.com/entertainment/news/king-trailer-release-live-updates-shah-rukh-khan-december-15-siddharth-anand-deepika-padukone-suhana-khan-1061903"
+      },
+      {
+        "id": "S5",
+        "title": "‘King’ trailer: A ruthless Shah Rukh Khan in Siddharth Anand’s action thriller",
+        "publisher": "The Hindu",
+        "date": "2026-12-14T23:39:00.000Z",
+        "url": "https://www.thehindu.com/entertainment/movies/king-trailer-shah-rukh-khan-king-srk-suhana-khan-deepika-padukone-siddharth-anand-anil-kapoor/article71816912.ece"
+      },
+      {
+        "id": "S6",
+        "title": "'King' trailer out: Shah Rukh Khan promises a high-octane action spectacle",
+        "publisher": "The Times of India on MSN",
+        "date": "2026-12-14T23:37:00.000Z",
+        "url": "https://www.msn.com/en-in/news/other/king-trailer-out-shah-rukh-khan-promises-a-high-octane-action-spectacle/ar-AA2jzAuR"
+      },
+      {
+        "id": "S7",
+        "title": "Shah Rukh Khan filmography (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan_filmography"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-15T11:46:30.703Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 37.98
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 38
+  },
+  "reviewedAt": "2026-12-15T11:46:29.152Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "gvhAhrID-xc",
+    "url": "https://youtube.com/shorts/gvhAhrID-xc",
+    "privacy": "private",
+    "publishAt": "2026-12-15T12:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-15",
+    "uploadedAt": "2026-12-15T11:46:30.703Z"
+  }
+}
