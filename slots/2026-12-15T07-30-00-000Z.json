@@ -1,0 +1,16 @@
+{
+  "slot": "2026-12-15T07:30:00.000Z",
+  "status": "published",
+  "pid": 2550,
+  "attempts": 1,
+  "startedAt": "2026-12-15T07:00:37.448Z",
+  "updatedAt": "2026-12-15T07:19:13.710Z",
+  "notes": [
+    "2026-12-15T07:16:15.853Z script 20261215-lord-of-the-rings-hunt-for-gollum-trailer",
+    "2026-12-15T07:19:13.710Z scheduled"
+  ],
+  "episodeId": "20261215-lord-of-the-rings-hunt-for-gollum-trailer",
+  "videoId": "cHvOFhB_AKI",
+  "url": "https://youtube.com/shorts/cHvOFhB_AKI",
+  "error": null
+}

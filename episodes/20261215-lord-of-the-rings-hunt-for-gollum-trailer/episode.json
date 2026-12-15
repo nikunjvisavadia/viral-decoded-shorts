@@ -1,0 +1,250 @@
+{
+  "id": "20261215-lord-of-the-rings-hunt-for-gollum-trailer",
+  "createdAt": "2026-12-15T07:00:37.610Z",
+  "status": "published",
+  "topic": "Lord of the Rings Hunt for Gollum trailer",
+  "category": "Entertainment",
+  "title": "The Hunt for Gollum Teaser Out: Middle-Earth Returns",
+  "summary": "Warner Bros has unveiled the first teaser for The Lord of the Rings: The Hunt for Gollum. Andy Serkis directs and stars alongside Ian McKellen, Elijah Wood, and Kate Winslet as Middle-earth heads back to theatres.",
+  "description": "Warner Bros has unveiled the first teaser for The Lord of the Rings: The Hunt for Gollum. Andy Serkis directs and stars alongside Ian McKellen, Elijah Wood, and Kate Winslet as Middle-earth heads back to theatres.\n\nSources:\nWION: https://www.wionews.com/entertainment/hollywood/the-lord-of-the-rings-the-hunt-for-gollum-teaser-out-andy-serkis-directs-kate-winslet-anya-taylor-joy-jamie-dornan-join-cast-1797315681909\nMoneycontrol: https://www.moneycontrol.com/entertainment/the-lord-of-the-rings-the-hunt-for-gollum-teaser-out-andy-serkis-returns-as-gollum-in-new-middle-earth-adventure-kate-winslet-to-sing-new-ballad-article-14103972.html\nIGN India: https://in.ign.com/untitled-lord-of-the-rings-peter-jackson-project/279648/the-lord-of-the-rings-fans-react-as-the-hunt-for-gollum-teases-a-return-to-middle-earth-on-the-big-s\nWikipedia: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Hunt_for_Gollum\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Hunt for Gollum trailer",
+    "Lord of the Rings new movie",
+    "Andy Serkis Gollum",
+    "Ian McKellen Gandalf",
+    "Kate Winslet Lord of the Rings",
+    "Middle-earth return",
+    "Hunt for Gollum release date",
+    "Elijah Wood Frodo"
+  ],
+  "hashtags": [
+    "TheHuntForGollum",
+    "LordOfTheRings",
+    "MiddleEarth",
+    "AndySerkis",
+    "IanMcKellen",
+    "KateWinslet",
+    "LOTR"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S3",
+    "S5",
+    "S7"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Middle-earth is officially heading back to cinema halls after more than twelve years.",
+      "show": "Middle-earth Returns",
+      "emoji": "🗡️",
+      "visual": "foggy mountain landscape",
+      "picture": "A lone cloaked traveller standing atop a rocky misty cliff overlooking a vast mountain valley under dramatic stormy skies.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "The first teaser for The Lord of the Rings: The Hunt for Gollum has just dropped.",
+      "show": "Teaser Drops",
+      "emoji": "🔥",
+      "visual": "cinema auditorium screen",
+      "picture": "A glowing golden ring resting on dark volcanic rock with faint glowing embers and mist surrounding the centre.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Andy Serkis is directing the adventure and returning as Gollum, set between The Hobbit and the original films.",
+      "show": "Gollum Returns",
+      "emoji": "👀",
+      "visual": "dark cave interior",
+      "picture": "A dark cavern filled with glowing green moss and water reflections with a crouched shadowy silhouette in the centre.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "The trailer welcomes back Ian McKellen and Elijah Wood, alongside new additions Kate Winslet and Jamie Dornan.",
+      "show": "Star Cast",
+      "emoji": "⭐",
+      "visual": "medieval stone castle",
+      "picture": "Four silhouettes of fantasy adventurers standing in a row against an ancient stone archway lit by torchlight.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Returning legends",
+        "New superstars"
+      ],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "The previous six Middle-earth films conquered global box offices, earning close to six billion dollars worldwide.",
+      "show": "Box Office Glory",
+      "emoji": "🏆",
+      "visual": "glowing gold coins",
+      "picture": "A glittering treasure chamber filled with overflowing golden goblets and shimmering ancient treasures under warm light.",
+      "statValue": "$6B",
+      "statLabel": "Middle-earth box office total",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "The new movie is officially scheduled to release in theatres on December 17, 2027.",
+      "show": "December 2027",
+      "emoji": "📅",
+      "visual": "calendar clock ticking",
+      "picture": "An ancient stone sundial illuminated by a shaft of golden sunlight in the centre of a tranquil courtyard.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Will you be watching this fantasy epic in theatres? Drop your thoughts below, and follow for more updates.",
+      "show": "Are You Watching?",
+      "emoji": "💬",
+      "visual": "crowd cheering theatre",
+      "picture": "A silhouette of an excited cinema audience looking up at a massive illuminated screen in a modern hall.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Why are Indian viewers excited about the new Lord of the Rings trailer?",
+  "whyNow": "The official teaser featuring Kate Winslet and Anya Taylor-Joy just launched and is trending on YouTube and Indian entertainment news. [C11][C12]",
+  "writtenBy": "Gemini gemini-3.8-flash",
+  "research": {
+    "query": "Hunt for Gollum trailer",
+    "trend": {
+      "title": "The Lord Of The Rings - The Hunt For Gollum Trailer: Kate Winslet, Anya Taylor-Joy Arrive In Middle-Earth",
+      "kind": "news:entertainment",
+      "detail": "entertainment news, NDTV, 3h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Kate Winslet and Anya Taylor Joy",
+        "publisher": "WION",
+        "date": "2026-12-14T22:33:00.000Z",
+        "url": "https://www.wionews.com/entertainment/hollywood/the-lord-of-the-rings-the-hunt-for-gollum-teaser-out-andy-serkis-directs-kate-winslet-anya-taylor-joy-jamie-dornan-join-cast-1797315681909"
+      },
+      {
+        "id": "S2",
+        "title": "The Lord of the Rings: The Hunt for Gollum trailer out; confirms box office clash with Avengers: Secret Wars",
+        "publisher": "MensXP on MSN",
+        "date": "2026-12-14T21:51:52.000Z",
+        "url": "https://www.msn.com/en-in/entertainment/movies/the-lord-of-the-rings-the-hunt-for-gollum-trailer-out-confirms-box-office-clash-with-avengers-secret-wars/ar-AA2jzF4r"
+      },
+      {
+        "id": "S3",
+        "title": "The Lord of the Rings: The Hunt for Gollum teaser out: Andy Serkis returns as Gollum in new Middle-earth adventure, Kate Winslet to sing new ballad",
+        "publisher": "Moneycontrol",
+        "date": "2026-12-14T19:27:00.000Z",
+        "url": "https://www.moneycontrol.com/entertainment/the-lord-of-the-rings-the-hunt-for-gollum-teaser-out-andy-serkis-returns-as-gollum-in-new-middle-earth-adventure-kate-winslet-to-sing-new-ballad-article-14103972.html"
+      },
+      {
+        "id": "S4",
+        "title": "First teaser trailer for \"The Lord of the Rings: The Hunt for Gollum\" released - VIDEO",
+        "publisher": "1news.az",
+        "date": "2026-12-14T16:00:00.000Z",
+        "url": "https://1news.az/en/news/20261215101510834-First-teaser-trailer-for-The-Lord-of-the-Rings-The-Hunt-for-Gollum-released-VIDEO"
+      },
+      {
+        "id": "S5",
+        "title": "The Lord of the Rings Fans React as The Hunt for Gollum Teases a Return to Middle-earth on the Big Screen",
+        "publisher": "IGN India",
+        "date": "2026-12-14T15:49:00.000Z",
+        "url": "https://in.ign.com/untitled-lord-of-the-rings-peter-jackson-project/279648/the-lord-of-the-rings-fans-react-as-the-hunt-for-gollum-teases-a-return-to-middle-earth-on-the-big-s"
+      },
+      {
+        "id": "S6",
+        "title": "The Hunt For Gollum Teaser: Kate Winslet, Jamie Dornan & Ian McKellen Storm Back Into Middle-Earth",
+        "publisher": "Outlook India",
+        "date": "2026-12-14T14:11:00.000Z",
+        "url": "https://www.outlookindia.com/art-entertainment/the-hunt-for-gollum-teaser-kate-winslet-jamie-dornan-ian-mckellen-storm-back-into-middle-earth"
+      },
+      {
+        "id": "S7",
+        "title": "The Lord of the Rings: The Hunt for Gollum (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Hunt_for_Gollum"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-15T07:19:13.708Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 35.43
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 35.43
+  },
+  "reviewedAt": "2026-12-15T07:19:10.907Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "cHvOFhB_AKI",
+    "url": "https://youtube.com/shorts/cHvOFhB_AKI",
+    "privacy": "private",
+    "publishAt": "2026-12-15T07:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-15",
+    "uploadedAt": "2026-12-15T07:19:13.708Z"
+  }
+}

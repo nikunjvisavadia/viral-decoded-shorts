@@ -1366,3 +1366,61 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-15T02:29:23.569Z   uploading 10.0 MB...
 2026-12-15T02:29:24.452Z   done: https://youtube.com/shorts/HtsVZ8iT2Zc (goes public Tue, 15 Dec, 09:00 am) on channel "Viral Decoded"
 2026-12-15T02:50:00.217Z Slot Tue, 15 Dec, 09:00 am: this slot is already published.
+2026-12-15T07:00:37.474Z 
+=== Slot Tue, 15 Dec, 01:00 pm ===
+2026-12-15T07:00:37.475Z --- attempt 1 of 4
+2026-12-15T07:00:37.610Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-15T07:00:37.611Z Collecting trends...
+2026-12-15T07:00:39.787Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-15T07:00:39.787Z   40 candidate topics kept, 18 filtered out as sensitive or already covered
+2026-12-15T07:02:02.035Z   Gemini gemini-4-hydrogen could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-15T07:03:04.227Z   Gemini gemini-3.8-flash could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-15T07:05:46.174Z   topics picked by OpenRouter nvidia/nemotron-3.5-super-vl:free: Lord of the Rings Hunt for Gollum trailer | Shah Rukh Khan King trailer release date | Sunil Gavaskar on IPL without overseas stars
+2026-12-15T07:05:46.174Z Topic: Lord of the Rings Hunt for Gollum trailer
+2026-12-15T07:05:46.765Z   fact pack: 1 sources (0 full articles, plus Wikipedia)
+2026-12-15T07:05:46.765Z   too little news for "Hunt for Gollum trailer"
+2026-12-15T07:05:55.660Z   fact pack: 7 sources (2 full articles, plus Wikipedia)
+2026-12-15T07:06:50.812Z   Gemini gemini-4-hydrogen could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-15T07:11:00.595Z   script by Gemini gemini-3.8-flash: 114 words
+2026-12-15T07:11:29.482Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 problem(s)
+2026-12-15T07:11:29.482Z   rewriting to fix them...
+2026-12-15T07:13:28.639Z   Gemini gemini-4-hydrogen could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-15T07:16:15.851Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-15T07:16:15.851Z AI usage: OpenRouter nvidia/nemotron-3.5-super-vl:free: 3 requests, 9,504 tokens in, 12,022 out; Gemini gemini-3.8-flash: 2 requests, 6,907 tokens in, 2,256 out (all free tiers, $0)
+2026-12-15T07:16:15.853Z Script saved: 20261215-lord-of-the-rings-hunt-for-gollum-trailer (112 words, written by Gemini gemini-3.8-flash, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-15T07:16:15.853Z Recording the narration for 20261215-lord-of-the-rings-hunt-for-gollum-trailer...
+2026-12-15T07:16:31.265Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-15T07:16:37.684Z   Google voice gemini-3.8-flash-tts said 19 words that are not in the script, in the middle of it; asking again
+2026-12-15T07:16:53.902Z   cut 26 words read before the script: "Middle -earth is officially heading back to a young Indian presenter on a trending news YouTube shot, energetic and upbeat, clear Indian English accent, Brisk b"
+2026-12-15T07:16:53.903Z   Google voice gemini-3.8-flash-tts (Kore): 34.0s, 96% of words recognised
+2026-12-15T07:16:53.904Z   scene 1/7: 3.8s
+2026-12-15T07:16:53.905Z   scene 2/7: 4.0s
+2026-12-15T07:16:53.906Z   scene 3/7: 5.2s
+2026-12-15T07:16:53.906Z   scene 4/7: 5.3s
+2026-12-15T07:16:53.907Z   scene 5/7: 6.1s
+2026-12-15T07:16:53.907Z   scene 6/7: 4.6s
+2026-12-15T07:16:53.907Z   scene 7/7: 4.2s
+2026-12-15T07:16:53.909Z   voice: Google gemini-3.8-flash-tts x2 (free tier, $0)
+2026-12-15T07:17:12.725Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-15T07:17:12.883Z   picture for scene 6: Cloudflare image generation failed (HTTP 429): AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (f7f29269-3fda-44cb-a5f0-7d9ea6aaf72f)
+2026-12-15T07:17:13.052Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-15T07:17:13.053Z   AI pictures: 3 of 7 made (3 from Hugging Face)
+2026-12-15T07:17:13.053Z   tip: a free Hugging Face token (HF_TOKEN) allows many more pictures a day
+2026-12-15T07:17:13.058Z Rendering the video for 20261215-lord-of-the-rings-hunt-for-gollum-trailer...
+2026-12-15T07:17:13.615Z   bundling the video project...
+2026-12-15T07:17:26.966Z   rendering 1063 frames (35.4s)...
+2026-12-15T07:17:27.213Z   0%
+2026-12-15T07:17:39.910Z   10%
+2026-12-15T07:17:52.220Z   20%
+2026-12-15T07:18:02.574Z   30%
+2026-12-15T07:18:12.884Z   40%
+2026-12-15T07:18:23.183Z   50%
+2026-12-15T07:18:33.830Z   60%
+2026-12-15T07:18:44.543Z   70%
+2026-12-15T07:18:54.439Z   80%
+2026-12-15T07:19:04.948Z   90%
+2026-12-15T07:19:10.039Z   100%
+2026-12-15T07:19:10.906Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261215-lord-of-the-rings-hunt-for-gollum-trailer/video.mp4
+2026-12-15T07:19:10.920Z Uploading 20261215-lord-of-the-rings-hunt-for-gollum-trailer: "The Hunt for Gollum Teaser Out: Middle-Earth Returns"
+2026-12-15T07:19:12.930Z   uploading 12.3 MB...
+2026-12-15T07:19:13.709Z   done: https://youtube.com/shorts/cHvOFhB_AKI (goes public Tue, 15 Dec, 01:00 pm) on channel "Viral Decoded"
