@@ -1482,3 +1482,49 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-15T21:52:42.925Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-15T22:13:10.230Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-16T01:00:35.109Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-16T02:31:09.172Z 
+=== Slot Wed, 16 Dec, 09:00 am ===
+2026-12-16T02:31:09.173Z --- attempt 1 of 4
+2026-12-16T02:31:09.279Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-16T02:31:09.280Z Collecting trends...
+2026-12-16T02:31:22.441Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, source 5 failed: HTTP 429, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-16T02:31:22.441Z   40 candidate topics kept, 24 filtered out as sensitive or already covered
+2026-12-16T02:31:32.697Z   topics picked by Gemini gemini-4-hydrogen: India Entries Miss Oscars 2027 Shortlist | OnePlus Turbo 7 Leaks 10000mAh Battery | AI Discovers New Dwarf Planet in Solar System
+2026-12-16T02:31:32.697Z Topic: India Entries Miss Oscars 2027 Shortlist
+2026-12-16T02:31:35.772Z   fact pack: 3 sources (1 full articles, plus Wikipedia)
+2026-12-16T02:31:51.576Z   script by Gemini gemini-4-hydrogen: 110 words
+2026-12-16T02:32:16.301Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-16T02:32:16.302Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 6,631 tokens in, 1,462 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 2,272 tokens in, 2,605 out (all free tiers, $0)
+2026-12-16T02:32:16.303Z Script saved: 20261216-india-entries-miss-oscars-2027-shortlist (110 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-16T02:32:16.303Z Recording the narration for 20261216-india-entries-miss-oscars-2027-shortlist...
+2026-12-16T02:32:26.728Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-16T02:32:31.469Z   Google voice gemini-3.8-flash-tts (Kore): 38.4s, 100% of words recognised
+2026-12-16T02:32:31.470Z   scene 1/7: 4.7s
+2026-12-16T02:32:31.470Z   scene 2/7: 6.3s
+2026-12-16T02:32:31.471Z   scene 3/7: 4.7s
+2026-12-16T02:32:31.471Z   scene 4/7: 5.7s
+2026-12-16T02:32:31.472Z   scene 5/7: 5.3s
+2026-12-16T02:32:31.472Z   scene 6/7: 6.1s
+2026-12-16T02:32:31.472Z   scene 7/7: 4.5s
+2026-12-16T02:32:31.474Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-16T02:32:44.827Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-16T02:32:48.004Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-16T02:32:57.657Z   AI pictures: 7 of 7 made (3 from Hugging Face, 4 from Cloudflare)
+2026-12-16T02:32:57.658Z Rendering the video for 20261216-india-entries-miss-oscars-2027-shortlist...
+2026-12-16T02:32:57.833Z   bundling the video project...
+2026-12-16T02:33:08.484Z   rendering 1186 frames (39.5s)...
+2026-12-16T02:33:08.688Z   0%
+2026-12-16T02:33:18.625Z   10%
+2026-12-16T02:33:30.135Z   20%
+2026-12-16T02:33:39.844Z   30%
+2026-12-16T02:33:49.591Z   40%
+2026-12-16T02:33:58.751Z   50%
+2026-12-16T02:34:08.420Z   60%
+2026-12-16T02:34:18.185Z   70%
+2026-12-16T02:34:27.113Z   80%
+2026-12-16T02:34:36.554Z   90%
+2026-12-16T02:34:41.185Z   100%
+2026-12-16T02:34:41.836Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261216-india-entries-miss-oscars-2027-shortlist/video.mp4
+2026-12-16T02:34:41.845Z Uploading 20261216-india-entries-miss-oscars-2027-shortlist: "Three Indian films miss Oscars 2027 shortlist, three advance"
+2026-12-16T02:34:43.485Z   uploading 12.8 MB...
+2026-12-16T02:34:44.226Z   done: https://youtube.com/shorts/G8ulz_v-5SY (goes public Wed, 16 Dec, 09:00 am) on channel "Viral Decoded"

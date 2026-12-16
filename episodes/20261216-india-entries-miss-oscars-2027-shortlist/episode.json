@@ -1,0 +1,221 @@
+{
+  "id": "20261216-india-entries-miss-oscars-2027-shortlist",
+  "createdAt": "2026-12-16T02:31:09.279Z",
+  "status": "published",
+  "topic": "India Entries Miss Oscars 2027 Shortlist",
+  "category": "Film & Animation",
+  "title": "Three Indian films miss Oscars 2027 shortlist, three advance",
+  "summary": "Ramayana, Angh, and Gondhal failed to make the Oscars 2027 shortlist announced on December 15, 2026. However, three Indian live-action short films—Getar Hero, The Dragon Letter, and We Were Here—secured spots and moved closer to final nominations.",
+  "description": "Ramayana, Angh, and Gondhal failed to make the Oscars 2027 shortlist announced on December 15, 2026. However, three Indian live-action short films—Getar Hero, The Dragon Letter, and We Were Here—secured spots and moved closer to final nominations.\n\nSources:\nIndia TV News: https://www.indiatvnews.com/entertainment/hollywood/oscars-2027-indian-short-films-getar-hero-dragon-letter-and-we-were-here-shortlisted-anurag-kashyap-reacts-2026-12-16-1061979\nIndia Today on MSN: https://www.msn.com/en-in/news/other/oscars-2027-odyssey-makes-the-cut-indias-gondhal-angh-and-ramayana-miss-shortlist/ar-AA2jDvUU\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Oscars 2027",
+    "99th Academy Awards",
+    "Indian films Oscars",
+    "Ramayana Oscars",
+    "Getar Hero",
+    "The Dragon Letter",
+    "We Were Here",
+    "Anurag Kashyap"
+  ],
+  "hashtags": [
+    "Oscars2027",
+    "AcademyAwards",
+    "GetarHero",
+    "TheDragonLetter",
+    "WeWereHere",
+    "Ramayana",
+    "IndianCinema"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Three big Indian films just missed the Oscars 2027 shortlist, but three others made it.",
+      "show": "Oscars 2027 Shocker",
+      "emoji": "🎬",
+      "visual": "cinema spotlight stage",
+      "picture": "A dramatic golden spotlight shining onto an empty dark cinema stage with velvet curtains in the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "On December 15, the Academy revealed that Ramayana, Angh, and Gondhal failed to reach the nomination voting stage.",
+      "show": "Missed The Cut",
+      "emoji": "😔",
+      "visual": "empty movie theater",
+      "picture": "Rows of empty red velvet cinema seats under dim overhead lights in the centre of a quiet theater.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "The Academy announced shortlists across 12 categories for the 99th Academy Awards.",
+      "show": "12 Oscar Categories",
+      "emoji": "🏆",
+      "visual": "gold trophy stage",
+      "picture": "A gleaming golden award statue standing in the centre of a softly lit dark stage surrounded by warm bokeh lights.",
+      "statValue": "12",
+      "statLabel": "Oscars 2027 shortlist categories",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "While those bigger titles missed out, three Indian live-action short films actually secured spots on the list.",
+      "show": "Short Films Advance",
+      "emoji": "✨",
+      "visual": "film reel light",
+      "picture": "A classic silver film reel glowing under a warm studio light in the centre of a dark editing room.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "Getar Hero, The Dragon Letter, and We Were Here are now competing for final nominations.",
+      "show": "Three Indian Shortlists",
+      "emoji": "🎥",
+      "visual": "movie camera lens",
+      "picture": "A professional cinema camera lens reflecting warm golden studio lights in the centre of a dark film set.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Getar Hero",
+        "The Dragon Letter",
+        "We Were Here"
+      ],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Filmmaker Anurag Kashyap even celebrated their achievement online, cheering the makers one step closer to an Oscar.",
+      "show": "One Step Closer",
+      "emoji": "👏",
+      "visual": "audience clapping theater",
+      "picture": "Silhouettes of an excited audience clapping together in front of a glowing blank cinema screen in the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Which of these three Indian short films are you rooting for? Follow for more trending updates.",
+      "show": "Rooting For India?",
+      "emoji": "👇",
+      "visual": "red carpet lights",
+      "picture": "A bright red carpet lined with glowing golden stanchions and camera flashes in the centre of an awards night entrance.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-7.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Which Indian films missed the Oscars 2027 shortlist and which story actually advanced?",
+  "whyNow": "The Oscars 2027 shortlists were announced hours ago, trending across Indian entertainment and top news as major entries like Ramayana failed to make the cut.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Oscars 2027 shortlist India Ramayana",
+    "trend": {
+      "title": "Oscars 2027 shortlist: India's 'Ramayana', 'Gondhal', 'Angh' fail to make cut; 'We Were Here' advances wi",
+      "kind": "news:entertainment",
+      "detail": "entertainment news, The Times of India, 4h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Oscars 2027: Indian short films Getar Hero, Dragon Letter and We Were Here shortlisted; Anurag Kashyap reacts",
+        "publisher": "India TV News",
+        "date": "2026-12-15T17:52:00.000Z",
+        "url": "https://www.indiatvnews.com/entertainment/hollywood/oscars-2027-indian-short-films-getar-hero-dragon-letter-and-we-were-here-shortlisted-anurag-kashyap-reacts-2026-12-16-1061979"
+      },
+      {
+        "id": "S2",
+        "title": "Oscars 2027: Odyssey makes the cut, India's Gondhal, Angh and Ramayana miss shortlist",
+        "publisher": "India Today on MSN",
+        "date": "2026-12-15T16:25:50.000Z",
+        "url": "https://www.msn.com/en-in/news/other/oscars-2027-odyssey-makes-the-cut-indias-gondhal-angh-and-ramayana-miss-shortlist/ar-AA2jDvUU"
+      },
+      {
+        "id": "S3",
+        "title": "La bola negra (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/La_bola_negra"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-16T02:34:44.224Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 39.53
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 39.53
+  },
+  "reviewedAt": "2026-12-16T02:34:41.837Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "G8ulz_v-5SY",
+    "url": "https://youtube.com/shorts/G8ulz_v-5SY",
+    "privacy": "private",
+    "publishAt": "2026-12-16T03:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-16",
+    "uploadedAt": "2026-12-16T02:34:44.224Z"
+  }
+}
