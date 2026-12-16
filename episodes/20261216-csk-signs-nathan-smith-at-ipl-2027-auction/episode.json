@@ -1,0 +1,237 @@
+{
+  "id": "20261216-csk-signs-nathan-smith-at-ipl-2027-auction",
+  "createdAt": "2026-12-16T07:00:35.312Z",
+  "status": "published",
+  "topic": "CSK Signs Nathan Smith at IPL 2027 Auction",
+  "category": "Sports",
+  "title": "Why CSK Signed Nathan Smith for 2 Crore at IPL 2027 Auction",
+  "summary": "Chennai Super Kings signed New Zealand all-rounder Nathan Smith for 2 crore rupees at the IPL 2027 auction in Goa. After three straight seasons without playoffs and key pacers traded away, here is why CSK picked him for their rebuild.",
+  "description": "Chennai Super Kings signed New Zealand all-rounder Nathan Smith for 2 crore rupees at the IPL 2027 auction in Goa. After three straight seasons without playoffs and key pacers traded away, here is why CSK picked him for their rebuild.\n\nSources:\nSportstar: https://sportstar.thehindu.com/cricket/ipl/ipl-news/csk-live-updates-ipl-auction-2027-list-of-players-bought-slots-purse-remaining/article71819526.ece\nIPL: https://www.iplt20.com/videos/s-nathan-smith-joins-the-tata-ipl-he-goes-to-csk-for-inr-2-crore-hcercq\nHindustan Times: https://www.hindustantimes.com/cricket/life-after-ms-dhoni-how-chennai-super-kings-can-use-28-05-crore-to-engineer-a-revival-at-the-ipl-2027-auction-101797330831460.html\nWikipedia: https://en.wikipedia.org/wiki/Nathan_Smith_(New_Zealand_cricketer)\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "CSK",
+    "Nathan Smith",
+    "IPL 2027 Auction",
+    "Chennai Super Kings",
+    "IPL Auction",
+    "Cricket",
+    "MS Dhoni",
+    "Zaheer Khan"
+  ],
+  "hashtags": [
+    "NathanSmith",
+    "CSK",
+    "ChennaiSuperKings",
+    "IPLAuction2027",
+    "IPL2027",
+    "TataIPL",
+    "Cricket"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S5"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Why did C S K spend 2 crore rupees on a New Zealand all-rounder?",
+      "show": "2 CRORE SURPRISE",
+      "emoji": "🏏",
+      "visual": "cricket stadium night",
+      "picture": "A dramatic night view of a glowing cricket stadium from behind the boundary, with bright floodlights illuminating the green pitch in the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "At the I P L 2027 auction in Goa, Chennai Super Kings signed Nathan Smith for 2 crore rupees.",
+      "show": "CSK SIGNS SMITH",
+      "emoji": "🔨",
+      "visual": "wooden auction gavel",
+      "picture": "A polished wooden auction gavel resting on a dark table under a warm golden spotlight in the centre of the frame, with blurred silhouettes of a crowd behind it.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Born in 1998, Smith bowls right-arm medium-fast and bats right-handed for New Zealand.",
+      "show": "WHO IS SMITH?",
+      "emoji": "⚡",
+      "visual": "cricket ball bowling",
+      "picture": "A shiny red cricket ball flying through the air towards wooden stumps in the centre of the frame, with a blurred green cricket field behind it.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "Chennai is rebuilding after 3 straight seasons without playoffs, and their first season without M S Dhoni as a player.",
+      "show": "TIME TO REBUILD",
+      "emoji": "🔄",
+      "visual": "empty stadium seats",
+      "picture": "A quiet cricket ground at dusk with golden light shining over the empty pitch in the centre of the frame, showing a mood of transition and a fresh start.",
+      "statValue": "3",
+      "statLabel": "straight seasons without playoffs",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "After trading Khaleel Ahmed and Nathan Ellis, Chennai needed pace bowling, Powerplay wickets, and middle-overs batting.",
+      "show": "WHAT CSK NEEDED",
+      "emoji": "🎯",
+      "visual": "cricket pitch stumps",
+      "picture": "Three wooden cricket stumps with bails on top standing tall in the centre of the frame, lit by bright stadium floodlights against a dark night sky.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Pace bowling",
+        "Powerplay wickets",
+        "Middle-overs batting"
+      ],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Alongside Avesh Khan at 3.20 crore rupees, Smith gives coach Zaheer Khan a fresh pace option.",
+      "show": "NEW PACE ATTACK",
+      "emoji": "🔥",
+      "visual": "cricket players celebrating",
+      "picture": "Silhouettes of two cricket players in plain dark training kits bumping fists in the centre of a sunlit pitch, with blurred stadium stands in the background.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Can Nathan Smith help Chennai bounce back in 2027? Comment below, and follow for more I P L updates.",
+      "show": "COMMENT & FOLLOW",
+      "emoji": "💬",
+      "visual": "cheering sports crowd",
+      "picture": "A vibrant stadium crowd seen from behind waving their hands in the air under bright yellow and orange lights, creating an energetic atmosphere in the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Who is Nathan Smith and why did Chennai Super Kings sign him for 2 crore rupees?",
+  "whyNow": "Cricket fans across India are searching for Nathan Smith after Chennai Super Kings signed him for 2 crore rupees at the IPL 2027 auction today.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Nathan Smith CSK IPL 2027",
+    "trend": {
+      "title": "nethan smith",
+      "kind": "search",
+      "detail": "2,000+ Google searches, started 1h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "CSK LIVE Squad updates, IPL Auction 2027: Full list of players bought by Chennai Super Kings; slots remaining, purse left",
+        "publisher": "Sportstar",
+        "date": "2026-12-15T22:42:00.000Z",
+        "url": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/csk-live-updates-ipl-auction-2027-list-of-players-bought-slots-purse-remaining/article71819526.ece"
+      },
+      {
+        "id": "S2",
+        "title": "Nathan Smith joins the TATA IPL: He goes to CSK for INR 2 Crore",
+        "publisher": "IPL",
+        "date": null,
+        "url": "https://www.iplt20.com/videos/s-nathan-smith-joins-the-tata-ipl-he-goes-to-csk-for-inr-2-crore-hcercq"
+      },
+      {
+        "id": "S3",
+        "title": "Life after MS Dhoni: How Chennai Super Kings can use ₹28.05 crore to engineer a revival at the IPL 2027 auction | Cricket",
+        "publisher": "Hindustan Times",
+        "date": null,
+        "url": "https://www.hindustantimes.com/cricket/life-after-ms-dhoni-how-chennai-super-kings-can-use-28-05-crore-to-engineer-a-revival-at-the-ipl-2027-auction-101797330831460.html"
+      },
+      {
+        "id": "S4",
+        "title": "MS Dhoni won’t be at the auction table. Why CSK’s CEO says the squad will still have his imprint",
+        "publisher": "Telegraph India",
+        "date": null,
+        "url": "https://www.telegraphindia.com/sports/cricket/ms-dhoni-wont-be-at-the-ipl-auction-table-why-csks-ceo-says-the-squad-will-still-have-his-imprint/cid/2194531"
+      },
+      {
+        "id": "S5",
+        "title": "Nathan Smith (New Zealand cricketer) (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Nathan_Smith_(New_Zealand_cricketer)"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-16T07:05:00.227Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 39.81
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 39.83
+  },
+  "reviewedAt": "2026-12-16T07:04:56.069Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "YUJvJTQ0IIg",
+    "url": "https://youtube.com/shorts/YUJvJTQ0IIg",
+    "privacy": "private",
+    "publishAt": "2026-12-16T07:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-16",
+    "uploadedAt": "2026-12-16T07:05:00.226Z"
+  }
+}

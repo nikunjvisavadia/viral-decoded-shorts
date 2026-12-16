@@ -1531,3 +1531,52 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-16T02:41:00.669Z Slot Wed, 16 Dec, 09:00 am: this slot is already published.
 2026-12-16T05:08:11.660Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-16T05:16:54.194Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-16T07:00:35.086Z 
+=== Slot Wed, 16 Dec, 01:00 pm ===
+2026-12-16T07:00:35.086Z --- attempt 1 of 4
+2026-12-16T07:00:35.313Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-16T07:00:35.313Z Collecting trends...
+2026-12-16T07:00:37.369Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-16T07:00:37.369Z   40 candidate topics kept, 24 filtered out as sensitive or already covered
+2026-12-16T07:00:55.804Z   topics picked by Gemini gemini-4-hydrogen: CSK Signs Nathan Smith at IPL 2027 Auction | Apple Fixes 283 Security Flaws in iOS 27.3 | NASA Roman Space Telescope Reaches L2 Orbit
+2026-12-16T07:00:55.804Z Topic: CSK Signs Nathan Smith at IPL 2027 Auction
+2026-12-16T07:01:04.194Z   fact pack: 5 sources (3 full articles, plus Wikipedia)
+2026-12-16T07:02:38.219Z   script by Gemini gemini-4-hydrogen: 117 words
+2026-12-16T07:03:01.358Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-16T07:03:01.359Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 7,606 tokens in, 1,537 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 3,175 tokens in, 2,765 out (all free tiers, $0)
+2026-12-16T07:03:01.360Z Script saved: 20261216-csk-signs-nathan-smith-at-ipl-2027-auction (117 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-16T07:03:01.361Z Recording the narration for 20261216-csk-signs-nathan-smith-at-ipl-2027-auction...
+2026-12-16T07:03:13.895Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-16T07:03:17.705Z   cut 22 words read before the script: "Read this like a young Indian presenter on a trending news YouTube short. Energetic and upbeat, clear Indian English accent, brisk pace."
+2026-12-16T07:03:17.706Z   Google voice gemini-3.8-flash-tts (Kore): 39.3s, 85% of words recognised
+2026-12-16T07:03:17.707Z   scene 1/7: 3.8s
+2026-12-16T07:03:17.708Z   scene 2/7: 5.6s
+2026-12-16T07:03:17.708Z   scene 3/7: 5.2s
+2026-12-16T07:03:17.709Z   scene 4/7: 5.4s
+2026-12-16T07:03:17.709Z   scene 5/7: 6.3s
+2026-12-16T07:03:17.709Z   scene 6/7: 6.0s
+2026-12-16T07:03:17.709Z   scene 7/7: 5.4s
+2026-12-16T07:03:17.710Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-16T07:03:31.804Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-16T07:03:32.005Z   picture for scene 6: Cloudflare image generation failed (HTTP 429): AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (012a5872-9518-49f2-9aae-a6d93fadd439)
+2026-12-16T07:03:32.131Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-16T07:03:32.132Z   AI pictures: 3 of 7 made (3 from Hugging Face)
+2026-12-16T07:03:32.132Z   tip: a free Hugging Face token (HF_TOKEN) allows many more pictures a day
+2026-12-16T07:03:32.133Z Rendering the video for 20261216-csk-signs-nathan-smith-at-ipl-2027-auction...
+2026-12-16T07:03:32.422Z   bundling the video project...
+2026-12-16T07:03:42.438Z   rendering 1195 frames (39.8s)...
+2026-12-16T07:03:42.644Z   0%
+2026-12-16T07:03:50.613Z   10%
+2026-12-16T07:03:58.857Z   20%
+2026-12-16T07:04:06.628Z   30%
+2026-12-16T07:04:14.305Z   40%
+2026-12-16T07:04:21.682Z   50%
+2026-12-16T07:04:29.153Z   60%
+2026-12-16T07:04:36.661Z   70%
+2026-12-16T07:04:44.106Z   80%
+2026-12-16T07:04:51.668Z   90%
+2026-12-16T07:04:55.463Z   100%
+2026-12-16T07:04:56.068Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261216-csk-signs-nathan-smith-at-ipl-2027-auction/video.mp4
+2026-12-16T07:04:56.080Z Uploading 20261216-csk-signs-nathan-smith-at-ipl-2027-auction: "Why CSK Signed Nathan Smith for 2 Crore at IPL 2027 Auction"
+2026-12-16T07:04:57.854Z   uploading 12.7 MB...
+2026-12-16T07:05:00.228Z   done: https://youtube.com/shorts/YUJvJTQ0IIg (goes public Wed, 16 Dec, 01:00 pm) on channel "Viral Decoded"
