@@ -1,0 +1,182 @@
+{
+  "id": "20261217-avengers-doomsday-gets-lowest-marvel-critics-sco",
+  "createdAt": "2026-12-17T07:00:30.840Z",
+  "status": "published",
+  "topic": "Avengers Doomsday Gets Lowest Marvel Critics Score Ever",
+  "category": "Entertainment",
+  "title": "why avengers doomsday got the lowest marvel score ever",
+  "summary": "Avengers Doomsday has received a historic low rating on Rotten Tomatoes. We look at why critics are divided over the biggest movie of the year.",
+  "description": "Avengers Doomsday has received a historic low rating on Rotten Tomatoes. We look at why critics are divided over the biggest movie of the year.\n\nSources:\nThe Indian Express: https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-mcu-lowest-rated-ever-at-44-rotten-tomatoes-worst-reviewed-marvel-films-11009382/\nWION on MSN: https://www.msn.com/en-in/news/other/avengers-doomsday-first-reactions-are-in-soulless-convoluted-plot-or-marvel-s-next-big-spectacle/ar-AA2jF8W9?ocid=BingNewsVerp\nWikipedia: https://en.wikipedia.org/wiki/Avengers%3A_Doomsday\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Avengers Doomsday",
+    "Marvel",
+    "MCU",
+    "Rotten Tomatoes",
+    "Robert Downey Jr",
+    "movie news"
+  ],
+  "hashtags": [
+    "AvengersDoomsday",
+    "MarvelCinematicUniverse",
+    "RottenTomatoes",
+    "RobertDowneyJr",
+    "MovieReviews"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Did you know the new Avengers movie just landed the lowest score in Marvel history?",
+      "show": "lowest score ever",
+      "emoji": "📉",
+      "visual": "movie theater glowing",
+      "picture": "A glowing digital percentage sign floats in the center of a dark cinema hall, surrounded by dramatic stage lighting and deep shadows.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "Avengers Doomsday has opened with a forty four percent score on Rotten Tomatoes.",
+      "show": "forty four percent",
+      "emoji": "📊",
+      "visual": "percentage on screen",
+      "picture": "A large digital number glowing brightly in the middle of a dark room, with small abstract sparks floating in the background.",
+      "statValue": "44%",
+      "statLabel": "Tomatometer score",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "This huge release brings back Robert Downey Junior to the universe, but this time playing the villain Doctor Doom.",
+      "show": "return of the star",
+      "emoji": "🦹‍♂️",
+      "visual": "dramatic stage light",
+      "picture": "A mysterious metallic mask sits on a pedestal in the center of a smoky stage lit by a single bright spotlight from above.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Critics say the plot is too crowded and feels more like an extended trailer for the next sequel.",
+      "show": "mixed reactions",
+      "emoji": "💬",
+      "visual": "crowded city street",
+      "picture": "Silhouettes of many people walking in opposite directions past a glowing streetlamp in the center of a foggy street at night.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Will this low score stop you from watching it in theatres? Tell us in the comments and hit follow.",
+      "show": "share your thoughts",
+      "emoji": "🍿",
+      "visual": "popcorn bucket glowing",
+      "picture": "A single red bucket of popcorn rests in the center of a warm, softly lit table with blurred cinematic lights behind it.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Why are critics giving Avengers: Doomsday the lowest score in Marvel history despite huge box office hype?",
+  "whyNow": "It is trending in entertainment news today after the film dropped to the lowest critics score of any Marvel movie on record.",
+  "writtenBy": "Gemini gemini-3.5-flash-lite",
+  "research": {
+    "query": "Avengers Doomsday lowest critics score",
+    "trend": {
+      "title": "‘Avengers: Doomsday’ Falls to Lowest Critics’ Score of Any Marvel Movie Ever",
+      "kind": "news:entertainment",
+      "detail": "entertainment news, IMDb, 6h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Avengers: Doomsday is MCU’s lowest-rated ever at 44%; here are worst-reviewed Marvel films",
+        "publisher": "The Indian Express",
+        "date": "2026-12-16T22:26:00.000Z",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-mcu-lowest-rated-ever-at-44-rotten-tomatoes-worst-reviewed-marvel-films-11009382/"
+      },
+      {
+        "id": "S2",
+        "title": "Avengers: Doomsday first reactions are in - soulless, convoluted plot or Marvel’s next big spectacle?",
+        "publisher": "WION on MSN",
+        "date": "2026-12-16T00:07:00.000Z",
+        "url": "https://www.msn.com/en-in/news/other/avengers-doomsday-first-reactions-are-in-soulless-convoluted-plot-or-marvel-s-next-big-spectacle/ar-AA2jF8W9?ocid=BingNewsVerp"
+      },
+      {
+        "id": "S3",
+        "title": "Avengers: Doomsday (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-17T07:14:14.050Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 22.56
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 22.57
+  },
+  "reviewedAt": "2026-12-17T07:14:10.366Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "IXF97F8kLTY",
+    "url": "https://youtube.com/shorts/IXF97F8kLTY",
+    "privacy": "private",
+    "publishAt": "2026-12-17T07:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-17",
+    "uploadedAt": "2026-12-17T07:14:14.049Z"
+  }
+}
