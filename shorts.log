@@ -1664,3 +1664,54 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-17T19:10:22.862Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-17T19:24:14.897Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-18T01:00:29.641Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-18T07:00:31.158Z Missed slot(s) with no run: Fri, 18 Dec, 09:00 am
+2026-12-18T07:00:32.520Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
+2026-12-18T07:00:32.522Z 
+=== Slot Fri, 18 Dec, 01:00 pm ===
+2026-12-18T07:00:32.522Z --- attempt 1 of 4
+2026-12-18T07:00:32.694Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-18T07:00:32.694Z Collecting trends...
+2026-12-18T07:00:34.850Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-18T07:00:34.850Z   40 candidate topics kept, 20 filtered out as sensitive or already covered
+2026-12-18T07:01:00.054Z   topics picked by Gemini gemini-4-hydrogen: Apple Expands Self Service Repair Program to India | Rakshitta Ravi Becomes India's New Women's Chess Champion | Big Winners at the Filmfare OTT Awards 2026
+2026-12-18T07:01:00.054Z Topic: Apple Expands Self Service Repair Program to India
+2026-12-18T07:01:14.069Z   fact pack: 7 sources (3 full articles, plus Wikipedia)
+2026-12-18T07:01:27.166Z   script by Gemini gemini-4-hydrogen: 113 words
+2026-12-18T07:02:37.682Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: 2 problem(s)
+2026-12-18T07:02:37.682Z   rewriting to fix them...
+2026-12-18T07:03:44.617Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-18T07:03:44.618Z AI usage: Gemini gemini-4-hydrogen: 3 requests, 12,808 tokens in, 2,504 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 2 requests, 6,783 tokens in, 7,418 out (all free tiers, $0)
+2026-12-18T07:03:44.619Z Script saved: 20261218-apple-expands-self-service-repair-program-to-ind (115 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-18T07:03:44.620Z Recording the narration for 20261218-apple-expands-self-service-repair-program-to-ind...
+2026-12-18T07:03:57.178Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-18T07:04:02.242Z   cut 24 words read before the script: "Directors notes, read this like a young Indian presenter on a trending news YouTube shot, energetic and upbeat, clear Indian English accent, brisk pace."
+2026-12-18T07:04:02.243Z   Google voice gemini-3.8-flash-tts (Kore): 36.1s, 99% of words recognised
+2026-12-18T07:04:02.245Z   scene 1/7: 3.2s
+2026-12-18T07:04:02.245Z   scene 2/7: 5.9s
+2026-12-18T07:04:02.246Z   scene 3/7: 5.9s
+2026-12-18T07:04:02.246Z   scene 4/7: 5.3s
+2026-12-18T07:04:02.247Z   scene 5/7: 5.6s
+2026-12-18T07:04:02.248Z   scene 6/7: 3.4s
+2026-12-18T07:04:02.248Z   scene 7/7: 3.3s
+2026-12-18T07:04:02.249Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-18T07:04:15.700Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-18T07:04:20.900Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-18T07:04:42.057Z   AI pictures: 7 of 7 made (3 from Hugging Face, 4 from Cloudflare)
+2026-12-18T07:04:42.058Z Rendering the video for 20261218-apple-expands-self-service-repair-program-to-ind...
+2026-12-18T07:04:42.254Z   bundling the video project...
+2026-12-18T07:04:52.629Z   rendering 1047 frames (34.9s)...
+2026-12-18T07:04:52.835Z   0%
+2026-12-18T07:05:02.327Z   10%
+2026-12-18T07:05:11.757Z   20%
+2026-12-18T07:05:19.854Z   30%
+2026-12-18T07:05:28.366Z   40%
+2026-12-18T07:05:36.906Z   50%
+2026-12-18T07:05:45.230Z   60%
+2026-12-18T07:05:53.590Z   70%
+2026-12-18T07:06:01.903Z   80%
+2026-12-18T07:06:10.169Z   90%
+2026-12-18T07:06:14.415Z   100%
+2026-12-18T07:06:15.163Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261218-apple-expands-self-service-repair-program-to-ind/video.mp4
+2026-12-18T07:06:15.176Z Uploading 20261218-apple-expands-self-service-repair-program-to-ind: "Apple Self Service Repair in India: Worth It?"
+2026-12-18T07:06:16.792Z   uploading 11.8 MB...
+2026-12-18T07:06:17.489Z   done: https://youtube.com/shorts/l_Khh3LS17Y (goes public Fri, 18 Dec, 01:00 pm) on channel "Viral Decoded"

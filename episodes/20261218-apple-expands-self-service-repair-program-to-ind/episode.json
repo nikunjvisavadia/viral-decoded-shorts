@@ -1,0 +1,250 @@
+{
+  "id": "20261218-apple-expands-self-service-repair-program-to-ind",
+  "createdAt": "2026-12-18T07:00:32.693Z",
+  "status": "published",
+  "topic": "Apple Expands Self Service Repair Program to India",
+  "category": "Science & Technology",
+  "title": "Apple Self Service Repair in India: Worth It?",
+  "summary": "Apple has launched its Self Service Repair and Genuine Parts Distributor programmes in India through Servify. Here is how ordering genuine parts works, what tools cost, and why local repair shops might benefit the most.",
+  "description": "Apple has launched its Self Service Repair and Genuine Parts Distributor programmes in India through Servify. Here is how ordering genuine parts works, what tools cost, and why local repair shops might benefit the most.\n\nSources:\nTelegraph India: https://www.telegraphindia.com/business/apple-launches-self-service-repair-in-india-opens-access-to-genuine-parts-and-tools-prnt/cid/2194899\nPCQuest: https://www.pcquest.com/smartphones/apple-self-service-repair-india-iphone-parts-cost-12920264\nGizbot: https://www.gizbot.com/mobile/news/apple-self-service-repair-india-iphone-battery-display-price-servify-130449.html\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Apple Self Service Repair India",
+    "Apple genuine parts India",
+    "iPhone repair India",
+    "Servify Apple parts",
+    "Right to repair India",
+    "iPhone battery replacement cost",
+    "Apple repair tools",
+    "tech news India"
+  ],
+  "hashtags": [
+    "Apple",
+    "SelfServiceRepair",
+    "iPhoneRepair",
+    "RightToRepair",
+    "Servify",
+    "TechExplained",
+    "Smartphones"
+  ],
+  "theme": "ocean",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "You can now buy genuine Apple parts in India to fix your own iPhone.",
+      "show": "Fix Your Own iPhone",
+      "emoji": "🔧",
+      "visual": "smartphone repair desk",
+      "picture": "Close-up of a sleek modern smartphone resting in the centre of a clean wooden workbench surrounded by precision metal screwdrivers and a glowing desk lamp.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Apple launched Self Service Repair in India via Servify for supported iPhones, iPads, Macs and Studio Displays.",
+      "show": "Genuine Parts Access",
+      "emoji": "📱",
+      "visual": "electronics workshop table",
+      "picture": "A neat arrangement of a sleek laptop, a tablet, and a smartphone sitting in the centre of a bright minimalist studio desk with soft blue lighting.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "You check the official manual, order parts like batteries, displays or cameras, and for some repairs, run Apple's software tool.",
+      "show": "How It Works",
+      "emoji": "🛠️",
+      "visual": "circuit board repair",
+      "picture": "Hands wearing blue anti-static gloves carefully holding a tiny smartphone camera module in the centre of a well-lit electronics repair mat.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Check Official Manual",
+        "Order Genuine Parts",
+        "Run Software If Needed"
+      ],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "Here is the catch. An iPhone 15 battery costs 11,000 rupees, and tools are sold separately.",
+      "show": "Battery Part Price",
+      "emoji": "🔋",
+      "visual": "smartphone battery close",
+      "picture": "A sleek black lithium-ion smartphone battery resting in the centre of a dark slate surface beside a small silver precision screwdriver under soft studio light.",
+      "statValue": "₹11,000",
+      "statLabel": "iPhone 15 battery part only",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Specialised fixtures and heated display tools can cost far more than the part, making home repairs pricey.",
+      "show": "Tools Cost Extra",
+      "emoji": "💸",
+      "visual": "metal repair tools",
+      "picture": "Heavy-duty metal clamping fixtures and precision torque drivers arranged neatly in the centre of an industrial workbench under dramatic overhead lighting.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "The bigger win is for local repair shops, which can now buy original Apple parts.",
+      "show": "Original Parts Locally",
+      "emoji": "🏪",
+      "visual": "technician fixing phone",
+      "picture": "Silhouette of a skilled technician sitting at a glowing repair bench in a neighbourhood electronics workshop, carefully assembling a smartphone in the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Would you fix your phone yourself or visit a shop? Comment below and follow for more.",
+      "show": "DIY Or Shop?",
+      "emoji": "💬",
+      "visual": "person holding phone",
+      "picture": "Hands holding a repaired, gleaming smartphone in the centre of the frame against a soft out-of-focus city evening background with warm bokeh lights.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-7.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "How does Apple's Self Service Repair program work in India and what can users fix themselves?",
+  "whyNow": "Apple has just expanded its Self Service Repair program to India, giving users access to genuine parts, tools, and repair manuals.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Apple Self Service Repair India",
+    "trend": {
+      "title": "Apple's Self Service Repair program expands to India - GSMArena.com news",
+      "kind": "news:technology",
+      "detail": "technology news, GSMArena.com, 12h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Apple launches self-repair programme in India, lets users buy genuine parts and tools",
+        "publisher": "Telegraph India",
+        "date": "2026-12-17T20:12:00.000Z",
+        "url": "https://www.telegraphindia.com/business/apple-launches-self-service-repair-in-india-opens-access-to-genuine-parts-and-tools-prnt/cid/2194899"
+      },
+      {
+        "id": "S2",
+        "title": "Apple Self Service Repair in India: Can you really save money fixing your iPhone?",
+        "publisher": "PCQuest",
+        "date": "2026-12-17T19:50:00.000Z",
+        "url": "https://www.pcquest.com/smartphones/apple-self-service-repair-india-iphone-parts-cost-12920264"
+      },
+      {
+        "id": "S3",
+        "title": "Apple Self Service Repair Launched In India: iPhone Battery Costs Rs 11,000, But Tools Cost Even More",
+        "publisher": "Gizbot",
+        "date": "2026-12-17T09:00:00.000Z",
+        "url": "https://www.gizbot.com/mobile/news/apple-self-service-repair-india-iphone-battery-display-price-servify-130449.html"
+      },
+      {
+        "id": "S4",
+        "title": "Apple launches new repair programs in India",
+        "publisher": "The Hindu",
+        "date": "2026-12-17T07:53:00.000Z",
+        "url": "https://www.thehindu.com/sci-tech/technology/apple-launches-new-repair-programs-in-india/article71828111.ece"
+      },
+      {
+        "id": "S5",
+        "title": "Apple launches self-service repair in India: Check supported devices and how it works",
+        "publisher": "Times Now on MSN",
+        "date": "2026-12-17T05:01:00.000Z",
+        "url": "https://www.msn.com/en-in/technology/hardware-and-devices/apple-launches-self-service-repair-in-india-check-supported-devices-and-how-it-works/ar-AA2jMq2Q"
+      },
+      {
+        "id": "S6",
+        "title": "Right to repair: Apple expands self-service repair to India through Servify",
+        "publisher": "Business Standard",
+        "date": "2026-12-17T01:41:00.000Z",
+        "url": "https://www.business-standard.com/technology/tech-news/apple-self-service-repair-india-genuine-parts-supported-devices-126121700633_1.html"
+      },
+      {
+        "id": "S7",
+        "title": "Right to repair (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Right_to_repair"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-18T07:06:17.483Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 34.89
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 34.9
+  },
+  "reviewedAt": "2026-12-18T07:06:15.164Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "l_Khh3LS17Y",
+    "url": "https://youtube.com/shorts/l_Khh3LS17Y",
+    "privacy": "private",
+    "publishAt": "2026-12-18T07:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-18",
+    "uploadedAt": "2026-12-18T07:06:17.483Z"
+  }
+}
