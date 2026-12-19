@@ -1730,3 +1730,61 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-18T19:06:51.568Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-18T19:19:01.172Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-19T01:00:35.262Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-19T07:00:49.502Z Missed slot(s) with no run: Sat, 19 Dec, 09:00 am
+2026-12-19T07:00:50.367Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
+2026-12-19T07:00:50.369Z 
+=== Slot Sat, 19 Dec, 01:00 pm ===
+2026-12-19T07:00:50.370Z --- attempt 1 of 4
+2026-12-19T07:00:50.446Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-19T07:00:50.446Z Collecting trends...
+2026-12-19T07:00:52.404Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-19T07:00:52.404Z   40 candidate topics kept, 18 filtered out as sensitive or already covered
+2026-12-19T07:01:03.947Z   topics picked by Gemini gemini-4-hydrogen: Virat Kohli Gets Rs 462 Crore PSL Offer | Golmaal 5 Official Trailer Surges on YouTube | Google Launches New Gemini Helium AI Model
+2026-12-19T07:01:03.947Z Topic: Virat Kohli Gets Rs 462 Crore PSL Offer
+2026-12-19T07:01:04.519Z   fact pack: 6 sources (0 full articles)
+2026-12-19T07:01:04.519Z   too little news for "Virat Kohli 462 crore PSL"
+2026-12-19T07:01:04.952Z   fact pack: 6 sources (0 full articles)
+2026-12-19T07:01:04.952Z   too little news for "Virat Kohli Gets Rs 462 Crore PSL Offer"
+2026-12-19T07:01:05.418Z   fact pack: 6 sources (0 full articles)
+2026-12-19T07:01:05.418Z   too little news for "Virat Kohli Gets Rs 462 Crore Offer To Play In PSL Entire Amount Upfront"
+2026-12-19T07:01:05.418Z   not used: not enough news coverage to fact-check it
+2026-12-19T07:01:05.418Z Topic: Golmaal 5 Official Trailer Surges on YouTube
+2026-12-19T07:01:06.007Z   fact pack: 7 sources (0 full articles, plus Wikipedia)
+2026-12-19T07:01:33.448Z   script by Gemini gemini-4-hydrogen: 111 words
+2026-12-19T07:02:11.613Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-19T07:02:11.614Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 7,091 tokens in, 1,576 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 2,346 tokens in, 2,849 out (all free tiers, $0)
+2026-12-19T07:02:11.615Z Script saved: 20261219-golmaal-5-official-trailer-surges-on-youtube (111 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-19T07:02:11.615Z Recording the narration for 20261219-golmaal-5-official-trailer-surges-on-youtube...
+2026-12-19T07:02:24.197Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-19T07:02:29.376Z   cut 24 words read before the script: "Directors notes. Read this like a young Indian presenter on a trending news YouTube short. Energetic in upbeat, clear Indian English accent, brisk pace."
+2026-12-19T07:02:29.377Z   Google voice gemini-3.8-flash-tts (Kore): 36.7s, 97% of words recognised
+2026-12-19T07:02:29.378Z   scene 1/7: 7.2s
+2026-12-19T07:02:29.379Z   scene 2/7: 7.2s
+2026-12-19T07:02:29.379Z   scene 3/7: 3.7s
+2026-12-19T07:02:29.380Z   scene 4/7: 4.2s
+2026-12-19T07:02:29.380Z   scene 5/7: 5.1s
+2026-12-19T07:02:29.381Z   scene 6/7: 3.2s
+2026-12-19T07:02:29.381Z   scene 7/7: 4.2s
+2026-12-19T07:02:29.382Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-19T07:02:29.526Z   picture for scene 1: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-19T07:02:31.717Z   picture for scene 2: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-19T07:02:41.903Z   AI pictures: 4 of 7 made (4 from Cloudflare)
+2026-12-19T07:02:41.903Z   tip: a free Hugging Face token (HF_TOKEN) allows many more pictures a day
+2026-12-19T07:02:41.904Z Rendering the video for 20261219-golmaal-5-official-trailer-surges-on-youtube...
+2026-12-19T07:02:42.051Z   bundling the video project...
+2026-12-19T07:02:53.861Z   rendering 1110 frames (37.0s)...
+2026-12-19T07:02:53.997Z   0%
+2026-12-19T07:03:02.321Z   10%
+2026-12-19T07:03:09.995Z   20%
+2026-12-19T07:03:17.010Z   30%
+2026-12-19T07:03:23.954Z   40%
+2026-12-19T07:03:31.342Z   50%
+2026-12-19T07:03:38.446Z   60%
+2026-12-19T07:03:45.896Z   70%
+2026-12-19T07:03:53.310Z   80%
+2026-12-19T07:04:00.401Z   90%
+2026-12-19T07:04:04.102Z   100%
+2026-12-19T07:04:04.596Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261219-golmaal-5-official-trailer-surges-on-youtube/video.mp4
+2026-12-19T07:04:04.607Z Uploading 20261219-golmaal-5-official-trailer-surges-on-youtube: "Why everyone is talking about the Golmaal 5 trailer"
+2026-12-19T07:04:05.786Z   uploading 11.7 MB...
+2026-12-19T07:04:06.452Z   done: https://youtube.com/shorts/Uex5uY3kofs (goes public Sat, 19 Dec, 01:00 pm) on channel "Viral Decoded"
