@@ -1849,3 +1849,54 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-19T18:53:30.036Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-19T19:00:28.870Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-20T01:00:34.304Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-20T07:00:32.838Z Missed slot(s) with no run: Sun, 20 Dec, 09:00 am
+2026-12-20T07:00:34.027Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
+2026-12-20T07:00:34.028Z 
+=== Slot Sun, 20 Dec, 01:00 pm ===
+2026-12-20T07:00:34.028Z --- attempt 1 of 4
+2026-12-20T07:00:34.171Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-20T07:00:34.171Z Collecting trends...
+2026-12-20T07:00:36.358Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-20T07:00:36.359Z   40 candidate topics kept, 21 filtered out as sensitive or already covered
+2026-12-20T07:03:09.209Z   Gemini gemini-4-hydrogen could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-20T07:06:25.126Z   topics picked by Gemini gemini-3.8-flash: Shah Rukh Khan's King Official Hindi Trailer Release | Air India Flies Plane on Used Cooking Oil | Bigg Boss Season 20 Grand Finale Lineup
+2026-12-20T07:06:25.126Z Topic: Shah Rukh Khan's King Official Hindi Trailer Release
+2026-12-20T07:06:32.613Z   fact pack: 7 sources (1 full articles, plus Wikipedia)
+2026-12-20T07:08:03.009Z   Gemini gemini-4-hydrogen could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-20T07:09:11.643Z   script by Gemini gemini-3.8-flash: 108 words
+2026-12-20T07:09:26.367Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-20T07:09:26.368Z AI usage: Gemini gemini-3.8-flash: 2 requests, 5,636 tokens in, 1,458 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 2,472 tokens in, 1,521 out (all free tiers, $0)
+2026-12-20T07:09:26.369Z Script saved: 20261220-shah-rukh-khan-s-king-official-hindi-trailer-rel (108 words, written by Gemini gemini-3.8-flash, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-20T07:09:26.370Z Recording the narration for 20261220-shah-rukh-khan-s-king-official-hindi-trailer-rel...
+2026-12-20T07:09:38.901Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-20T07:09:43.060Z   cut 22 words read before the script: "Read this like a young Indian presenter on a trending news YouTube shot. Energetic and upbeat, clear Indian English accent, brisk pace."
+2026-12-20T07:09:43.061Z   Google voice gemini-3.8-flash-tts (Kore): 35.6s, 96% of words recognised
+2026-12-20T07:09:43.062Z   scene 1/7: 3.3s
+2026-12-20T07:09:43.063Z   scene 2/7: 4.9s
+2026-12-20T07:09:43.064Z   scene 3/7: 4.6s
+2026-12-20T07:09:43.064Z   scene 4/7: 5.3s
+2026-12-20T07:09:43.065Z   scene 5/7: 5.7s
+2026-12-20T07:09:43.065Z   scene 6/7: 5.1s
+2026-12-20T07:09:43.065Z   scene 7/7: 5.1s
+2026-12-20T07:09:43.066Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-20T07:09:57.283Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-20T07:09:59.225Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-20T07:10:04.621Z   AI pictures: 7 of 7 made (3 from Hugging Face, 4 from Cloudflare)
+2026-12-20T07:10:04.630Z Rendering the video for 20261220-shah-rukh-khan-s-king-official-hindi-trailer-rel...
+2026-12-20T07:10:04.841Z   bundling the video project...
+2026-12-20T07:10:13.854Z   rendering 1084 frames (36.1s)...
+2026-12-20T07:10:14.103Z   0%
+2026-12-20T07:10:23.142Z   10%
+2026-12-20T07:10:31.144Z   20%
+2026-12-20T07:10:38.877Z   30%
+2026-12-20T07:10:46.550Z   40%
+2026-12-20T07:10:53.432Z   50%
+2026-12-20T07:11:00.883Z   60%
+2026-12-20T07:11:08.659Z   70%
+2026-12-20T07:11:16.203Z   80%
+2026-12-20T07:11:23.556Z   90%
+2026-12-20T07:11:27.207Z   100%
+2026-12-20T07:11:27.953Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261220-shah-rukh-khan-s-king-official-hindi-trailer-rel/video.mp4
+2026-12-20T07:11:27.970Z Uploading 20261220-shah-rukh-khan-s-king-official-hindi-trailer-rel: "Why Shah Rukh Khan's King Trailer Is Breaking the Internet"
+2026-12-20T07:11:29.858Z   uploading 12.4 MB...
+2026-12-20T07:11:30.778Z   done: https://youtube.com/shorts/tOXW5b8syJU (goes public Sun, 20 Dec, 01:00 pm) on channel "Viral Decoded"
