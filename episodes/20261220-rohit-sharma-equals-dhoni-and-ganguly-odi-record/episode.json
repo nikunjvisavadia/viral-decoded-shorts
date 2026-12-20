@@ -1,0 +1,224 @@
+{
+  "id": "20261220-rohit-sharma-equals-dhoni-and-ganguly-odi-record",
+  "createdAt": "2026-12-20T12:44:43.396Z",
+  "status": "rendered",
+  "topic": "Rohit Sharma Equals Dhoni and Ganguly ODI Record",
+  "category": "Sports",
+  "title": "Rohit Sharma Equals Dhoni and Ganguly's ODI Record",
+  "summary": "Rohit Sharma won his seventh ODI Player of the Series award after scoring 320 runs against Sri Lanka. Here is how he matched MS Dhoni and Sourav Ganguly, and who is still ahead on India's all-time list.",
+  "description": "Rohit Sharma won his seventh ODI Player of the Series award after scoring 320 runs against Sri Lanka. Here is how he matched MS Dhoni and Sourav Ganguly, and who is still ahead on India's all-time list.\n\nSources:\nKalinga TV: https://kalingatv.com/sports/rohit-sharmaplayer-of-series-award/\nNews9Live on MSN: https://www.msn.com/en-in/sports/cricket/ind-vs-sl-rohit-sharma-equals-ms-dhoni-sourav-ganguly-s-record-with-latest-milestone/ar-AA2jYo6X\nThe Times of India: https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/rohit-sharma-equals-ms-dhoni-sourav-ganguly-in-unique-odi-record/articleshow/136890809.cms\nKhel Now: https://khelnow.com/cricket/records-broken-rohit-sharma-after-179-202612\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Rohit Sharma",
+    "MS Dhoni",
+    "Sourav Ganguly",
+    "India vs Sri Lanka",
+    "ODI Cricket",
+    "Indian Cricket Team",
+    "Virat Kohli",
+    "Sachin Tendulkar"
+  ],
+  "hashtags": [
+    "RohitSharma",
+    "INDvsSL",
+    "MSDhoni",
+    "SouravGanguly",
+    "IndianCricket",
+    "ODIRecord",
+    "ViratKohli"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Rohit Sharma just matched a massive O D I record held by Dhoni and Ganguly.",
+      "show": "7th Series Award",
+      "emoji": "🏏",
+      "visual": "cricket stadium night",
+      "picture": "A glowing golden trophy sits in the centre of a packed cricket stadium under bright floodlights at night, with blurred cheering crowds in the background.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "After scoring 320 runs against Sri Lanka, Rohit was named Player of the Series in Ahmedabad.",
+      "show": "320 Runs Scored",
+      "emoji": "🔥",
+      "visual": "cricket bat ball",
+      "picture": "A wooden cricket bat rests beside a shiny red leather ball on green stadium grass in the centre of the frame, bathed in warm evening light.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "That makes 7 Player of the Series awards in one day cricket, tying him with both former captains.",
+      "show": "Exclusive Record Tied",
+      "emoji": "🏆",
+      "visual": "golden trophy spotlight",
+      "picture": "Seven bright spotlights shine down onto the centre of an empty cricket pitch, creating a dramatic halo of light against a dark night sky.",
+      "statValue": "7th",
+      "statLabel": "ODI Player of the Series",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "India lost the first match, but Rohit smashed back to back centuries, including a massive 179.",
+      "show": "Comeback Series Win",
+      "emoji": "💥",
+      "visual": "cricket crowd cheering",
+      "picture": "Silhouettes of jubilant cricket fans raise their arms in the centre of a sunlit stadium stand as confetti drifts through the air.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "His fireworks helped India bounce back to seal the 3 match series 2 to 1.",
+      "show": "India Wins 2-1",
+      "emoji": "🎉",
+      "visual": "stadium fireworks celebration",
+      "picture": "Bright golden fireworks burst high above the centre of a round cricket stadium at night, reflecting off the lush green outfield below.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "Only two Indians sit ahead of this club now: Virat Kohli with 12, and Sachin Tendulkar with 15.",
+      "show": "Ahead on List",
+      "emoji": "📈",
+      "visual": "glowing podium steps",
+      "picture": "Three sleek glowing marble podium steps stand in the centre of a dark arena, lit from below with warm amber and blue light.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Tendulkar: 15",
+        "Kohli: 12",
+        "Rohit: 7"
+      ],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Can Rohit catch Virat Kohli before he retires? Drop your pick below, and follow for more!",
+      "show": "Follow For More",
+      "emoji": "👇",
+      "visual": "cricket pitch sunset",
+      "picture": "A lone cricket wicket stands in the centre of a quiet green pitch at golden sunset, with long shadows stretching across the grass.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-7.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "What unique ODI record did Rohit Sharma just equal alongside MS Dhoni and Sourav Ganguly?",
+  "whyNow": "Rohit Sharma is trending across Google News and Wikipedia in India today after equalling a rare ODI milestone held by MS Dhoni and Sourav Ganguly.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Rohit Sharma equals Dhoni Ganguly record",
+    "trend": {
+      "title": "Rohit Sharma equals MS Dhoni, Sourav Ganguly in unique ODI record",
+      "kind": "news:sports",
+      "detail": "sports news, The Times of India, 6h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Rohit Sharma equals Dhoni and Ganguly with Seventh Player of the Series Award against Sri Lanka",
+        "publisher": "Kalinga TV",
+        "date": "2026-12-20T02:56:00.000Z",
+        "url": "https://kalingatv.com/sports/rohit-sharmaplayer-of-series-award/"
+      },
+      {
+        "id": "S2",
+        "title": "IND vs SL: Rohit Sharma equals MS Dhoni, Sourav Ganguly’s record with latest milestone",
+        "publisher": "News9Live on MSN",
+        "date": "2026-12-20T02:31:29.000Z",
+        "url": "https://www.msn.com/en-in/sports/cricket/ind-vs-sl-rohit-sharma-equals-ms-dhoni-sourav-ganguly-s-record-with-latest-milestone/ar-AA2jYo6X"
+      },
+      {
+        "id": "S3",
+        "title": "Rohit Sharma equals MS Dhoni, Sourav Ganguly in unique ODI record",
+        "publisher": "The Times of India",
+        "date": "2026-12-19T22:20:00.000Z",
+        "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/rohit-sharma-equals-ms-dhoni-sourav-ganguly-in-unique-odi-record/articleshow/136890809.cms"
+      },
+      {
+        "id": "S4",
+        "title": "List of all records broken by Rohit Sharma after his mammoth 179 in 2nd IND vs SL ODI",
+        "publisher": "Khel Now",
+        "date": "2026-12-17T02:55:00.000Z",
+        "url": "https://khelnow.com/cricket/records-broken-rohit-sharma-after-179-202612"
+      },
+      {
+        "id": "S5",
+        "title": "India national cricket team (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/India_national_cricket_team"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-20T12:50:10.486Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 34.17
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 34.2
+  }
+}

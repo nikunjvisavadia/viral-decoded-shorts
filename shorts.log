@@ -1902,3 +1902,49 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-20T07:11:30.778Z   done: https://youtube.com/shorts/tOXW5b8syJU (goes public Sun, 20 Dec, 01:00 pm) on channel "Viral Decoded"
 2026-12-20T08:27:23.164Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-20T08:47:02.549Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-20T12:44:43.246Z 
+=== Slot Sun, 20 Dec, 06:00 pm ===
+2026-12-20T12:44:43.246Z --- attempt 1 of 4
+2026-12-20T12:44:43.396Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-20T12:44:43.397Z Collecting trends...
+2026-12-20T12:44:45.524Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-20T12:44:45.524Z   40 candidate topics kept, 21 filtered out as sensitive or already covered
+2026-12-20T12:46:22.776Z   topics picked by Gemini gemini-4-hydrogen: Rohit Sharma Equals Dhoni and Ganguly ODI Record | Shubman Gill Reveals India ODI World Cup Plan | Roman Space Telescope Releases Its First Images
+2026-12-20T12:46:22.776Z Topic: Rohit Sharma Equals Dhoni and Ganguly ODI Record
+2026-12-20T12:46:31.855Z   fact pack: 5 sources (1 full articles, plus Wikipedia)
+2026-12-20T12:46:46.849Z   script by Gemini gemini-4-hydrogen: 114 words
+2026-12-20T12:47:31.196Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-20T12:47:31.197Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 6,844 tokens in, 1,551 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 2,391 tokens in, 3,983 out (all free tiers, $0)
+2026-12-20T12:47:31.198Z Script saved: 20261220-rohit-sharma-equals-dhoni-and-ganguly-odi-record (114 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-20T12:47:31.198Z Recording the narration for 20261220-rohit-sharma-equals-dhoni-and-ganguly-odi-record...
+2026-12-20T12:47:44.203Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-20T12:47:50.396Z   cut 24 words read before the script: "Directors notes, read this like a young Indian presenter on a trending news YouTube short. Energetic in upbeat, clear Indian English accent, brisk pace."
+2026-12-20T12:47:50.398Z   Google voice gemini-3.8-flash-tts (Kore): 33.9s, 95% of words recognised
+2026-12-20T12:47:50.401Z   scene 1/7: 4.1s
+2026-12-20T12:47:50.401Z   scene 2/7: 4.6s
+2026-12-20T12:47:50.401Z   scene 3/7: 5.2s
+2026-12-20T12:47:50.402Z   scene 4/7: 5.1s
+2026-12-20T12:47:50.402Z   scene 5/7: 3.9s
+2026-12-20T12:47:50.403Z   scene 6/7: 4.9s
+2026-12-20T12:47:50.403Z   scene 7/7: 4.2s
+2026-12-20T12:47:50.405Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-20T12:48:05.613Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-20T12:48:07.858Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-20T12:48:13.735Z   AI pictures: 7 of 7 made (3 from Hugging Face, 4 from Cloudflare)
+2026-12-20T12:48:13.736Z Rendering the video for 20261220-rohit-sharma-equals-dhoni-and-ganguly-odi-record...
+2026-12-20T12:48:13.972Z   bundling the video project...
+2026-12-20T12:48:26.718Z   rendering 1026 frames (34.2s)...
+2026-12-20T12:48:26.947Z   0%
+2026-12-20T12:48:39.567Z   10%
+2026-12-20T12:48:50.893Z   20%
+2026-12-20T12:49:01.428Z   30%
+2026-12-20T12:49:11.601Z   40%
+2026-12-20T12:49:22.315Z   50%
+2026-12-20T12:49:32.720Z   60%
+2026-12-20T12:49:43.273Z   70%
+2026-12-20T12:49:53.581Z   80%
+2026-12-20T12:50:04.174Z   90%
+2026-12-20T12:50:09.568Z   100%
+2026-12-20T12:50:10.485Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261220-rohit-sharma-equals-dhoni-and-ganguly-odi-record/video.mp4
+2026-12-20T12:50:11.559Z   alert email sent: "Viral Decoded: Sun, 20 Dec, 06:00 pm Short skipped after 1 tries"
+2026-12-20T12:50:11.559Z Error: Slot Sun, 20 Dec, 06:00 pm skipped after 1 failed attempt(s): it was ready 20 minutes after the slot, too late to post (kept for review)

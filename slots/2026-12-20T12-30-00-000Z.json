@@ -1,0 +1,14 @@
+{
+  "slot": "2026-12-20T12:30:00.000Z",
+  "status": "skipped",
+  "pid": 2452,
+  "attempts": 1,
+  "startedAt": "2026-12-20T12:44:43.223Z",
+  "updatedAt": "2026-12-20T12:50:10.487Z",
+  "notes": [
+    "2026-12-20T12:47:31.198Z script 20261220-rohit-sharma-equals-dhoni-and-ganguly-odi-record",
+    "2026-12-20T12:50:10.487Z skipped after 1 failed attempt(s)"
+  ],
+  "episodeId": "20261220-rohit-sharma-equals-dhoni-and-ganguly-odi-record",
+  "error": "it was ready 20 minutes after the slot, too late to post (kept for review)"
+}
