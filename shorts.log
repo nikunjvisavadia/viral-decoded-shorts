@@ -1950,3 +1950,6 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-20T12:50:11.559Z Error: Slot Sun, 20 Dec, 06:00 pm skipped after 1 failed attempt(s): it was ready 20 minutes after the slot, too late to post (kept for review)
 2026-12-20T12:54:17.259Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-20T13:00:45.970Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-20T16:16:33.500Z Missed slot(s) with no run: Sun, 20 Dec, 09:00 pm
+2026-12-20T16:16:34.446Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
+2026-12-20T16:16:34.448Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
