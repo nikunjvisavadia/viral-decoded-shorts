@@ -1958,3 +1958,55 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-20T18:54:10.044Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-20T19:00:32.842Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-21T01:00:39.662Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-21T07:00:37.421Z Missed slot(s) with no run: Mon, 21 Dec, 09:00 am
+2026-12-21T07:00:38.498Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
+2026-12-21T07:00:38.501Z 
+=== Slot Mon, 21 Dec, 01:00 pm ===
+2026-12-21T07:00:38.501Z --- attempt 1 of 4
+2026-12-21T07:00:38.631Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-21T07:00:38.631Z Collecting trends...
+2026-12-21T07:00:40.695Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-21T07:00:40.695Z   40 candidate topics kept, 19 filtered out as sensitive or already covered
+2026-12-21T07:01:32.487Z   Gemini gemini-4-hydrogen could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-21T07:04:45.676Z   Gemini gemini-3.8-flash could not answer (timed out); trying the next free AI
+2026-12-21T07:08:47.871Z   OpenRouter nvidia/nemotron-3.5-super-vl:free could not answer (free gave no answer (length)); trying the next free AI
+2026-12-21T07:08:51.979Z   topics picked by Gemini gemini-3.5-flash-lite: Avengers: Doomsday sets second-biggest global box office debut | Samsung Electronics teases new AI TV ahead of CES 2027 | Railway Recruitment Board releases RRB NTPC city slip and admit card
+2026-12-21T07:08:51.979Z Topic: Avengers: Doomsday sets second-biggest global box office debut
+2026-12-21T07:08:59.684Z   fact pack: 7 sources (2 full articles, plus Wikipedia)
+2026-12-21T07:11:31.723Z   Gemini gemini-4-hydrogen could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-21T07:13:05.047Z   script by Gemini gemini-3.8-flash: 111 words
+2026-12-21T07:14:00.158Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-21T07:14:00.160Z AI usage: Gemini gemini-3.5-flash-lite: 1 requests, 3,224 tokens in, 384 out; Gemini gemini-3.8-flash: 1 requests, 3,304 tokens in, 1,025 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 3,103 tokens in, 2,482 out (all free tiers, $0)
+2026-12-21T07:14:00.161Z Script saved: 20261221-avengers-doomsday-sets-second-biggest-global-box (111 words, written by Gemini gemini-3.8-flash, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-21T07:14:00.162Z Recording the narration for 20261221-avengers-doomsday-sets-second-biggest-global-box...
+2026-12-21T07:14:13.658Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-21T07:14:20.949Z   cut 24 words read before the script: "Director's notes. Read this like a young Indian presenter on a trending news YouTube shot. Energetic in upbeat, clear Indian English accent. Brisk base."
+2026-12-21T07:14:20.950Z   Google voice gemini-3.8-flash-tts (Kore): 39.3s, 95% of words recognised
+2026-12-21T07:14:20.952Z   scene 1/6: 3.4s
+2026-12-21T07:14:20.953Z   scene 2/6: 7.9s
+2026-12-21T07:14:20.953Z   scene 3/6: 5.2s
+2026-12-21T07:14:20.954Z   scene 4/6: 6.7s
+2026-12-21T07:14:20.955Z   scene 5/6: 9.1s
+2026-12-21T07:14:20.955Z   scene 6/6: 5.6s
+2026-12-21T07:14:20.956Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-21T07:14:35.498Z   picture for scene 4: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-21T07:14:37.748Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-21T07:14:42.613Z   AI pictures: 6 of 6 made (2 from Hugging Face, 4 from Cloudflare)
+2026-12-21T07:14:42.615Z Rendering the video for 20261221-avengers-doomsday-sets-second-biggest-global-box...
+2026-12-21T07:14:42.818Z   bundling the video project...
+2026-12-21T07:14:56.025Z   rendering 1201 frames (40.0s)...
+2026-12-21T07:14:56.205Z   0%
+2026-12-21T07:15:07.483Z   10%
+2026-12-21T07:15:19.280Z   20%
+2026-12-21T07:15:29.174Z   30%
+2026-12-21T07:15:39.300Z   40%
+2026-12-21T07:15:49.811Z   50%
+2026-12-21T07:15:59.819Z   60%
+2026-12-21T07:16:09.324Z   70%
+2026-12-21T07:16:18.649Z   80%
+2026-12-21T07:16:28.740Z   90%
+2026-12-21T07:16:34.507Z   100%
+2026-12-21T07:16:35.291Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261221-avengers-doomsday-sets-second-biggest-global-box/video.mp4
+2026-12-21T07:16:35.304Z Uploading 20261221-avengers-doomsday-sets-second-biggest-global-box: "How Avengers: Doomsday Made $975M in Just One Weekend"
+2026-12-21T07:16:36.831Z   uploading 12.4 MB...
+2026-12-21T07:16:37.715Z   done: https://youtube.com/shorts/KbQq50ClNho (goes public Mon, 21 Dec, 01:00 pm) on channel "Viral Decoded"

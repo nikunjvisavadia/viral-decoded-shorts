@@ -1,0 +1,231 @@
+{
+  "id": "20261221-avengers-doomsday-sets-second-biggest-global-box",
+  "createdAt": "2026-12-21T07:00:38.630Z",
+  "status": "published",
+  "topic": "Avengers: Doomsday sets second-biggest global box office debut",
+  "category": "Film & Animation",
+  "title": "How Avengers: Doomsday Made $975M in Just One Weekend",
+  "summary": "Marvel's Avengers: Doomsday has taken the worldwide box office by storm, pulling in an astonishing 975 million dollars in its debut. Despite mixed critical reviews, the superhero blockbuster set new domestic records and secured the second-highest global opening in cinema history.",
+  "description": "Marvel's Avengers: Doomsday has taken the worldwide box office by storm, pulling in an astonishing 975 million dollars in its debut. Despite mixed critical reviews, the superhero blockbuster set new domestic records and secured the second-highest global opening in cinema history.\n\nSources:\nrepublicworld: https://www.republicworld.com/entertainment/hollywood/avengers-doomsday-mints-975m-worldwide-logs-second-biggest-global-opening-ever-and-record-us-debut-2026-12-21-143779\nETV Bharat: https://www.etvbharat.com/en/entertainment/avengers-doomsday-and-dune-part-three-deliver-record-breaking-box-office-weekend-enn26122100694\nInternational Business Times UK on MSN: https://www.msn.com/en-gb/news/other/avengers-doomsday-smashes-us-box-office-record-with-365m-debut-despite-mcu-worst-40-rotten-tomatoes-score/ar-AA2k1b7w\nWikipedia: https://en.wikipedia.org/wiki/Avengers%3A_Doomsday\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Avengers Doomsday",
+    "Avengers Doomsday box office",
+    "Robert Downey Jr Doctor Doom",
+    "Marvel box office record",
+    "Avengers Endgame record",
+    "MCU Phase Six",
+    "box office collection",
+    "Doomsday opening weekend"
+  ],
+  "hashtags": [
+    "AvengersDoomsday",
+    "MarvelStudios",
+    "DoctorDoom",
+    "BoxOfficeRecord",
+    "RobertDowneyJr",
+    "MCU",
+    "CinemaHistory"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S5",
+    "S7"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Can any movie challenge the biggest box office records in cinema history?",
+      "show": "Record Box Office",
+      "emoji": "🎬",
+      "visual": "cinema auditorium crowd",
+      "picture": "A packed movie theatre auditorium seen from behind the audience, with viewers sitting in rows watching a glowing movie screen.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Marvel Studios just unleashed Avengers Doomsday, and it raked in an estimated 975 million dollars worldwide in its opening weekend.",
+      "show": "Massive Opening",
+      "emoji": "💥",
+      "visual": "glowing neon streaks",
+      "picture": "A bright glowing beam of golden light shooting upwards in the centre of a dark futuristic city skyline at night.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "That makes it the second-biggest global launch ever recorded, sitting right behind Avengers Endgame.",
+      "show": "Second Biggest Ever",
+      "emoji": "🥈",
+      "visual": "shining golden trophy",
+      "picture": "A shiny metallic trophy glowing under dramatic studio spotlights against a clean dark velvet background in the centre of the frame.",
+      "statValue": "No. 2",
+      "statLabel": "All-Time Global Movie Debut",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "In North America, it brought in 365 million dollars, claiming the biggest domestic opening weekend in film history.",
+      "show": "North American Record",
+      "emoji": "📈",
+      "visual": "rising bar chart",
+      "picture": "A vibrant three-dimensional arrow soaring upward through dramatic clouds, illuminated by warm golden sun rays in the centre of the frame.",
+      "statValue": "$365M",
+      "statLabel": "Record Domestic Opening Weekend",
+      "items": [],
+      "bg": {
+        "file": "ai-3.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Remarkably, it shattered these records despite receiving mixed reactions and a 40 percent score on Rotten Tomatoes, powered by Robert Downey Junior returning as Doctor Doom.",
+      "show": "Defying The Critics",
+      "emoji": "🎭",
+      "visual": "theatre stage spotlight",
+      "picture": "A mysterious hooded figure standing in dark metal armor under a dramatic green spotlight, viewed from the back in the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Did you head to the cinema for this massive premiere? Tell us in the comments, and follow for more entertainment updates.",
+      "show": "Join The Discussion",
+      "emoji": "💬",
+      "visual": "cinema entrance lights",
+      "picture": "An empty modern cinema lobby illuminated with soft ambient lights and sleek reflective floors in the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "How much did Avengers: Doomsday make in its massive global opening?",
+  "whyNow": "It is trending today because the film just scored the second-biggest global debut in history with $975 million.",
+  "writtenBy": "Gemini gemini-3.8-flash",
+  "research": {
+    "query": "Avengers Doomsday global box office debut",
+    "trend": {
+      "title": "Box Office: ‘Avengers: Doomsday’ Assembles Second-Biggest Global Debut Ever With $975 Million",
+      "kind": "news:entertainment",
+      "detail": "entertainment news, Variety, 14h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Avengers Doomsday Mints $975m Worldwide, Logs Second-Biggest Global Opening Ever And Record US Debut",
+        "publisher": "republicworld",
+        "date": "2026-12-20T22:57:00.000Z",
+        "url": "https://www.republicworld.com/entertainment/hollywood/avengers-doomsday-mints-975m-worldwide-logs-second-biggest-global-opening-ever-and-record-us-debut-2026-12-21-143779"
+      },
+      {
+        "id": "S2",
+        "title": "Dunesday Beats Barbenheimer! Avengers Doomsday And Dune Part Three Deliver Record-Breaking Box Office Weekend",
+        "publisher": "ETV Bharat",
+        "date": "2026-12-20T22:38:00.000Z",
+        "url": "https://www.etvbharat.com/en/entertainment/avengers-doomsday-and-dune-part-three-deliver-record-breaking-box-office-weekend-enn26122100694"
+      },
+      {
+        "id": "S3",
+        "title": "Avengers: Doomsday Box Office: Robert Downey Jr’s Marvel Return Creates History In North America & Delivers 2nd Biggest Global Opening",
+        "publisher": "Koimoi",
+        "date": "2026-12-20T21:49:00.000Z",
+        "url": "https://www.koimoi.com/box-office/avengers-doomsday-box-office-robert-downey-jrs-marvel-return-creates-history-in-north-america-delivers-2nd-biggest-global-opening/"
+      },
+      {
+        "id": "S4",
+        "title": "'Avengers: Doomsday' Box Office: Marvel's latest delivers $975 million global opening, second biggest in history",
+        "publisher": "The Week",
+        "date": "2026-12-20T21:11:00.000Z",
+        "url": "https://www.theweek.in/news/entertainment/2026/12/21/avengers-doomsday-opening-weekend-box-office-record.html"
+      },
+      {
+        "id": "S5",
+        "title": "Avengers: Doomsday smashes US box office record with $365M debut despite MCU-worst 40% Rotten Tomatoes score",
+        "publisher": "International Business Times UK on MSN",
+        "date": "2026-12-20T19:50:11.000Z",
+        "url": "https://www.msn.com/en-gb/news/other/avengers-doomsday-smashes-us-box-office-record-with-365m-debut-despite-mcu-worst-40-rotten-tomatoes-score/ar-AA2k1b7w"
+      },
+      {
+        "id": "S6",
+        "title": "‘Avengers: Doomsday’ mints USD 975 million worldwide, records second-biggest global opening ever",
+        "publisher": "IndiaPost NewsPaper",
+        "date": "2026-12-20T16:00:00.000Z",
+        "url": "https://indiapost.com/avengers-doomsday-mints-usd-975-million-worldwide-records-second-biggest-global-opening-ever/"
+      },
+      {
+        "id": "S7",
+        "title": "Avengers: Doomsday (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-21T07:16:37.704Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 40.03
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 40.03
+  },
+  "reviewedAt": "2026-12-21T07:16:35.293Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "KbQq50ClNho",
+    "url": "https://youtube.com/shorts/KbQq50ClNho",
+    "privacy": "private",
+    "publishAt": "2026-12-21T07:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-21",
+    "uploadedAt": "2026-12-21T07:16:37.704Z"
+  }
+}
