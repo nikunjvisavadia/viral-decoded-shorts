@@ -1,0 +1,250 @@
+{
+  "id": "20261222-ben-stokes-named-kkr-captain-for-ipl-2027",
+  "createdAt": "2026-12-22T07:00:36.797Z",
+  "status": "published",
+  "topic": "Ben Stokes Named KKR Captain for IPL 2027",
+  "category": "Sports",
+  "title": "Why KKR picked Ben Stokes as captain for IPL 2027",
+  "summary": "Kolkata Knight Riders have named Ben Stokes as their new captain for IPL 2027 after signing him for 14 crore rupees in Goa. Here is why KKR turned to the former England skipper after two tough seasons.",
+  "description": "Kolkata Knight Riders have named Ben Stokes as their new captain for IPL 2027 after signing him for 14 crore rupees in Goa. Here is why KKR turned to the former England skipper after two tough seasons.\n\nSources:\nTimes Now on MSN: https://www.msn.com/en-in/news/other/kkr-confirms-14-crore-buy-ben-stokes-as-captain-for-ipl-2027/ar-AA2k3rYZ\nTelegraph India: https://www.telegraphindia.com/sports/cricket/skipper-ben-stokes-to-give-it-his-all-as-he-takes-charge-of-kkr-for-ipl-2027-prnt/cid/2195541\nOutlook India: https://www.outlookindia.com/sports/cricket/ben-stokes-explains-kkr-captaincy-approach-ahead-of-ipl-2027\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Ben Stokes",
+    "KKR",
+    "Kolkata Knight Riders",
+    "IPL 2027",
+    "IPL Auction",
+    "Venky Mysore",
+    "Cricket News",
+    "TATA IPL"
+  ],
+  "hashtags": [
+    "KolkataKnightRiders",
+    "BenStokes",
+    "KKR",
+    "IPL2027",
+    "IPLAuction",
+    "Cricket",
+    "T20Cricket"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Ben Stokes last played in 2023, yet K K R just made him captain.",
+      "show": "New KKR Captain",
+      "emoji": "🏏",
+      "visual": "cricket stadium night",
+      "picture": "A dramatic silhouette of a cricket captain standing alone at the centre of a glowing stadium pitch under bright night floodlights with a cheering crowd in the background.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "Kolkata Knight Riders bought the former England captain for 14 crore rupees at the Goa auction.",
+      "show": "Goa Auction Deal",
+      "emoji": "💰",
+      "visual": "auction gavel",
+      "picture": "A gleaming wooden gavel resting at the centre of a polished dark table surrounded by golden spotlights and blurred silhouettes of bidders in a grand hall.",
+      "statValue": "₹14 Cr",
+      "statLabel": "KKR auction price in Goa",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "After winning the title in 2024, Kolkata finished eighth in 2025 and seventh in 2026.",
+      "show": "Two Tough Seasons",
+      "emoji": "📉",
+      "visual": "empty cricket pitch",
+      "picture": "A lone cricket bat leaning against wooden stumps at the centre of an empty twilight pitch while stadium lights slowly dim in the background.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "C E O Venky Mysore says they picked Stokes for his experience, competitive spirit and ability to inspire.",
+      "show": "Why KKR Chose Him",
+      "emoji": "🔥",
+      "visual": "team huddle",
+      "picture": "A circle of cricket players seen from behind huddled together at the centre of a lush green field with warm golden sunlight streaming over them.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Experience",
+        "Competitive spirit",
+        "Inspires teammates"
+      ],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Stokes retired from international cricket earlier this year and is opening the batting in Australia right now.",
+      "show": "Back From Break",
+      "emoji": "⚡",
+      "visual": "cricket batter",
+      "picture": "A crisp red and white cricket ball flying toward a batter silhouette at the centre of a sunlit pitch with blurred stadium stands behind.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "He says Indian players will be crucial as he chases a fourth trophy for Kolkata.",
+      "show": "Chasing Fourth Title",
+      "emoji": "🏆",
+      "visual": "golden trophy",
+      "picture": "A gleaming golden cricket trophy sitting on a dark velvet pedestal at the centre of a dramatic spotlight beam with purple and gold confetti falling around.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Can Ben Stokes lead Kolkata back to the top in 2027? Tell us in the comments and follow for more!",
+      "show": "Your 2027 Prediction?",
+      "emoji": "💬",
+      "visual": "stadium fireworks",
+      "picture": "A massive packed cricket stadium at night seen from high above with glowing floodlights and vibrant fireworks bursting over the centre pitch.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-7.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Why did Kolkata Knight Riders pick Ben Stokes to lead them in IPL 2027?",
+  "whyNow": "Cricinfo reported today that Ben Stokes will captain Kolkata Knight Riders in the 2027 IPL season, sparking massive interest among Indian cricket fans.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Ben Stokes KKR captain IPL 2027",
+    "trend": {
+      "title": "Ben Stokes to lead KKR in IPL 2027",
+      "kind": "news:sports",
+      "detail": "sports news, Cricinfo, 12h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Nicholas Pooran named LSG captain, Ben Stokes to lead KKR in IPL 2027",
+        "publisher": "Moneycontrol",
+        "date": "2026-12-21T22:16:00.000Z",
+        "url": "https://www.moneycontrol.com/sports/cricket/ipl/nicholas-pooran-named-lsg-captain-ben-stokes-to-lead-kkr-in-ipl-2027-article-14109166.html"
+      },
+      {
+        "id": "S2",
+        "title": "KKR Confirms ₹14 Crore Buy Ben Stokes As Captain For IPL 2027",
+        "publisher": "Times Now on MSN",
+        "date": "2026-12-21T18:58:00.000Z",
+        "url": "https://www.msn.com/en-in/news/other/kkr-confirms-14-crore-buy-ben-stokes-as-captain-for-ipl-2027/ar-AA2k3rYZ"
+      },
+      {
+        "id": "S3",
+        "title": "Skipper Ben Stokes to give it his all as he takes charge of KKR for IPL 2027",
+        "publisher": "Telegraph India",
+        "date": "2026-12-21T16:00:00.000Z",
+        "url": "https://www.telegraphindia.com/sports/cricket/skipper-ben-stokes-to-give-it-his-all-as-he-takes-charge-of-kkr-for-ipl-2027-prnt/cid/2195541"
+      },
+      {
+        "id": "S4",
+        "title": "WATCH: Ben Stokes Names Two IPL Franchises As Examples For His KKR Captaincy Challenge",
+        "publisher": "Outlook India",
+        "date": "2026-12-21T12:14:00.000Z",
+        "url": "https://www.outlookindia.com/sports/cricket/ben-stokes-explains-kkr-captaincy-approach-ahead-of-ipl-2027"
+      },
+      {
+        "id": "S5",
+        "title": "JUST IN: Ben Stokes named KKR captain for IPL 2027",
+        "publisher": "Khel Now",
+        "date": "2026-12-21T11:54:00.000Z",
+        "url": "https://khelnow.com/cricket/ben-stokes-named-kkr-captain-ipl-2027-202612"
+      },
+      {
+        "id": "S6",
+        "title": "Ben Stokes takes charge as Kolkata Knight Riders captain for IPL 2027 season",
+        "publisher": "Firstpost",
+        "date": "2026-12-21T07:44:00.000Z",
+        "url": "https://www.firstpost.com/firstcricket/ben-stokes-takes-charge-as-kolkata-knight-riders-captain-for-ipl-2027-season-14068158.html"
+      },
+      {
+        "id": "S7",
+        "title": "2027 Indian Premier League (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/2027_Indian_Premier_League"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-22T07:05:06.006Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 36.58
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 36.6
+  },
+  "reviewedAt": "2026-12-22T07:05:04.292Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "uwz4eMi0F64",
+    "url": "https://youtube.com/shorts/uwz4eMi0F64",
+    "privacy": "private",
+    "publishAt": "2026-12-22T07:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-22",
+    "uploadedAt": "2026-12-22T07:05:06.005Z"
+  }
+}

@@ -2025,3 +2025,52 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-21T22:09:50.047Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-21T22:16:09.215Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-22T01:00:32.418Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-22T07:00:35.342Z Missed slot(s) with no run: Tue, 22 Dec, 09:00 am
+2026-12-22T07:00:36.649Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
+2026-12-22T07:00:36.651Z 
+=== Slot Tue, 22 Dec, 01:00 pm ===
+2026-12-22T07:00:36.651Z --- attempt 1 of 4
+2026-12-22T07:00:36.798Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-22T07:00:36.798Z Collecting trends...
+2026-12-22T07:00:39.036Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-22T07:00:39.036Z   40 candidate topics kept, 19 filtered out as sensitive or already covered
+2026-12-22T07:00:48.028Z   topics picked by Gemini gemini-4-hydrogen: Ben Stokes Named KKR Captain for IPL 2027 | CAT 2026 Results and Percentile Updates Explained | Ursid Meteor Shower Peaks on December 22
+2026-12-22T07:00:48.028Z Topic: Ben Stokes Named KKR Captain for IPL 2027
+2026-12-22T07:00:55.362Z   fact pack: 7 sources (1 full articles, plus Wikipedia)
+2026-12-22T07:01:14.603Z   script by Gemini gemini-4-hydrogen: 115 words
+2026-12-22T07:02:28.374Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-22T07:02:28.375Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 6,830 tokens in, 1,164 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 2,330 tokens in, 3,892 out (all free tiers, $0)
+2026-12-22T07:02:28.376Z Script saved: 20261222-ben-stokes-named-kkr-captain-for-ipl-2027 (115 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-22T07:02:28.378Z Recording the narration for 20261222-ben-stokes-named-kkr-captain-for-ipl-2027...
+2026-12-22T07:02:42.139Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-22T07:02:49.148Z   cut 24 words read before the script: "Directors' notes. Read this like a young Indian presenter on a trending news YouTube shot. Energetic and upbeat, clear Indian English accent, brisk pace."
+2026-12-22T07:02:49.150Z   Google voice gemini-3.8-flash-tts (Kore): 35.7s, 92% of words recognised
+2026-12-22T07:02:49.153Z   scene 1/7: 4.4s
+2026-12-22T07:02:49.153Z   scene 2/7: 4.8s
+2026-12-22T07:02:49.154Z   scene 3/7: 6.0s
+2026-12-22T07:02:49.154Z   scene 4/7: 5.6s
+2026-12-22T07:02:49.155Z   scene 5/7: 4.5s
+2026-12-22T07:02:49.155Z   scene 6/7: 4.1s
+2026-12-22T07:02:49.156Z   scene 7/7: 4.9s
+2026-12-22T07:02:49.158Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-22T07:03:08.020Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-22T07:03:10.968Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-22T07:03:18.329Z   AI pictures: 7 of 7 made (3 from Hugging Face, 4 from Cloudflare)
+2026-12-22T07:03:18.330Z Rendering the video for 20261222-ben-stokes-named-kkr-captain-for-ipl-2027...
+2026-12-22T07:03:18.690Z   bundling the video project...
+2026-12-22T07:03:31.658Z   rendering 1098 frames (36.6s)...
+2026-12-22T07:03:31.833Z   0%
+2026-12-22T07:03:41.315Z   10%
+2026-12-22T07:03:52.410Z   20%
+2026-12-22T07:04:02.404Z   30%
+2026-12-22T07:04:11.440Z   40%
+2026-12-22T07:04:20.890Z   50%
+2026-12-22T07:04:30.454Z   60%
+2026-12-22T07:04:39.618Z   70%
+2026-12-22T07:04:48.607Z   80%
+2026-12-22T07:04:58.315Z   90%
+2026-12-22T07:05:03.547Z   100%
+2026-12-22T07:05:04.290Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261222-ben-stokes-named-kkr-captain-for-ipl-2027/video.mp4
+2026-12-22T07:05:04.304Z Uploading 20261222-ben-stokes-named-kkr-captain-for-ipl-2027: "Why KKR picked Ben Stokes as captain for IPL 2027"
+2026-12-22T07:05:05.371Z   uploading 15.1 MB...
+2026-12-22T07:05:06.009Z   done: https://youtube.com/shorts/uwz4eMi0F64 (goes public Tue, 22 Dec, 01:00 pm) on channel "Viral Decoded"
