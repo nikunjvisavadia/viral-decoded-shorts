@@ -2079,3 +2079,51 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-22T13:00:35.174Z Missed slot(s) with no run: Tue, 22 Dec, 06:00 pm
 2026-12-22T13:00:36.248Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
 2026-12-22T13:00:36.250Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-22T14:28:08.121Z 
+=== Slot Tue, 22 Dec, 09:00 pm ===
+2026-12-22T14:28:08.121Z --- attempt 1 of 4
+2026-12-22T14:28:08.225Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-22T14:28:08.225Z Collecting trends...
+2026-12-22T14:28:10.489Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-22T14:28:10.489Z   40 candidate topics kept, 18 filtered out as sensitive or already covered
+2026-12-22T14:30:30.766Z   topics picked by Gemini gemini-4-hydrogen: Mahindra Beacon and Vision SUVs Launching Early 2027 | Qazi Touqeer Trends After Bigg Boss 20 | NASA Launches Exoplanet Telescope From Antarctica
+2026-12-22T14:30:30.766Z Topic: Mahindra Beacon and Vision SUVs Launching Early 2027
+2026-12-22T14:30:53.286Z   fact pack: 7 sources (2 full articles, plus Wikipedia)
+2026-12-22T14:32:02.323Z   script by Gemini gemini-4-hydrogen: 116 words
+2026-12-22T14:34:19.595Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-22T14:34:19.596Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 7,369 tokens in, 1,628 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 2,818 tokens in, 4,331 out (all free tiers, $0)
+2026-12-22T14:34:19.597Z Script saved: 20261222-mahindra-beacon-and-vision-suvs-launching-early (116 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-22T14:34:19.597Z Recording the narration for 20261222-mahindra-beacon-and-vision-suvs-launching-early...
+2026-12-22T14:34:32.375Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-22T14:34:37.778Z   Google voice gemini-3.8-flash-tts said 6 words that are not in the script, in the middle of it; asking again
+2026-12-22T14:34:55.838Z   cut 24 words read before the script: "Directors notes. Read this like a young Indian presenter on a trending news YouTube short, energetic and upbeat, clear Indian English accent, brisk pace."
+2026-12-22T14:34:55.839Z   Google voice gemini-3.8-flash-tts (Kore): 37.1s, 91% of words recognised
+2026-12-22T14:34:55.840Z   scene 1/7: 3.6s
+2026-12-22T14:34:55.841Z   scene 2/7: 5.6s
+2026-12-22T14:34:55.841Z   scene 3/7: 5.0s
+2026-12-22T14:34:55.841Z   scene 4/7: 5.2s
+2026-12-22T14:34:55.842Z   scene 5/7: 5.4s
+2026-12-22T14:34:55.842Z   scene 6/7: 6.1s
+2026-12-22T14:34:55.842Z   scene 7/7: 4.2s
+2026-12-22T14:34:55.843Z   voice: Google gemini-3.8-flash-tts x2 (free tier, $0)
+2026-12-22T14:35:09.128Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-22T14:35:10.733Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-22T14:35:15.823Z   AI pictures: 7 of 7 made (3 from Hugging Face, 4 from Cloudflare)
+2026-12-22T14:35:15.824Z Rendering the video for 20261222-mahindra-beacon-and-vision-suvs-launching-early...
+2026-12-22T14:35:15.979Z   bundling the video project...
+2026-12-22T14:35:29.878Z   rendering 1117 frames (37.2s)...
+2026-12-22T14:35:30.057Z   0%
+2026-12-22T14:35:38.152Z   10%
+2026-12-22T14:35:46.959Z   20%
+2026-12-22T14:35:54.728Z   30%
+2026-12-22T14:36:01.997Z   40%
+2026-12-22T14:36:09.495Z   50%
+2026-12-22T14:36:17.473Z   60%
+2026-12-22T14:36:25.014Z   70%
+2026-12-22T14:36:32.434Z   80%
+2026-12-22T14:36:40.018Z   90%
+2026-12-22T14:36:44.000Z   100%
+2026-12-22T14:36:44.540Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261222-mahindra-beacon-and-vision-suvs-launching-early/video.mp4
+2026-12-22T14:36:44.550Z Uploading 20261222-mahindra-beacon-and-vision-suvs-launching-early: "Mahindra Beacon and Vision S: 2027 SUV Launch Dates"
+2026-12-22T14:36:45.736Z   uploading 12.8 MB...
+2026-12-22T14:36:46.398Z   done: https://youtube.com/shorts/WAwGcJJSXbU (goes public Tue, 22 Dec, 09:00 pm) on channel "Viral Decoded"

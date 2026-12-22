@@ -1,0 +1,252 @@
+{
+  "id": "20261222-mahindra-beacon-and-vision-suvs-launching-early",
+  "createdAt": "2026-12-22T14:28:08.224Z",
+  "status": "published",
+  "topic": "Mahindra Beacon and Vision SUVs Launching Early 2027",
+  "category": "Autos & Vehicles",
+  "title": "Mahindra Beacon and Vision S: 2027 SUV Launch Dates",
+  "summary": "Mahindra is kicking off 2027 with major SUV launches, starting with the 7-seater Beacon electric SUV in January and the compact Vision S in February. Here is everything revealed so far about their features, expected prices, and powertrains.",
+  "description": "Mahindra is kicking off 2027 with major SUV launches, starting with the 7-seater Beacon electric SUV in January and the compact Vision S in February. Here is everything revealed so far about their features, expected prices, and powertrains.\n\nSources:\nthedailyjagran.com: https://www.thedailyjagran.com/auto/news/mahindra-beacon-ev-teased-ahead-of-january-11-reveal-gets-digital-orvms-sunroof-and-more-10340932\nCartoq: https://www.cartoq.com/car-news/mahindra-beacon-vision-s-scorpio-lifestyler-2027/\nRushLane: https://www.rushlane.com/mahindra-beacon-electric-suv-new-teaser-reveals-exterior-design-12563804.html\nBW Auto World: https://bwautoworld.com/article/mahindra-names-be-07-beacon-new-7-seater-electric-suv-to-debut-on-january-11-2027-639354\nGaadify: https://gaadify.com/upcoming-mahindra-cars-in-india-in-2027-new-suvs-and-evs/\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Mahindra Beacon",
+    "Mahindra Vision S",
+    "Mahindra upcoming SUVs 2027",
+    "Beacon electric SUV",
+    "BE 07 production",
+    "Vision S SUV",
+    "Mahindra EV 2027",
+    "new SUV India 2027"
+  ],
+  "hashtags": [
+    "MahindraBeacon",
+    "VisionS",
+    "MahindraSUV",
+    "ElectricSUV",
+    "AutoNews",
+    "UpcomingCars2027",
+    "CarLaunch"
+  ],
+  "theme": "ocean",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S5",
+    "S6"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Mahindra is launching 3 new S U Vs in the first 4 months of 2027.",
+      "show": "3 SUVs In 4 Months",
+      "emoji": "🚙",
+      "visual": "modern suv driving",
+      "picture": "A sleek modern dark SUV parked under dramatic studio spotlights on a glossy black floor, angled three-quarter front view in the centre of the frame, no logos or text.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "First up is the Beacon, a brand new 7-seater flagship electric S U V over 4.7 metres long.",
+      "show": "Meet The Beacon EV",
+      "emoji": "⚡",
+      "visual": "electric car charging",
+      "picture": "A large futuristic electric SUV with glowing C-shaped headlights standing in a misty desert landscape at dusk, centred in the frame, clean bodywork with no badges or writing.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "It reveals on January 11 in Udaipur and is expected between 25 and 35 lakh rupees.",
+      "show": "₹25 To 35 Lakh",
+      "emoji": "📅",
+      "visual": "luxury car reveal",
+      "picture": "A grand stage inside a traditional sandstone palace courtyard at night with warm spotlights shining on a covered car silhouette in the centre, no text or banners.",
+      "statValue": "Jan 11",
+      "statLabel": "Beacon electric SUV reveal date",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "Teasers show a massive glass roof, pop-out door handles, and cameras replacing traditional side mirrors.",
+      "show": "Futuristic Cabin Tech",
+      "emoji": "📷",
+      "visual": "car interior dashboard",
+      "picture": "Close-up view of a sleek modern car door with a flush pop-out handle and a slim camera pod where the side mirror belongs, centred in soft blue lighting, no logos.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Glass Roof",
+        "Pop-Out Handles",
+        "Mirror Cameras"
+      ],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Next in February comes the Vision S, a compact sub-4-metre S U V likely joining the Scorpio family.",
+      "show": "Vision S In February",
+      "emoji": "🔥",
+      "visual": "compact suv road",
+      "picture": "A rugged yet compact modern SUV driving along a winding mountain road at sunrise, centred in the frame with warm golden light, no number plates or logos.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Unlike the electric-only Beacon, the Vision S uses a new platform supporting petrol, diesel, hybrid, and electric power.",
+      "show": "4 Powertrain Options",
+      "emoji": "🔋",
+      "visual": "car engine technology",
+      "picture": "A glowing translucent chassis of a modern SUV on a dark tech grid showing a sleek battery pack and powertrain layout in the centre, clean futuristic render with no text.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Would you pick the 7-seater Beacon or the compact Vision S? Follow for more auto updates.",
+      "show": "Beacon Or Vision S?",
+      "emoji": "💬",
+      "visual": "city highway night",
+      "picture": "Two distinct modern SUVs, one large and one compact, parked side by side on an open highway overlook at twilight, centred in the frame with no badges or text.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-7.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "What are Mahindra's upcoming Beacon and Vision SUVs and when do they launch?",
+  "whyNow": "Search interest in India jumped today following new reports on Mahindra's January and February 2027 launch timeline.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Mahindra Beacon Vision launch 2027",
+    "trend": {
+      "title": "mahindra beacon car",
+      "kind": "search",
+      "detail": "200+ Google searches, started 0h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Mahindra Beacon EV Teased Ahead Of January 11 Reveal: Gets Digital ORVMs, Sunroof, And More",
+        "publisher": "thedailyjagran.com",
+        "date": "2026-12-22T06:22:00.000Z",
+        "url": "https://www.thedailyjagran.com/auto/news/mahindra-beacon-ev-teased-ahead-of-january-11-reveal-gets-digital-orvms-sunroof-and-more-10340932"
+      },
+      {
+        "id": "S2",
+        "title": "Mahindra's Incoming SUV Blitz: 3 SUVs In 4 Months",
+        "publisher": "Cartoq",
+        "date": "2026-12-22T06:21:00.000Z",
+        "url": "https://www.cartoq.com/car-news/mahindra-beacon-vision-s-scorpio-lifestyler-2027/"
+      },
+      {
+        "id": "S3",
+        "title": "Mahindra Beacon Electric SUV New Teaser Reveals Exterior Design",
+        "publisher": "RushLane",
+        "date": "2026-12-22T05:28:00.000Z",
+        "url": "https://www.rushlane.com/mahindra-beacon-electric-suv-new-teaser-reveals-exterior-design-12563804.html"
+      },
+      {
+        "id": "S4",
+        "title": "From Beacon to Lifestyler: Upcoming Mahindra launches in 2027 to watch out for",
+        "publisher": "India Today",
+        "date": "2026-12-21T23:55:00.000Z",
+        "url": "https://www.indiatoday.in/auto/cars/story/from-beacon-to-lifestyler-upcoming-mahindra-launches-in-2027-to-watch-out-for-3066579-2026-12-22"
+      },
+      {
+        "id": "S5",
+        "title": "Mahindra Names BE.07 Beacon, New 7-Seater Electric SUV To Debut On January 11, 2027",
+        "publisher": "BW Auto World",
+        "date": "2026-12-21T21:25:00.000Z",
+        "url": "https://bwautoworld.com/article/mahindra-names-be-07-beacon-new-7-seater-electric-suv-to-debut-on-january-11-2027-639354"
+      },
+      {
+        "id": "S6",
+        "title": "Upcoming Mahindra Cars In India In 2027: New SUVs and EVs",
+        "publisher": "Gaadify",
+        "date": "2026-12-21T03:42:00.000Z",
+        "url": "https://gaadify.com/upcoming-mahindra-cars-in-india-in-2027-new-suvs-and-evs/"
+      },
+      {
+        "id": "S7",
+        "title": "List of battery electric vehicles (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/List_of_battery_electric_vehicles"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-22T14:36:46.396Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 37.2
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 37.23
+  },
+  "reviewedAt": "2026-12-22T14:36:44.541Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "WAwGcJJSXbU",
+    "url": "https://youtube.com/shorts/WAwGcJJSXbU",
+    "privacy": "private",
+    "publishAt": "2026-12-22T15:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-22",
+    "uploadedAt": "2026-12-22T14:36:46.396Z"
+  }
+}
