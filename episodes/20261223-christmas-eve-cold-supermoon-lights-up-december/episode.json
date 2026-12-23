@@ -1,0 +1,252 @@
+{
+  "id": "20261223-christmas-eve-cold-supermoon-lights-up-december",
+  "createdAt": "2026-12-23T07:00:33.064Z",
+  "status": "published",
+  "topic": "Christmas Eve Cold Supermoon Lights Up December Skies",
+  "category": "Science & Technology",
+  "title": "Christmas Eve Cold Supermoon: When India Can Spot It",
+  "summary": "The final full moon of 2026, known as the Cold Moon, is also a supermoon this Christmas Eve. Find out why it looks larger and brighter, and what time skywatchers in India can catch its peak illumination on December 24.",
+  "description": "The final full moon of 2026, known as the Cold Moon, is also a supermoon this Christmas Eve. Find out why it looks larger and brighter, and what time skywatchers in India can catch its peak illumination on December 24.\n\nSources:\nMoneycontrol: https://www.moneycontrol.com/science/christmas-eve-supermoon-2026-december-s-cold-moon-lights-up-new-york-skyline-when-will-india-see-it-article-14109971.html\nThe Hindu: https://www.thehindu.com/sci-tech/science/supermoon-december-24-2026-time-in-ist/article71840485.ece\nDaily Jang: https://jang.com.pk/en/78119-cold-supermoon-to-light-up-charlotte-skies-ahead-of-christmas-news\nDayakDaily: https://dayakdaily.com/cold-supermoon-to-illuminate-malaysian-skies-on-christmas-eve-biggest-and-brightest-of-2026/\nNewsBytes: https://www.newsbytesapp.com/news/science/christmas-eve-cold-moon-supermoon-peaks-after-winter-solstice/tldr\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Cold Moon",
+    "Christmas Eve Supermoon",
+    "Supermoon 2026",
+    "December Full Moon",
+    "Cold Supermoon India",
+    "Long Night Moon",
+    "Astronomy",
+    "Skywatching India"
+  ],
+  "hashtags": [
+    "ColdMoon",
+    "ChristmasEveSupermoon",
+    "Supermoon2026",
+    "ColdSupermoon",
+    "LongNightMoon",
+    "FullMoon",
+    "Astronomy"
+  ],
+  "theme": "ocean",
+  "sourceIds": [
+    "S1",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "The final full moon of 2026 is about to light up Christmas Eve skies.",
+      "show": "2026's Final Full Moon",
+      "emoji": "🌕",
+      "visual": "full moon night sky",
+      "picture": "A glowing giant full moon rises over a quiet dark horizon under a starry twilight sky, casting soft silver light over silhouettes of distant trees.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Known as the Cold Moon, this December event is also a supermoon, appearing larger and brighter than usual.",
+      "show": "Larger and Brighter",
+      "emoji": "✨",
+      "visual": "bright supermoon sky",
+      "picture": "A luminous silver supermoon shines brightly in the centre of a deep indigo night sky surrounded by soft glowing clouds and twinkling stars.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "It is the closest full moon to Earth this year, sitting 221,667 miles away.",
+      "show": "Closest Full Moon",
+      "emoji": "🌍",
+      "visual": "earth and moon space",
+      "picture": "In outer space, a bright full moon orbits close to a glowing blue and white Earth against a backdrop of distant stars.",
+      "statValue": "221,667",
+      "statLabel": "Miles from Earth",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "It is named the Cold Moon for winter weather, and the Long Night Moon near the winter solstice.",
+      "show": "Why That Name?",
+      "emoji": "❄️",
+      "visual": "winter night moon",
+      "picture": "A crisp winter night landscape with snow-covered pine silhouettes under a huge glowing full moon in the centre of a clear dark sky.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Cold Moon",
+        "Long Night Moon",
+        "Winter Solstice"
+      ],
+      "bg": {
+        "file": "ai-3.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "In India, it reaches peak illumination on December 24 at 6:58 am I S T.",
+      "show": "Peak Time in India",
+      "emoji": "⏰",
+      "visual": "early morning sky moon",
+      "picture": "A pale dawn sky fading from deep blue to soft pink with a bright full moon shining in the centre above a quiet city skyline silhouette.",
+      "statValue": "6:58 AM",
+      "statLabel": "Peak illumination on Dec 24",
+      "items": [],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Skywatchers across India can catch the biggest and brightest supermoon of 2026.",
+      "show": "Biggest of 2026",
+      "emoji": "🔭",
+      "visual": "people watching night sky",
+      "picture": "Silhouettes of a few people standing on an open rooftop from behind, looking up at a massive glowing full moon in the centre of the night sky.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Will you wake up early to spot the Cold Supermoon? Comment below and follow for more.",
+      "show": "Will You Watch?",
+      "emoji": "💬",
+      "visual": "starry night sky",
+      "picture": "A peaceful starry night sky with a radiant full moon centred above gentle rolling hills bathed in cool moonlight.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "What makes the Christmas Eve Cold Moon a supermoon and when can viewers in India spot it?",
+  "whyNow": "Searches in India jumped over 1,000 in the past hour alongside science news coverage as skywatchers prepare for the December 2026 supermoon.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Christmas Eve Cold Supermoon 2026",
+    "trend": {
+      "title": "christmas eve cold supermoon",
+      "kind": "search",
+      "detail": "1,000+ Google searches, started 1h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Christmas Eve Supermoon 2026: December's Cold Moon lights up New York skyline, when will India see it?",
+        "publisher": "Moneycontrol",
+        "date": "2026-12-22T22:01:00.000Z",
+        "url": "https://www.moneycontrol.com/science/christmas-eve-supermoon-2026-december-s-cold-moon-lights-up-new-york-skyline-when-will-india-see-it-article-14109971.html"
+      },
+      {
+        "id": "S2",
+        "title": "It's a Christmas Eve supermoon! When the Cold Moon rises in Cincinnati",
+        "publisher": "Cincinnati Enquirer on MSN",
+        "date": "2026-12-22T21:30:37.000Z",
+        "url": "https://www.msn.com/en-us/news/other/its-a-christmas-eve-supermoon-when-the-cold-moon-rises-in-cincinnati/ar-AA2kagEl"
+      },
+      {
+        "id": "S3",
+        "title": "Christmas eve ‘supermoon’ 2026: Best IST times to watch",
+        "publisher": "The Hindu",
+        "date": "2026-12-22T16:30:00.000Z",
+        "url": "https://www.thehindu.com/sci-tech/science/supermoon-december-24-2026-time-in-ist/article71840485.ece"
+      },
+      {
+        "id": "S4",
+        "title": "Cold Supermoon to light up Charlotte skies ahead of Christmas",
+        "publisher": "Daily Jang",
+        "date": "2026-12-22T16:01:00.000Z",
+        "url": "https://jang.com.pk/en/78119-cold-supermoon-to-light-up-charlotte-skies-ahead-of-christmas-news"
+      },
+      {
+        "id": "S5",
+        "title": "Cold Supermoon to illuminate Malaysian skies on Christmas Eve, biggest and brightest of 2026",
+        "publisher": "DayakDaily",
+        "date": "2026-12-22T14:48:00.000Z",
+        "url": "https://dayakdaily.com/cold-supermoon-to-illuminate-malaysian-skies-on-christmas-eve-biggest-and-brightest-of-2026/"
+      },
+      {
+        "id": "S6",
+        "title": "Christmas Eve 'Cold Moon' supermoon peaks after winter solstice",
+        "publisher": "NewsBytes",
+        "date": "2026-12-22T10:54:00.000Z",
+        "url": "https://www.newsbytesapp.com/news/science/christmas-eve-cold-moon-supermoon-peaks-after-winter-solstice/tldr"
+      },
+      {
+        "id": "S7",
+        "title": "List of 2025 albums (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/List_of_2025_albums"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-23T07:05:08.086Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 36.06
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 36.07
+  },
+  "reviewedAt": "2026-12-23T07:05:03.408Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "GOCrCE_Z7Uw",
+    "url": "https://youtube.com/shorts/GOCrCE_Z7Uw",
+    "privacy": "private",
+    "publishAt": "2026-12-23T07:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-23",
+    "uploadedAt": "2026-12-23T07:05:08.086Z"
+  }
+}

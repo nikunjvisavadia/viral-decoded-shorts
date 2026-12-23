@@ -2134,3 +2134,53 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-22T20:28:50.079Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-22T20:35:53.577Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-23T01:00:39.212Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-23T07:00:31.745Z Missed slot(s) with no run: Wed, 23 Dec, 09:00 am
+2026-12-23T07:00:32.902Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
+2026-12-23T07:00:32.904Z 
+=== Slot Wed, 23 Dec, 01:00 pm ===
+2026-12-23T07:00:32.904Z --- attempt 1 of 4
+2026-12-23T07:00:33.064Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-23T07:00:33.065Z Collecting trends...
+2026-12-23T07:00:35.309Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-23T07:00:35.309Z   40 candidate topics kept, 22 filtered out as sensitive or already covered
+2026-12-23T07:00:44.829Z   topics picked by Gemini gemini-4-hydrogen: Christmas Eve Cold Supermoon Lights Up December Skies | Shreyas Iyer Named Captain for India Zimbabwe ODIs | The Legend of Zelda Live-Action Movie Trailer Drops
+2026-12-23T07:00:44.829Z Topic: Christmas Eve Cold Supermoon Lights Up December Skies
+2026-12-23T07:01:01.050Z   fact pack: 7 sources (1 full articles, plus Wikipedia)
+2026-12-23T07:01:19.821Z   script by Gemini gemini-4-hydrogen: 107 words
+2026-12-23T07:02:39.674Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-23T07:02:39.674Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 6,983 tokens in, 1,591 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 2,323 tokens in, 4,342 out (all free tiers, $0)
+2026-12-23T07:02:39.675Z Script saved: 20261223-christmas-eve-cold-supermoon-lights-up-december (107 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-23T07:02:39.676Z Recording the narration for 20261223-christmas-eve-cold-supermoon-lights-up-december...
+2026-12-23T07:02:52.621Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-23T07:02:56.149Z   cut 23 words read before the script: "Directors notes, read this like a young Indian presenter on a trending news YouTube shot, energetic and upbeat, clear Indian English accent, Briskpace."
+2026-12-23T07:02:56.149Z   Google voice gemini-3.8-flash-tts (Kore): 36.3s, 97% of words recognised
+2026-12-23T07:02:56.150Z   scene 1/7: 3.9s
+2026-12-23T07:02:56.151Z   scene 2/7: 5.6s
+2026-12-23T07:02:56.152Z   scene 3/7: 5.9s
+2026-12-23T07:02:56.152Z   scene 4/7: 4.9s
+2026-12-23T07:02:56.152Z   scene 5/7: 5.1s
+2026-12-23T07:02:56.153Z   scene 6/7: 4.6s
+2026-12-23T07:02:56.153Z   scene 7/7: 3.8s
+2026-12-23T07:02:56.154Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-23T07:03:37.019Z   picture for scene 4: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-23T07:03:39.373Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-23T07:03:45.762Z   AI pictures: 6 of 7 made (2 from Hugging Face, 4 from Cloudflare)
+2026-12-23T07:03:45.762Z   tip: a free Hugging Face token (HF_TOKEN) allows many more pictures a day
+2026-12-23T07:03:45.763Z Rendering the video for 20261223-christmas-eve-cold-supermoon-lights-up-december...
+2026-12-23T07:03:45.934Z   bundling the video project...
+2026-12-23T07:03:54.719Z   rendering 1082 frames (36.1s)...
+2026-12-23T07:03:54.935Z   0%
+2026-12-23T07:04:02.275Z   10%
+2026-12-23T07:04:10.150Z   20%
+2026-12-23T07:04:17.370Z   30%
+2026-12-23T07:04:24.233Z   40%
+2026-12-23T07:04:31.449Z   50%
+2026-12-23T07:04:38.656Z   60%
+2026-12-23T07:04:45.823Z   70%
+2026-12-23T07:04:52.474Z   80%
+2026-12-23T07:04:59.502Z   90%
+2026-12-23T07:05:02.759Z   100%
+2026-12-23T07:05:03.408Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261223-christmas-eve-cold-supermoon-lights-up-december/video.mp4
+2026-12-23T07:05:03.422Z Uploading 20261223-christmas-eve-cold-supermoon-lights-up-december: "Christmas Eve Cold Supermoon: When India Can Spot It"
+2026-12-23T07:05:06.456Z   uploading 10.8 MB...
+2026-12-23T07:05:08.088Z   done: https://youtube.com/shorts/GOCrCE_Z7Uw (goes public Wed, 23 Dec, 01:00 pm) on channel "Viral Decoded"
