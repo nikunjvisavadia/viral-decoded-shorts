@@ -1,0 +1,230 @@
+{
+  "id": "20261223-shreyas-iyer-to-lead-india-in-zimbabwe-odis",
+  "createdAt": "2026-12-23T14:11:18.678Z",
+  "status": "published",
+  "topic": "Shreyas Iyer to Lead India in Zimbabwe ODIs",
+  "category": "Science & Technology",
+  "title": "Why Shreyas Iyer is captaining India while seniors rest",
+  "summary": "Shreyas Iyer will lead India in the three-match ODI series against Zimbabwe starting January 3, while regular captain Shubman Gill and stars like KL Rahul and Jasprit Bumrah attend a Bengaluru camp for the Border-Gavaskar Trophy. Ishan Kishan is named vice-captain. The Short explains why the selectors turned back to Iyer and what comes next.",
+  "description": "Shreyas Iyer will lead India in the three-match ODI series against Zimbabwe starting January 3, while regular captain Shubman Gill and stars like KL Rahul and Jasprit Bumrah attend a Bengaluru camp for the Border-Gavaskar Trophy. Ishan Kishan is named vice-captain. The Short explains why the selectors turned back to Iyer and what comes next.\n\nSources:\nIanslive: https://ianslive.in/shreyas-to-captian-india-in-zimbabwe-odis-as-bcci-name-15-man-squad--20261223092347\nTimes Now: https://www.timesnownews.com/sports/cricket/india-name-ishan-kishan-as-vice-captain-for-home-odis-vs-zimbabwe-article-156715037\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Shreyas Iyer",
+    "Zimbabwe ODIs",
+    "India cricket squad",
+    "Ishan Kishan",
+    "Shubman Gill",
+    "Border Gavaskar Trophy",
+    "BCCI Centre of Excellence",
+    "cricket captaincy"
+  ],
+  "hashtags": [
+    "ShreyasIyer",
+    "ZimbabweODIs",
+    "IndiaCricketTeam",
+    "IshanKishan",
+    "BorderGavaskarTrophy",
+    "ShubmanGill",
+    "JaspritBumrah",
+    "BengaluruCamp"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Why is Shreyas Iyer leading India while the senior stars rest?",
+      "show": "Why Iyer?",
+      "emoji": "🏏",
+      "visual": "cricket stadium",
+      "picture": "A cricket bat and ball resting on a pitch under bright stadium lights, centred in the frame with a blurred crowd in the background.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "The BCCI has named him captain for 3 ODIs against Zimbabwe starting January 3.",
+      "show": "New captain named",
+      "emoji": "👑",
+      "visual": "cricket stadium",
+      "picture": "A packed cricket stadium viewed from behind the stands, with floodlights glowing and players as small silhouettes on the green field in the centre.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "It is surprising because he lost the vice-captaincy just before the Sri Lanka series, and now he is back in charge.",
+      "show": "Vice-captain to captain",
+      "emoji": "🔄",
+      "visual": "cricket captain",
+      "picture": "A cricket captain's silhouette standing alone at the centre of a pitch, holding a bat upright, with a spotlight shining down from above.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Meanwhile, Shubman Gill, KL Rahul and Jasprit Bumrah are at a Bengaluru camp preparing for the Border-Gavaskar Trophy against Australia starting January 21.",
+      "show": "Seniors rest for camp",
+      "emoji": "🏕️",
+      "visual": "team camp",
+      "picture": "A group of cricketers seen from behind walking toward a modern training facility entrance at dawn, centred with warm morning light around them.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Ishan Kishan will be vice-captain, and the matches are in Kolkata, Hyderabad and Mumbai.",
+      "show": "Three cities, one series",
+      "emoji": "📍",
+      "visual": "cricket stadium",
+      "picture": "Three cricket stadium silhouettes arranged side by side under a twilight sky, centred with soft lights glowing in each ground.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Should India keep Shreyas as ODI captain for the long term? Follow Viral Decoded for more cricket updates.",
+      "show": "Your thoughts?",
+      "emoji": "💬",
+      "visual": "cricket bat ball",
+      "picture": "A cricket bat leaning against a stump in the centre of a quiet field at sunset, with a golden sky and no text anywhere.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Why is Shreyas Iyer captaining India against Zimbabwe while senior players sit out?",
+  "whyNow": "India just announced Shreyas Iyer as ODI captain for the Zimbabwe tour as Test regulars prepare for the Border-Gavaskar Trophy.",
+  "writtenBy": "OpenRouter nvidia/nemotron-3.5-super-vl:free",
+  "research": {
+    "query": "Shreyas Iyer India captain Zimbabwe ODIs",
+    "trend": {
+      "title": "Shreyas Iyer to lead India in Zimbabwe ODIs as Test regulars prepare for BGT",
+      "kind": "news:sports",
+      "detail": "sports news, Cricinfo, 9h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Shreyas to captian India in Zimbabwe ODIs as BCCI name 15-man squad",
+        "publisher": "Ianslive",
+        "date": "2026-12-23T05:51:00.000Z",
+        "url": "https://ianslive.in/shreyas-to-captian-india-in-zimbabwe-odis-as-bcci-name-15-man-squad--20261223092347"
+      },
+      {
+        "id": "S2",
+        "title": "KL Rahul Rested! India Name New Vice-Captain For Home ODIs vs Zimbabwe",
+        "publisher": "Times Now",
+        "date": "2026-12-23T05:04:00.000Z",
+        "url": "https://www.timesnownews.com/sports/cricket/india-name-ishan-kishan-as-vice-captain-for-home-odis-vs-zimbabwe-article-156715037"
+      },
+      {
+        "id": "S3",
+        "title": "Shreyas Iyer named India captain for ODI series against Zimbabwe",
+        "publisher": "Press Trust of India on MSN",
+        "date": "2026-12-23T04:43:00.000Z",
+        "url": "https://www.msn.com/en-in/sports/general/shreyas-iyer-named-india-captain-for-odi-series-against-zimbabwe/ar-AA2kaq7M"
+      },
+      {
+        "id": "S4",
+        "title": "How Shreyas Iyer beat Ishan Kishan to become India captain for Zimbabwe ODIs?",
+        "publisher": "India TV News",
+        "date": "2026-12-23T03:41:00.000Z",
+        "url": "https://www.indiatvnews.com/sports/cricket/how-shreyas-iyer-beat-ishan-kishan-to-become-india-captain-for-zimbabwe-odis-2026-12-23-1062649"
+      },
+      {
+        "id": "S5",
+        "title": "Shreyas Iyer named India's captain for Zimbabwe ODIs: Details",
+        "publisher": "NewsBytes",
+        "date": "2026-12-23T01:55:00.000Z",
+        "url": "https://www.newsbytesapp.com/news/sports/bcci-announces-india-s-squad-for-zimbabwe-odis/story"
+      },
+      {
+        "id": "S6",
+        "title": "Shreyas Iyer takes charge as India captain for Zimbabwe series; Gill, KL Rahul and Jasprit Bumrah left out",
+        "publisher": "The Statesman",
+        "date": "2026-12-23T01:46:00.000Z",
+        "url": "https://www.thestatesman.com/sports/shreyas-iyer-takes-charge-as-india-captain-for-zimbabwe-series-gill-kl-rahul-and-jasprit-bumrah-left-out-1503677648.html"
+      },
+      {
+        "id": "S7",
+        "title": "Shreyas Iyer (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Shreyas_Iyer"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "Gemini gemini-3.8-flash"
+  },
+  "updatedAt": "2026-12-23T14:25:17.321Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 31.44
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 31.47
+  },
+  "reviewedAt": "2026-12-23T14:25:14.920Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "N8t_Y3n0SWM",
+    "url": "https://youtube.com/shorts/N8t_Y3n0SWM",
+    "privacy": "private",
+    "publishAt": "2026-12-23T15:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-23",
+    "uploadedAt": "2026-12-23T14:25:17.321Z"
+  }
+}
