@@ -1,0 +1,16 @@
+{
+  "slot": "2026-12-24T07:30:00.000Z",
+  "status": "published",
+  "pid": 2487,
+  "attempts": 1,
+  "startedAt": "2026-12-24T07:00:35.716Z",
+  "updatedAt": "2026-12-24T07:22:33.587Z",
+  "notes": [
+    "2026-12-24T07:19:49.638Z script 20261224-shah-rukh-khan-s-king-movie-releases-worldwide",
+    "2026-12-24T07:22:33.587Z scheduled"
+  ],
+  "episodeId": "20261224-shah-rukh-khan-s-king-movie-releases-worldwide",
+  "videoId": "CX9ordUts9k",
+  "url": "https://youtube.com/shorts/CX9ordUts9k",
+  "error": null
+}

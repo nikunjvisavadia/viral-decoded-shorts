@@ -1,0 +1,227 @@
+{
+  "id": "20261224-shah-rukh-khan-s-king-movie-releases-worldwide",
+  "createdAt": "2026-12-24T07:00:36.775Z",
+  "status": "published",
+  "topic": "Shah Rukh Khan's King Movie Releases Worldwide",
+  "category": "Entertainment",
+  "title": "Shah Rukh Khan's new film king releases worldwide",
+  "summary": "Shah Rukh Khan returns to the big screen with the action thriller King, directed by Siddharth Anand. The film marks Suhana Khan's theatrical debut and is drawing massive crowds and advance bookings.",
+  "description": "Shah Rukh Khan returns to the big screen with the action thriller King, directed by Siddharth Anand. The film marks Suhana Khan's theatrical debut and is drawing massive crowds and advance bookings.\n\nSources:\nTimes Now: https://www.timesnownews.com/entertainment-news/king-movie-live-updates-shah-rukh-khan-suhana-deepika-padukone-review-advance-booking-box-office-collection-liveblog-156716437\nFree Press Journal: https://www.freepressjournal.in/entertainment/king-review-shah-rukh-khans-phenomenal-acting-suhana-khans-grit-and-adrenaline-fueled-action-make-this-siddharth-anand-directorial-a-must-watch\nMovie Talkies: https://www.movietalkies.com/reviews/king-review-shah-rukh-khan-rules-massy-action-spectacle-12942709\nHindustan Times on MSN: https://www.msn.com/en-in/news/other/king-review-and-release-live-updates-shah-rukh-khan-and-suhana-khan-s-film-arrives-in-theatres/ar-AA2keKwc\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Shah Rukh Khan",
+    "King movie",
+    "Suhana Khan",
+    "Siddharth Anand",
+    "Bollywood",
+    "Deepika Padukone"
+  ],
+  "hashtags": [
+    "KingMovie",
+    "ShahRukhKhan",
+    "SuhanaKhan",
+    "SiddharthAnand",
+    "Bollywood"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Why are fans flooding cinemas for Shah Rukh Khan's new King movie this weekend?",
+      "show": "Massive Theater Crowds",
+      "emoji": "🎬",
+      "visual": "movie theater crowd",
+      "picture": "A dimly lit cinema hall packed with silhouetted audience members facing a bright glowing screen that casts a warm light on cheering people from behind.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "King is an action thriller directed by Siddharth Anand, arriving worldwide on December 24 2026 during the Christmas holiday season for audiences across India.",
+      "show": "Action Thriller Release",
+      "emoji": "🔥",
+      "visual": "action movie scene",
+      "picture": "A cinematic shot of a dark dramatic alleyway illuminated by a glowing neon streetlamp with thick fog rolling across the ground.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "Advance bookings collected Rs 48.95 crore before release, showing strong early interest.",
+      "show": "Strong Advance Bookings",
+      "emoji": "📈",
+      "visual": "rising graph",
+      "picture": "A dark chart background with a bright golden line rising steadily upwards towards a glowing circular target in the center.",
+      "statValue": "₹48.95 Cr",
+      "statLabel": "Advance booking collection",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "The film also marks Suhana Khan's theatrical debut, sharing screen space with Deepika Padukone, Abhishek Bachchan and other senior actors.",
+      "show": "Star Studded Cast",
+      "emoji": "⭐",
+      "visual": "red carpet spotlight",
+      "picture": "A bright theatrical spotlight shining down onto a polished stage floor surrounded by heavy velvet curtains in a dark room.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Fans praised the large scale action sequences and whistle‑worthy moments, and many shows ran housefull on day one.",
+      "show": "Action Packed Spectacle",
+      "emoji": "💥",
+      "visual": "explosive action",
+      "picture": "An abstract burst of glowing amber and red sparks flying outward against a dark background, creating an energetic and exciting atmosphere.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Are you planning to watch King this weekend? Tap follow for more updates.",
+      "show": "Watch This Weekend",
+      "emoji": "🍿",
+      "visual": "popcorn bucket",
+      "picture": "A glowing bucket of popcorn placed centrally on a dark textured surface with a soft warm spotlight shining from above.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Why is Shah Rukh Khan's new film King drawing massive crowds and early reactions on release day?",
+  "whyNow": "King released in theatres today on Christmas Eve and is trending in both entertainment news and Wikipedia searches across India.",
+  "writtenBy": "OpenRouter nvidia/nemotron-3.5-super-vl:free",
+  "research": {
+    "query": "King movie Shah Rukh Khan review",
+    "trend": {
+      "title": "King Movie Release and Review LIVE: Shah Rukh Khan, SRK Film Rating, Box Office Collection Updates",
+      "kind": "news:entertainment",
+      "detail": "entertainment news, NDTV, 1h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "King Movie Release And Review Live Updates: Netizens Call Shah Rukh Khan 'Baap Of Bollywood' After 'Mass' Entry Scene",
+        "publisher": "Times Now",
+        "date": "2026-12-23T22:54:00.000Z",
+        "url": "https://www.timesnownews.com/entertainment-news/king-movie-live-updates-shah-rukh-khan-suhana-deepika-padukone-review-advance-booking-box-office-collection-liveblog-156716437"
+      },
+      {
+        "id": "S2",
+        "title": "King Review: Shah Rukh Khan’s Phenomenal Acting, Suhana Khan’s Grit And Adrenaline-Fueled Action Make This Siddharth Anand Directorial A Must Watch",
+        "publisher": "Free Press Journal",
+        "date": "2026-12-23T22:45:00.000Z",
+        "url": "https://www.freepressjournal.in/entertainment/king-review-shah-rukh-khans-phenomenal-acting-suhana-khans-grit-and-adrenaline-fueled-action-make-this-siddharth-anand-directorial-a-must-watch"
+      },
+      {
+        "id": "S3",
+        "title": "King Review: Shah Rukh Khan rules the massy action-loaded spectacle with thrills, twists and nostalgia –",
+        "publisher": "Movie Talkies",
+        "date": "2026-12-23T22:40:00.000Z",
+        "url": "https://www.movietalkies.com/reviews/king-review-shah-rukh-khan-rules-massy-action-spectacle-12942709"
+      },
+      {
+        "id": "S4",
+        "title": "King review and release live updates: Shah Rukh Khan and Suhana's ‘patience-testing’ film gets brutal first reactions",
+        "publisher": "Hindustan Times on MSN",
+        "date": "2026-12-23T22:36:00.000Z",
+        "url": "https://www.msn.com/en-in/news/other/king-review-and-release-live-updates-shah-rukh-khan-and-suhana-khan-s-film-arrives-in-theatres/ar-AA2keKwc"
+      },
+      {
+        "id": "S5",
+        "title": "‘King’ review: Shah Rukh Khan is the king, but Siddharth Anand's film needed a better kingdom",
+        "publisher": "Mathrubhumi English",
+        "date": "2026-12-23T22:34:00.000Z",
+        "url": "https://english.mathrubhumi.com/movies-music/review/king-movie-fdfs-review-shah-rukh-khan-siddharth-anand-suhana-khan-rating-without-spoilers-xmvekfcm"
+      },
+      {
+        "id": "S6",
+        "title": "King movie review: Shah Rukh Khan’s film lets Suhana Khan get in its way",
+        "publisher": "The Indian Express",
+        "date": "2026-12-23T22:17:00.000Z",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/king-movie-review-shah-rukh-khan-suhana-khan-gets-in-the-way-siddharth-anand-11019169/"
+      },
+      {
+        "id": "S7",
+        "title": "Shah Rukh Khan filmography (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan_filmography"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "Gemini gemini-4-hydrogen"
+  },
+  "updatedAt": "2026-12-24T07:22:33.585Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 36.24
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 36.27
+  },
+  "reviewedAt": "2026-12-24T07:22:31.730Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "CX9ordUts9k",
+    "url": "https://youtube.com/shorts/CX9ordUts9k",
+    "privacy": "private",
+    "publishAt": "2026-12-24T07:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-24",
+    "uploadedAt": "2026-12-24T07:22:33.585Z"
+  }
+}

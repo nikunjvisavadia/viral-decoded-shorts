@@ -2245,3 +2245,65 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-23T20:02:13.746Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-23T20:15:14.114Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-24T01:00:36.423Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-24T07:00:35.743Z Missed slot(s) with no run: Thu, 24 Dec, 09:00 am
+2026-12-24T07:00:36.660Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
+2026-12-24T07:00:36.662Z 
+=== Slot Thu, 24 Dec, 01:00 pm ===
+2026-12-24T07:00:36.662Z --- attempt 1 of 4
+2026-12-24T07:00:36.776Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-24T07:00:36.776Z Collecting trends...
+2026-12-24T07:00:38.755Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-24T07:00:38.755Z   40 candidate topics kept, 23 filtered out as sensitive or already covered
+2026-12-24T07:01:23.786Z   topics picked by Gemini gemini-4-hydrogen: Shah Rukh Khan's King Movie Releases Worldwide | Nicholas Pooran Replaces Rishabh Pant as LSG Captain | NASA Roman Space Telescope Unveils First Images
+2026-12-24T07:01:23.786Z Topic: Shah Rukh Khan's King Movie Releases Worldwide
+2026-12-24T07:01:36.857Z   fact pack: 7 sources (3 full articles, plus Wikipedia)
+2026-12-24T07:02:19.207Z   Gemini gemini-4-hydrogen could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-24T07:03:26.950Z   Gemini gemini-3.8-flash could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-24T07:08:27.954Z   OpenRouter nvidia/nemotron-3.5-super-vl:free could not answer (The operation was aborted due to timeout); trying the next free AI
+2026-12-24T07:08:30.670Z   script by Gemini gemini-3.5-flash-lite: 79 words
+2026-12-24T07:08:30.670Z   1 script problem(s): The narration is 79 words; aim for 100-130.
+2026-12-24T07:08:30.670Z   rewriting to fix them...
+2026-12-24T07:09:12.043Z   Gemini gemini-4-hydrogen could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-24T07:10:55.146Z   Gemini gemini-3.8-flash could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-24T07:15:38.496Z   OpenRouter nvidia/nemotron-3.5-super-vl:free could not answer (free gave no answer (length)); trying the next free AI
+2026-12-24T07:15:39.864Z   Gemini gemini-3.5-flash-lite could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-24T07:15:40.371Z   Gemini gemma-4-31b-it could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-24T07:17:07.645Z   1 script problem(s): Scene 3 narration contains symbols a voice cannot read: "Advance bookings topped ₹48.95 crore before release, showing strong pre‑release interest."
+2026-12-24T07:17:07.646Z   rewriting to fix them...
+2026-12-24T07:17:12.342Z   Gemini gemini-4-hydrogen could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-24T07:18:44.341Z   Gemini gemini-3.8-flash could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-24T07:19:49.636Z   fact-check by Gemini gemini-4-hydrogen: PASS
+2026-12-24T07:19:49.636Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 7,554 tokens in, 369 out; Gemini gemini-3.5-flash-lite: 1 requests, 4,135 tokens in, 928 out; OpenRouter openrouter/free: 1 requests, 4,572 tokens in, 5,051 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 4,627 tokens in, 3,418 out (all free tiers, $0)
+2026-12-24T07:19:49.638Z Script saved: 20261224-shah-rukh-khan-s-king-movie-releases-worldwide (101 words, written by OpenRouter nvidia/nemotron-3.5-super-vl:free, checked by Gemini gemini-4-hydrogen)
+2026-12-24T07:19:49.638Z Recording the narration for 20261224-shah-rukh-khan-s-king-movie-releases-worldwide...
+2026-12-24T07:20:03.069Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-24T07:20:09.439Z   cut 24 words read before the script: "Director's notes. Read this like a young Indian presenter on a trending news YouTube short, energetic and upbeat, clear Indian English accent, brisk pace."
+2026-12-24T07:20:09.441Z   Google voice gemini-3.8-flash-tts (Kore): 35.6s, 99% of words recognised
+2026-12-24T07:20:09.442Z   scene 1/6: 3.8s
+2026-12-24T07:20:09.443Z   scene 2/6: 8.9s
+2026-12-24T07:20:09.444Z   scene 3/6: 4.9s
+2026-12-24T07:20:09.445Z   scene 4/6: 6.9s
+2026-12-24T07:20:09.445Z   scene 5/6: 6.6s
+2026-12-24T07:20:09.445Z   scene 6/6: 3.2s
+2026-12-24T07:20:09.448Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-24T07:20:22.892Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-24T07:20:25.078Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-24T07:20:30.926Z   AI pictures: 6 of 6 made (3 from Hugging Face, 3 from Cloudflare)
+2026-12-24T07:20:30.927Z Rendering the video for 20261224-shah-rukh-khan-s-king-movie-releases-worldwide...
+2026-12-24T07:20:31.261Z   bundling the video project...
+2026-12-24T07:20:44.915Z   rendering 1088 frames (36.3s)...
+2026-12-24T07:20:45.166Z   0%
+2026-12-24T07:20:59.015Z   10%
+2026-12-24T07:21:09.783Z   20%
+2026-12-24T07:21:19.702Z   30%
+2026-12-24T07:21:30.162Z   40%
+2026-12-24T07:21:41.546Z   50%
+2026-12-24T07:21:52.778Z   60%
+2026-12-24T07:22:03.392Z   70%
+2026-12-24T07:22:14.019Z   80%
+2026-12-24T07:22:25.054Z   90%
+2026-12-24T07:22:30.979Z   100%
+2026-12-24T07:22:31.729Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261224-shah-rukh-khan-s-king-movie-releases-worldwide/video.mp4
+2026-12-24T07:22:31.747Z Uploading 20261224-shah-rukh-khan-s-king-movie-releases-worldwide: "Shah Rukh Khan's new film king releases worldwide"
+2026-12-24T07:22:32.884Z   uploading 12.0 MB...
+2026-12-24T07:22:33.587Z   done: https://youtube.com/shorts/CX9ordUts9k (goes public Thu, 24 Dec, 01:00 pm) on channel "Viral Decoded"
