@@ -1,0 +1,252 @@
+{
+  "id": "20261224-nothing-phone-4c-design-teased-before-launch",
+  "createdAt": "2026-12-24T14:12:52.277Z",
+  "status": "published",
+  "topic": "Nothing Phone 4c Design Teased Before Launch",
+  "category": "Science & Technology",
+  "title": "Nothing Phone 4c ditches the transparent back?",
+  "summary": "Nothing has officially teased the Phone 4c ahead of its December 28 launch in India. Early leaks and the teaser suggest a textured rear panel, an angled dual-camera module, and no transparent back or Glyph lights.",
+  "description": "Nothing has officially teased the Phone 4c ahead of its December 28 launch in India. Early leaks and the teaser suggest a textured rear panel, an angled dual-camera module, and no transparent back or Glyph lights.\n\nSources:\nBusiness Today on MSN: https://www.msn.com/en-in/money/topstories/nothing-phone-4c-india-launch-confirmed-for-december-28-first-look-reveals-a-new-design/ar-AA2kgxye\nGSMArena: https://www.gsmarena.com/nothing_phone_4c_to_launch_next_week_design_teased-news-76049.php\nThe Hindu: https://www.thehindu.com/sci-tech/technology/gadgets/nothing-to-launch-phone-4c-for-under-25k-buyers-in-india-on-dec-28/article71852139.ece\nMashable India: https://in.mashable.com/tech/117647/nothing-phone-4c-tipped-to-launch-soon-with-a-new-design-first-look-leaked\nFoneArena: https://www.fonearena.com/blog/499292/nothing-phone-4c-leak.html\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Nothing Phone 4c",
+    "Nothing Phone 4c launch",
+    "Nothing Phone 4c design",
+    "Nothing Phone 4c price",
+    "Nothing C series",
+    "upcoming smartphones India",
+    "budget 5G phones",
+    "tech news"
+  ],
+  "hashtags": [
+    "NothingPhone4c",
+    "NothingPhone",
+    "NothingTech",
+    "SmartphoneLaunch",
+    "BudgetPhones",
+    "TechUpdate",
+    "AndroidPhones"
+  ],
+  "theme": "ocean",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S4",
+    "S5",
+    "S6"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Nothing is about to launch a phone that ditches its most famous feature.",
+      "show": "No Transparent Back?",
+      "emoji": "📱",
+      "visual": "smartphone dark studio",
+      "picture": "A sleek modern smartphone silhouette resting in the centre of a dark studio table under a dramatic cool blue spotlight, surrounded by soft mist.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "The London-based brand just teased the Nothing Phone 4c ahead of its India launch on December 28.",
+      "show": "Launching Dec 28",
+      "emoji": "🗓️",
+      "visual": "minimalist desk setup",
+      "picture": "Hands holding a dark matte smartphone in the centre of a clean minimalist desk with warm ambient lighting and blurred city lights in the background.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "The official teaser shows a textured rear panel and two cameras inside an angled pill-shaped module.",
+      "show": "New Camera Design",
+      "emoji": "📸",
+      "visual": "camera lens closeup",
+      "picture": "Close-up of the back of a matte textured smartphone in the centre of the frame, highlighting two sleek circular camera lenses arranged inside an angled pill-shaped bump.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Unlike other Nothing phones, leaks say this new C-series model drops the transparent back and Glyph lights.",
+      "show": "No Glyph Lights",
+      "emoji": "💡",
+      "visual": "glowing neon lights",
+      "picture": "A dark matte smartphone resting in the centre of a reflective surface as faint glowing white light strips fade away into the background shadows.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "It is tipped to launch under 25,000 rupees, sitting right below the Phone 4b in India.",
+      "show": "Under ₹25,000",
+      "emoji": "💰",
+      "visual": "modern tech store",
+      "picture": "A sleek smartphone displayed on a glowing pedestal in the centre of a futuristic minimalist showroom with soft cyan and blue lighting.",
+      "statValue": "₹25,000",
+      "statLabel": "Expected starting price cap",
+      "items": [],
+      "bg": {
+        "file": "ai-3.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "Rumours also point to a 6.7 inch display, a 50 megapixel camera, and a big battery.",
+      "show": "Rumoured Specs",
+      "emoji": "⚡",
+      "visual": "circuit board glow",
+      "picture": "A glowing microchip and battery icon rendered as abstract blue holographic light beams floating in the centre above an open palm in a dark room.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "6.7-inch Display",
+        "50MP Main Camera",
+        "5,200mAh Battery"
+      ],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Would you buy a Nothing phone without the transparent look? Tell us below and follow for more!",
+      "show": "Cop or Drop?",
+      "emoji": "💬",
+      "visual": "person typing phone",
+      "picture": "A person seen from behind holding a glowing smartphone in the centre of the frame while sitting in a softly lit modern living room at night.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "What does the Nothing Phone (4c) teaser reveal ahead of next week's launch?",
+  "whyNow": "Nothing teased the design of the upcoming Phone (4c) today ahead of its official launch next week.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Nothing Phone 4c launch design",
+    "trend": {
+      "title": "Nothing Phone (4c) to launch next week, design teased - GSMArena.com news",
+      "kind": "news:technology",
+      "detail": "technology news, GSMArena.com, 4h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Nothing Phone (4c) India launch confirmed for December 28: First look reveals a new design",
+        "publisher": "Business Today on MSN",
+        "date": "2026-12-24T03:14:00.000Z",
+        "url": "https://www.msn.com/en-in/money/topstories/nothing-phone-4c-india-launch-confirmed-for-december-28-first-look-reveals-a-new-design/ar-AA2kgxye"
+      },
+      {
+        "id": "S2",
+        "title": "Nothing Phone (4c) to launch next week, design teased",
+        "publisher": "GSMArena",
+        "date": "2026-12-24T02:30:00.000Z",
+        "url": "https://www.gsmarena.com/nothing_phone_4c_to_launch_next_week_design_teased-news-76049.php"
+      },
+      {
+        "id": "S3",
+        "title": "Nothing Phone (4c) India launch set for December 28, official teaser reveals new design",
+        "publisher": "91mobiles",
+        "date": "2026-12-24T01:18:00.000Z",
+        "url": "https://www.91mobiles.com/hub/nothing-phone-4c-india-launch-december-28/"
+      },
+      {
+        "id": "S4",
+        "title": "Nothing to launch Phone 4c for under ₹25K buyers in India on Dec 28",
+        "publisher": "The Hindu",
+        "date": "2026-12-24T00:43:00.000Z",
+        "url": "https://www.thehindu.com/sci-tech/technology/gadgets/nothing-to-launch-phone-4c-for-under-25k-buyers-in-india-on-dec-28/article71852139.ece"
+      },
+      {
+        "id": "S5",
+        "title": "Nothing Phone 4c Tipped To Launch Soon With A New Design: First Look Leaked",
+        "publisher": "Mashable India",
+        "date": "2026-12-24T00:02:00.000Z",
+        "url": "https://in.mashable.com/tech/117647/nothing-phone-4c-tipped-to-launch-soon-with-a-new-design-first-look-leaked"
+      },
+      {
+        "id": "S6",
+        "title": "Nothing Phone (4c) without transparent back or Glyph lights surfaces",
+        "publisher": "FoneArena",
+        "date": "2026-12-23T23:28:00.000Z",
+        "url": "https://www.fonearena.com/blog/499292/nothing-phone-4c-leak.html"
+      },
+      {
+        "id": "S7",
+        "title": "Xiaomi 15 (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Xiaomi_15"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-24T14:17:33.287Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 37.01
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 37.03
+  },
+  "reviewedAt": "2026-12-24T14:17:30.954Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "ToAWSmVJ1b0",
+    "url": "https://youtube.com/shorts/ToAWSmVJ1b0",
+    "privacy": "private",
+    "publishAt": "2026-12-24T15:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-24",
+    "uploadedAt": "2026-12-24T14:17:33.287Z"
+  }
+}

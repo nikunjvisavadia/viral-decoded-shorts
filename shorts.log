@@ -2312,3 +2312,51 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-24T13:00:35.209Z Missed slot(s) with no run: Thu, 24 Dec, 06:00 pm
 2026-12-24T13:00:36.499Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
 2026-12-24T13:00:36.500Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-24T14:12:52.138Z 
+=== Slot Thu, 24 Dec, 09:00 pm ===
+2026-12-24T14:12:52.138Z --- attempt 1 of 4
+2026-12-24T14:12:52.278Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-24T14:12:52.278Z Collecting trends...
+2026-12-24T14:12:54.759Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-24T14:12:54.759Z   40 candidate topics kept, 26 filtered out as sensitive or already covered
+2026-12-24T14:14:18.312Z   topics picked by Gemini gemini-4-hydrogen: Nothing Phone 4c Design Teased Before Launch | Jio Beats Airtel in November Subscriber Growth | Rizvi Breaks Gaikwad's Record With 17 Sixes
+2026-12-24T14:14:18.313Z Topic: Nothing Phone 4c Design Teased Before Launch
+2026-12-24T14:14:34.929Z   fact pack: 7 sources (1 full articles, plus Wikipedia)
+2026-12-24T14:14:51.149Z   script by Gemini gemini-4-hydrogen: 112 words
+2026-12-24T14:15:45.081Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-24T14:15:45.081Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 6,978 tokens in, 1,593 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 2,525 tokens in, 2,944 out (all free tiers, $0)
+2026-12-24T14:15:45.082Z Script saved: 20261224-nothing-phone-4c-design-teased-before-launch (112 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-24T14:15:45.083Z Recording the narration for 20261224-nothing-phone-4c-design-teased-before-launch...
+2026-12-24T14:15:58.953Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-24T14:16:02.527Z   cut 24 words read before the script: "director's notes, read this like a young Indian presenter on a trending news YouTube shot. Energetic can upbeat, clear Indian English accent, brisk pace."
+2026-12-24T14:16:02.528Z   Google voice gemini-3.8-flash-tts (Kore): 37.1s, 98% of words recognised
+2026-12-24T14:16:02.530Z   scene 1/7: 3.2s
+2026-12-24T14:16:02.530Z   scene 2/7: 5.5s
+2026-12-24T14:16:02.530Z   scene 3/7: 5.8s
+2026-12-24T14:16:02.531Z   scene 4/7: 5.7s
+2026-12-24T14:16:02.531Z   scene 5/7: 4.8s
+2026-12-24T14:16:02.531Z   scene 6/7: 5.4s
+2026-12-24T14:16:02.531Z   scene 7/7: 4.4s
+2026-12-24T14:16:02.532Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-24T14:16:07.630Z   picture for scene 2: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-24T14:16:09.731Z   picture for scene 4: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-24T14:16:16.203Z   AI pictures: 5 of 7 made (1 from Hugging Face, 4 from Cloudflare)
+2026-12-24T14:16:16.203Z   tip: a free Hugging Face token (HF_TOKEN) allows many more pictures a day
+2026-12-24T14:16:16.204Z Rendering the video for 20261224-nothing-phone-4c-design-teased-before-launch...
+2026-12-24T14:16:16.381Z   bundling the video project...
+2026-12-24T14:16:24.238Z   rendering 1111 frames (37.0s)...
+2026-12-24T14:16:24.433Z   0%
+2026-12-24T14:16:31.869Z   10%
+2026-12-24T14:16:39.377Z   20%
+2026-12-24T14:16:46.649Z   30%
+2026-12-24T14:16:53.390Z   40%
+2026-12-24T14:17:00.359Z   50%
+2026-12-24T14:17:07.050Z   60%
+2026-12-24T14:17:13.704Z   70%
+2026-12-24T14:17:20.413Z   80%
+2026-12-24T14:17:27.152Z   90%
+2026-12-24T14:17:30.366Z   100%
+2026-12-24T14:17:30.953Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261224-nothing-phone-4c-design-teased-before-launch/video.mp4
+2026-12-24T14:17:30.963Z Uploading 20261224-nothing-phone-4c-design-teased-before-launch: "Nothing Phone 4c ditches the transparent back?"
+2026-12-24T14:17:32.519Z   uploading 10.0 MB...
+2026-12-24T14:17:33.289Z   done: https://youtube.com/shorts/ToAWSmVJ1b0 (goes public Thu, 24 Dec, 09:00 pm) on channel "Viral Decoded"
