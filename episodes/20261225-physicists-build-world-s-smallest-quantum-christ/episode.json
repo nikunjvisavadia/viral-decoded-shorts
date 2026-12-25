@@ -1,0 +1,248 @@
+{
+  "id": "20261225-physicists-build-world-s-smallest-quantum-christ",
+  "createdAt": "2026-12-25T14:09:44.817Z",
+  "status": "published",
+  "topic": "Physicists Build World's Smallest Quantum Christmas Tree",
+  "category": "Science & Technology",
+  "title": "World's smallest Christmas tree is just 56 atoms big",
+  "summary": "Scientists from Portugal, Switzerland and Germany created Christmascene, a single molecule shaped like a Christmas tree measuring 1.3 nanometres tall. Using quantum mechanics and a specialised microscope, they mapped its electronic states to make it appear to twinkle.",
+  "description": "Scientists from Portugal, Switzerland and Germany created Christmascene, a single molecule shaped like a Christmas tree measuring 1.3 nanometres tall. Using quantum mechanics and a specialised microscope, they mapped its electronic states to make it appear to twinkle.\n\nSources:\nenglish.dainikjagranmpcg: https://english.dainikjagranmpcg.com/technology/worlds-tiniest-christmas-tree-has-just-56-atoms-and-twinkling/article-54183\nIndia News Network: https://www.indianewsnetwork.com/en/physicists-create-world-smallest-christmas-tree-using-quantum-mechanics-20261225\nNew Atlas: https://newatlas.com/physics/worlds-smallest-christmas-tree-quantum-fairy-lights/\nCNBCTV18: https://www.cnbctv18.com/world/world-tiniest-christmas-tree-has-just-56-atoms-and-its-own-twinkling-lights-20058758.htm\nSmithsonian Magazine: https://www.smithsonianmag.com/smart-news/see-the-worlds-smallest-christmas-tree-a-single-molecule-made-of-56-atoms-that-twinkles-thanks-to-quantum-physics-180990086/\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "quantum physics",
+    "Christmascene",
+    "nanotechnology",
+    "smallest Christmas tree",
+    "atomic scale",
+    "graphene research",
+    "science news",
+    "physics"
+  ],
+  "hashtags": [
+    "Christmascene",
+    "QuantumPhysics",
+    "Nanotechnology",
+    "AtomicScale",
+    "ScienceNews",
+    "Physics",
+    "Nanographene"
+  ],
+  "theme": "ocean",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S5",
+    "S6"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Scientists just built a Christmas tree that is only 56 atoms big.",
+      "show": "56-Atom Christmas Tree",
+      "emoji": "🎄",
+      "visual": "microscopic science particles",
+      "picture": "A glowing microscopic molecular Christmas tree made of tiny colourful spheres suspended in the centre of a dark blue scientific void.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "Named Christmascene, this single molecule is 1.3 nanometres tall. That means 50,000 of them would fit across one human hair.",
+      "show": "50,000 Fit One Hair",
+      "emoji": "🔬",
+      "visual": "quantum physics lab",
+      "picture": "A single human hair strand floating in the centre under bright laboratory lighting with tiny glowing molecular specks beside it.",
+      "statValue": "1.3 nm",
+      "statLabel": "Height of the molecule tree",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Researchers from Portugal, Switzerland and Germany were studying how carbon can become magnetic without metals. While shaping carbon rings, they spotted a tree silhouette.",
+      "show": "Magnetic Carbon Research",
+      "emoji": "🧲",
+      "visual": "carbon molecular structure",
+      "picture": "Interconnected dark grey carbon rings glowing softly with blue magnetic field lines in the centre against a deep laboratory backdrop.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "They heated a chemical precursor on metal in a vacuum to grow the 39 carbon and 17 hydrogen atoms.",
+      "show": "Grown In A Vacuum",
+      "emoji": "⚗️",
+      "visual": "chemistry vacuum chamber",
+      "picture": "A sleek metallic vacuum chamber interior with a glowing flat metal plate in the centre where tiny geometric carbon bonds form.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "To make it twinkle, they used a microscope to change voltage and colour-code its quantum states.",
+      "show": "Quantum Twinkling Lights",
+      "emoji": "✨",
+      "visual": "glowing neon particles",
+      "picture": "A sharp metallic microscope tip hovering in the centre above a glowing tree-shaped molecule that shimmers with red, green, and gold quantum light.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "It does not emit real light, but shows how precisely physicists can control matter atom by atom.",
+      "show": "Atomic Scale Control",
+      "emoji": "⚛️",
+      "visual": "futuristic quantum technology",
+      "picture": "An intricate array of glowing atoms arranged in a neat geometric pattern in the centre of a dark blue quantum space.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Would you put a quantum tree on your desk? Follow Viral Decoded for more science.",
+      "show": "Follow Viral Decoded",
+      "emoji": "👇",
+      "visual": "glowing blue particles",
+      "picture": "A festive glowing blue and gold atomic sparkler bursting gently in the centre of a dark night background.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-7.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "How did physicists create the world's tiniest Christmas tree using quantum mechanics?",
+  "whyNow": "Science and tech outlets are highlighting this microscopic quantum creation on Christmas Day.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "smallest Christmas tree quantum mechanics",
+    "trend": {
+      "title": "Physicists Create World's Smallest Christmas Tree Using Quantum Mechanics",
+      "kind": "news:technology",
+      "detail": "technology news, India News Network, 4h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "World's Tiniest Christmas Tree Has Just 56 Atoms and Twinkling Lights",
+        "publisher": "english.dainikjagranmpcg",
+        "date": "2026-12-25T04:57:00.000Z",
+        "url": "https://english.dainikjagranmpcg.com/technology/worlds-tiniest-christmas-tree-has-just-56-atoms-and-twinkling/article-54183"
+      },
+      {
+        "id": "S2",
+        "title": "Physicists Create World's Smallest Christmas Tree Using Quantum Mechanics",
+        "publisher": "India News Network",
+        "date": "2026-12-25T01:28:00.000Z",
+        "url": "https://www.indianewsnetwork.com/en/physicists-create-world-smallest-christmas-tree-using-quantum-mechanics-20261225"
+      },
+      {
+        "id": "S3",
+        "title": "World's tiniest Christmas tree is just 39 atoms big",
+        "publisher": "New Atlas",
+        "date": "2026-12-25T00:04:00.000Z",
+        "url": "https://newatlas.com/physics/worlds-smallest-christmas-tree-quantum-fairy-lights/"
+      },
+      {
+        "id": "S4",
+        "title": "'Tis The Season: Physicists Have Created The World's Smallest Christmas Tree Decorated With Quantum Mechanics",
+        "publisher": "ScienceAlert on MSN",
+        "date": "2026-12-24T20:00:00.000Z",
+        "url": "https://www.msn.com/en-us/news/other/tis-the-season-physicists-have-created-the-worlds-smallest-christmas-tree-decorated-with-quantum-mechanics/ar-AA2kiEuX"
+      },
+      {
+        "id": "S5",
+        "title": "World's tiniest Christmas tree has just 56 atoms and its own twinkling lights",
+        "publisher": "CNBCTV18",
+        "date": "2026-12-22T00:19:00.000Z",
+        "url": "https://www.cnbctv18.com/world/world-tiniest-christmas-tree-has-just-56-atoms-and-its-own-twinkling-lights-20058758.htm"
+      },
+      {
+        "id": "S6",
+        "title": "See the World’s Smallest Christmas Tree, a Single Molecule Made of 56 Atoms That Twinkles Thanks to Quantum Physics",
+        "publisher": "Smithsonian Magazine",
+        "date": "2026-12-21T07:01:00.000Z",
+        "url": "https://www.smithsonianmag.com/smart-news/see-the-worlds-smallest-christmas-tree-a-single-molecule-made-of-56-atoms-that-twinkles-thanks-to-quantum-physics-180990086/"
+      },
+      {
+        "id": "S7",
+        "title": "Discovery of nuclear fission (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Discovery_of_nuclear_fission"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-25T14:19:53.321Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 41.39
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 41.4
+  },
+  "reviewedAt": "2026-12-25T14:19:51.207Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "iISZdCI-sDo",
+    "url": "https://youtube.com/shorts/iISZdCI-sDo",
+    "privacy": "private",
+    "publishAt": "2026-12-25T15:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-25",
+    "uploadedAt": "2026-12-25T14:19:53.321Z"
+  }
+}

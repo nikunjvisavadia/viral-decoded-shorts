@@ -2420,3 +2420,58 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-25T13:00:33.554Z Missed slot(s) with no run: Fri, 25 Dec, 06:00 pm
 2026-12-25T13:00:34.361Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
 2026-12-25T13:00:34.362Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-25T14:09:44.684Z 
+=== Slot Fri, 25 Dec, 09:00 pm ===
+2026-12-25T14:09:44.684Z --- attempt 1 of 4
+2026-12-25T14:09:44.817Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-25T14:09:44.817Z Collecting trends...
+2026-12-25T14:09:47.139Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-25T14:09:47.139Z   40 candidate topics kept, 25 filtered out as sensitive or already covered
+2026-12-25T14:12:35.277Z   topics picked by Gemini gemini-4-hydrogen: CERT-In Issues Urgent iOS 27.3.1 Warning for iPhones | Physicists Build World's Smallest Quantum Christmas Tree | Next-Gen Bajaj Pulsar 220F Launching Early 2027
+2026-12-25T14:12:35.277Z Topic: CERT-In Issues Urgent iOS 27.3.1 Warning for iPhones
+2026-12-25T14:12:35.940Z   fact pack: 1 sources (0 full articles, plus Wikipedia)
+2026-12-25T14:12:35.940Z   too little news for "CERT-In iPhone iOS 27.3.1 warning"
+2026-12-25T14:12:36.452Z   fact pack: 1 sources (0 full articles, plus Wikipedia)
+2026-12-25T14:12:36.452Z   too little news for "CERT-In Issues Urgent iOS 27.3.1 Warning for iPhones"
+2026-12-25T14:13:01.395Z   fact pack: 2 sources (0 full articles, plus Wikipedia)
+2026-12-25T14:13:01.395Z   too little news for "CERT-In Warns iPhone Users in India iOS 27.3.1 Is the Safer Update"
+2026-12-25T14:13:01.395Z   not used: not enough news coverage to fact-check it
+2026-12-25T14:13:01.395Z Topic: Physicists Build World's Smallest Quantum Christmas Tree
+2026-12-25T14:13:05.211Z   fact pack: 7 sources (3 full articles, plus Wikipedia)
+2026-12-25T14:17:02.782Z   script by Gemini gemini-4-hydrogen: 123 words
+2026-12-25T14:17:21.235Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-25T14:17:21.236Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 8,033 tokens in, 1,466 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 3,449 tokens in, 1,674 out (all free tiers, $0)
+2026-12-25T14:17:21.237Z Script saved: 20261225-physicists-build-world-s-smallest-quantum-christ (123 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-25T14:17:21.238Z Recording the narration for 20261225-physicists-build-world-s-smallest-quantum-christ...
+2026-12-25T14:17:37.157Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-25T14:17:41.337Z   cut 24 words read before the script: "Directors notes, read this like a young Indian presenter on a trending news YouTube shot, energetic and upbeat, clear Indian English accent, brisk pace."
+2026-12-25T14:17:41.338Z   Google voice gemini-3.8-flash-tts (Kore): 40.7s, 100% of words recognised
+2026-12-25T14:17:41.339Z   scene 1/7: 3.7s
+2026-12-25T14:17:41.339Z   scene 2/7: 8.1s
+2026-12-25T14:17:41.340Z   scene 3/7: 8.1s
+2026-12-25T14:17:41.340Z   scene 4/7: 5.7s
+2026-12-25T14:17:41.341Z   scene 5/7: 4.4s
+2026-12-25T14:17:41.341Z   scene 6/7: 5.0s
+2026-12-25T14:17:41.341Z   scene 7/7: 4.2s
+2026-12-25T14:17:41.342Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-25T14:18:14.299Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-25T14:18:16.092Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-25T14:18:25.077Z   AI pictures: 7 of 7 made (3 from Hugging Face, 4 from Cloudflare)
+2026-12-25T14:18:25.078Z Rendering the video for 20261225-physicists-build-world-s-smallest-quantum-christ...
+2026-12-25T14:18:25.226Z   bundling the video project...
+2026-12-25T14:18:33.869Z   rendering 1242 frames (41.4s)...
+2026-12-25T14:18:34.076Z   0%
+2026-12-25T14:18:42.396Z   10%
+2026-12-25T14:18:51.347Z   20%
+2026-12-25T14:18:59.489Z   30%
+2026-12-25T14:19:07.428Z   40%
+2026-12-25T14:19:15.065Z   50%
+2026-12-25T14:19:22.873Z   60%
+2026-12-25T14:19:31.077Z   70%
+2026-12-25T14:19:39.085Z   80%
+2026-12-25T14:19:46.710Z   90%
+2026-12-25T14:19:50.620Z   100%
+2026-12-25T14:19:51.206Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261225-physicists-build-world-s-smallest-quantum-christ/video.mp4
+2026-12-25T14:19:51.216Z Uploading 20261225-physicists-build-world-s-smallest-quantum-christ: "World's smallest Christmas tree is just 56 atoms big"
+2026-12-25T14:19:52.804Z   uploading 13.7 MB...
+2026-12-25T14:19:53.324Z   done: https://youtube.com/shorts/iISZdCI-sDo (goes public Fri, 25 Dec, 09:00 pm) on channel "Viral Decoded"
