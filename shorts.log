@@ -2367,3 +2367,51 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-24T20:04:50.424Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-24T20:18:38.160Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-25T01:00:35.766Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-25T07:00:48.955Z Missed slot(s) with no run: Fri, 25 Dec, 09:00 am
+2026-12-25T07:00:49.978Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
+2026-12-25T07:00:49.980Z 
+=== Slot Fri, 25 Dec, 01:00 pm ===
+2026-12-25T07:00:49.980Z --- attempt 1 of 4
+2026-12-25T07:00:50.119Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-25T07:00:50.119Z Collecting trends...
+2026-12-25T07:00:52.067Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-25T07:00:52.067Z   40 candidate topics kept, 22 filtered out as sensitive or already covered
+2026-12-25T07:02:13.875Z   topics picked by Gemini gemini-4-hydrogen: Abhishek Sharma Equals Cricket World Record | Harry Potter HBO Series Premieres on Christmas Day | NASA Unveils Cosmic Christmas Tree in Space
+2026-12-25T07:02:13.876Z Topic: Abhishek Sharma Equals Cricket World Record
+2026-12-25T07:02:30.187Z   fact pack: 3 sources (1 full articles, plus Wikipedia)
+2026-12-25T07:02:58.812Z   script by Gemini gemini-4-hydrogen: 122 words
+2026-12-25T07:03:20.396Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-25T07:03:20.397Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 6,325 tokens in, 1,105 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 2,049 tokens in, 972 out (all free tiers, $0)
+2026-12-25T07:03:20.398Z Script saved: 20261225-abhishek-sharma-equals-cricket-world-record (122 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-25T07:03:20.399Z Recording the narration for 20261225-abhishek-sharma-equals-cricket-world-record...
+2026-12-25T07:03:33.661Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-25T07:03:39.922Z   cut 24 words read before the script: "Directors' notes. Read this like a young Indian presenter on a trending news YouTube short. Energetic an upbeat, clear Indian English accent, risk -base."
+2026-12-25T07:03:39.922Z   Google voice gemini-3.8-flash-tts (Kore): 39.0s, 95% of words recognised
+2026-12-25T07:03:39.924Z   scene 1/6: 3.8s
+2026-12-25T07:03:39.925Z   scene 2/6: 9.7s
+2026-12-25T07:03:39.925Z   scene 3/6: 4.4s
+2026-12-25T07:03:39.926Z   scene 4/6: 8.7s
+2026-12-25T07:03:39.926Z   scene 5/6: 5.6s
+2026-12-25T07:03:39.926Z   scene 6/6: 5.6s
+2026-12-25T07:03:39.928Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-25T07:03:59.092Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-25T07:04:00.690Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-25T07:04:04.033Z   AI pictures: 6 of 6 made (3 from Hugging Face, 3 from Cloudflare)
+2026-12-25T07:04:04.034Z Rendering the video for 20261225-abhishek-sharma-equals-cricket-world-record...
+2026-12-25T07:04:04.317Z   bundling the video project...
+2026-12-25T07:04:15.515Z   rendering 1194 frames (39.8s)...
+2026-12-25T07:04:15.719Z   0%
+2026-12-25T07:04:27.332Z   10%
+2026-12-25T07:04:37.770Z   20%
+2026-12-25T07:04:47.119Z   30%
+2026-12-25T07:04:56.592Z   40%
+2026-12-25T07:05:06.069Z   50%
+2026-12-25T07:05:15.494Z   60%
+2026-12-25T07:05:24.797Z   70%
+2026-12-25T07:05:34.307Z   80%
+2026-12-25T07:05:43.817Z   90%
+2026-12-25T07:05:48.685Z   100%
+2026-12-25T07:05:49.430Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261225-abhishek-sharma-equals-cricket-world-record/video.mp4
+2026-12-25T07:05:49.443Z Uploading 20261225-abhishek-sharma-equals-cricket-world-record: "Abhishek Sharma Equals Cricket World Record With 41 Matches"
+2026-12-25T07:05:52.142Z   uploading 13.5 MB...
+2026-12-25T07:05:52.983Z   done: https://youtube.com/shorts/tfnLk8ZtVOQ (goes public Fri, 25 Dec, 01:00 pm) on channel "Viral Decoded"

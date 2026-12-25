@@ -1,0 +1,206 @@
+{
+  "id": "20261225-abhishek-sharma-equals-cricket-world-record",
+  "createdAt": "2026-12-25T07:00:50.118Z",
+  "status": "published",
+  "topic": "Abhishek Sharma Equals Cricket World Record",
+  "category": "Sports",
+  "title": "Abhishek Sharma Equals Cricket World Record With 41 Matches",
+  "summary": "Abhishek Sharma has equalled the world record for playing the most T20I matches in a calendar year during the second T20I against Sri Lanka in Cuttack. With 41 matches this year, the Indian all-rounder is also closing in on Rohit Sharma's record and three more T20 milestones.",
+  "description": "Abhishek Sharma has equalled the world record for playing the most T20I matches in a calendar year during the second T20I against Sri Lanka in Cuttack. With 41 matches this year, the Indian all-rounder is also closing in on Rohit Sharma's record and three more T20 milestones.\n\nSources:\nNDTV Sports on MSN: https://www.msn.com/en-in/sports/cricket/abhishek-sharma-equals-world-record-on-verge-of-achieving-stunning-feat/ar-AA2kj5io\nABP News: https://news.abplive.com/sports/cricket/abhishek-sharma-can-break-rohit-sharma-record-3-other-big-t20-milestones-in-sight-1881311\nWikipedia: https://en.wikipedia.org/wiki/Abhishek_Sharma\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Abhishek Sharma",
+    "Abhishek Sharma world record",
+    "Abhishek Sharma T20I",
+    "India vs Sri Lanka",
+    "Rohit Sharma record",
+    "Indian cricket",
+    "Cuttack T20I",
+    "T20 cricket records"
+  ],
+  "hashtags": [
+    "AbhishekSharma",
+    "CricketWorldRecord",
+    "INDvsSL",
+    "RohitSharma",
+    "T20ICricket",
+    "SunrisersHyderabad",
+    "IndianCricket"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Abhishek Sharma just equalled a huge cricket world record in Cuttack.",
+      "show": "World Record Equalled",
+      "emoji": "🏏",
+      "visual": "cricket stadium",
+      "picture": "A bright spotlight shining down on a cricket pitch at night inside a packed stadium with a silhouette of a batter ready to strike in the centre.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "The second T 20 international against Sri Lanka was his 41st match in this calendar year. That ties the world record for most T 20 international matches played in a single year.",
+      "show": "41 Matches This Year",
+      "emoji": "🔥",
+      "visual": "cricket pitch",
+      "picture": "A glowing red cricket ball resting on lush green grass in the centre of the frame with dramatic stadium floodlights blurred in the background.",
+      "statValue": "41",
+      "statLabel": "T20I matches in one year",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "This big moment is part of an unforgettable run for the Indian batting all-rounder.",
+      "show": "Unforgettable Year",
+      "emoji": "⭐",
+      "visual": "cricket batter silhouette",
+      "picture": "A dramatic silhouette of a left-handed batter swinging a wooden cricket bat under golden stadium lights with cheering fans in the distance.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "Abhishek Sharma plays for Sunrisers Hyderabad, and he was also part of India's winning squads at the 2025 Asia Cup and 2026 T 20 World Cup.",
+      "show": "Major Career Highlights",
+      "emoji": "🏆",
+      "visual": "trophy celebration",
+      "picture": "A shiny golden trophy sitting on a pedestal in the centre of the frame, surrounded by falling golden confetti and bright spotlights.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Sunrisers Hyderabad",
+        "2025 Asia Cup",
+        "2026 World Cup"
+      ],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Now, reports say he can break Rohit Sharma's record, with 3 other big T 20 milestones in sight.",
+      "show": "More Milestones Ahead",
+      "emoji": "🚀",
+      "visual": "stadium crowd cheering",
+      "picture": "A massive crowd of fans seen from behind raising their hands in excitement toward a brightly lit green cricket field at night.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Which record do you think Abhishek Sharma will break next? Tell us in the comments, and follow for more cricket updates.",
+      "show": "Follow For More",
+      "emoji": "💬",
+      "visual": "cricket stumps field",
+      "picture": "Wooden cricket stumps lit by warm evening sunlight in the centre of a quiet green field after a match.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Which world record did Abhishek Sharma equal and what milestone is he about to break?",
+  "whyNow": "Abhishek Sharma equalled a world record today and is on the verge of achieving another major feat.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Abhishek Sharma equals world record",
+    "trend": {
+      "title": "Abhishek Sharma Equals World Record, On Verge Of Achieving Stunning Feat",
+      "kind": "news:sports",
+      "detail": "sports news, NDTV Sports, 3h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Abhishek Sharma equals world record, on verge of achieving stunning feat",
+        "publisher": "NDTV Sports on MSN",
+        "date": "2026-12-24T20:08:26.000Z",
+        "url": "https://www.msn.com/en-in/sports/cricket/abhishek-sharma-equals-world-record-on-verge-of-achieving-stunning-feat/ar-AA2kj5io"
+      },
+      {
+        "id": "S2",
+        "title": "Abhishek Sharma Can Break Rohit Sharma's Record, 3 Other Big T20 Milestones In Sight",
+        "publisher": "ABP News",
+        "date": "2026-12-22T22:52:00.000Z",
+        "url": "https://news.abplive.com/sports/cricket/abhishek-sharma-can-break-rohit-sharma-record-3-other-big-t20-milestones-in-sight-1881311"
+      },
+      {
+        "id": "S3",
+        "title": "Abhishek Sharma (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Abhishek_Sharma"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-25T07:05:52.981Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 39.78
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 39.8
+  },
+  "reviewedAt": "2026-12-25T07:05:49.431Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "tfnLk8ZtVOQ",
+    "url": "https://youtube.com/shorts/tfnLk8ZtVOQ",
+    "privacy": "private",
+    "publishAt": "2026-12-25T07:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-25",
+    "uploadedAt": "2026-12-25T07:05:52.981Z"
+  }
+}
