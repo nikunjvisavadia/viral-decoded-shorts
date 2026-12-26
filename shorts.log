@@ -2482,3 +2482,58 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-25T19:58:20.917Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-25T20:14:07.237Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-26T01:00:38.197Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-26T07:00:38.141Z Missed slot(s) with no run: Sat, 26 Dec, 09:00 am
+2026-12-26T07:00:39.140Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
+2026-12-26T07:00:39.142Z 
+=== Slot Sat, 26 Dec, 01:00 pm ===
+2026-12-26T07:00:39.142Z --- attempt 1 of 4
+2026-12-26T07:00:39.246Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-26T07:00:39.246Z Collecting trends...
+2026-12-26T07:00:40.917Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-26T07:00:40.918Z   40 candidate topics kept, 21 filtered out as sensitive or already covered
+2026-12-26T07:00:59.460Z   topics picked by Gemini gemini-4-hydrogen: Why National Payments Corporation of India Is Trending | Harry Potter TV Series Buzz and New Trailer | Indian Cricket Team Makes History in Strange 2026
+2026-12-26T07:00:59.460Z Topic: Why National Payments Corporation of India Is Trending
+2026-12-26T07:01:18.507Z   fact pack: 2 sources (0 full articles, plus Wikipedia)
+2026-12-26T07:01:18.507Z   too little news for "National Payments Corporation of India news"
+2026-12-26T07:01:19.112Z   fact pack: 1 sources (0 full articles, plus Wikipedia)
+2026-12-26T07:01:19.112Z   too little news for "Why National Payments Corporation of India Is Trending"
+2026-12-26T07:01:35.374Z   fact pack: 3 sources (1 full articles, plus Wikipedia)
+2026-12-26T07:02:57.568Z   script by Gemini gemini-4-hydrogen: 119 words
+2026-12-26T07:03:33.180Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-26T07:03:33.181Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 6,507 tokens in, 1,094 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 2,060 tokens in, 3,248 out (all free tiers, $0)
+2026-12-26T07:03:33.183Z Script saved: 20261226-why-national-payments-corporation-of-india-is-tr (119 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-26T07:03:33.183Z Recording the narration for 20261226-why-national-payments-corporation-of-india-is-tr...
+2026-12-26T07:03:46.300Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-26T07:03:51.150Z   could not find where each scene starts in Google's recording; asking again
+2026-12-26T07:04:10.952Z   could not find where each scene starts in Google's recording; trying the next one
+2026-12-26T07:04:24.678Z   cut 24 words read before the script: "Directors notes, read this like a young Indian presenter on a trending news YouTube short. Energetic and upbeat, clear Indian English accent, "Prisc PACE.""
+2026-12-26T07:04:24.679Z   Google voice gemini-3.8-flash-lite-tts (Kore): 44.6s, 77% of words recognised
+2026-12-26T07:04:24.681Z   scene 1/7: 5.5s
+2026-12-26T07:04:24.682Z   scene 2/7: 8.5s
+2026-12-26T07:04:24.683Z   scene 3/7: 8.0s
+2026-12-26T07:04:24.684Z   scene 4/7: 6.9s
+2026-12-26T07:04:24.684Z   scene 5/7: 4.3s
+2026-12-26T07:04:24.684Z   scene 6/7: 6.5s
+2026-12-26T07:04:24.684Z   scene 7/7: 3.6s
+2026-12-26T07:04:24.686Z   voice: Google gemini-3.8-flash-tts x2, gemini-3.8-flash-lite-tts x1 (free tier, $0)
+2026-12-26T07:04:38.270Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-26T07:04:40.659Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-26T07:04:45.790Z   AI pictures: 7 of 7 made (3 from Hugging Face, 4 from Cloudflare)
+2026-12-26T07:04:45.791Z Rendering the video for 20261226-why-national-payments-corporation-of-india-is-tr...
+2026-12-26T07:04:46.023Z   bundling the video project...
+2026-12-26T07:05:00.099Z   rendering 1362 frames (45.4s)...
+2026-12-26T07:05:00.345Z   0%
+2026-12-26T07:05:17.462Z   10%
+2026-12-26T07:05:31.534Z   20%
+2026-12-26T07:05:45.240Z   30%
+2026-12-26T07:05:59.003Z   40%
+2026-12-26T07:06:12.381Z   50%
+2026-12-26T07:06:26.541Z   60%
+2026-12-26T07:06:39.909Z   70%
+2026-12-26T07:06:53.282Z   80%
+2026-12-26T07:07:06.917Z   90%
+2026-12-26T07:07:13.940Z   100%
+2026-12-26T07:07:14.704Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261226-why-national-payments-corporation-of-india-is-tr/video.mp4
+2026-12-26T07:07:14.722Z Uploading 20261226-why-national-payments-corporation-of-india-is-tr: "How NPCI powers India's payments"
+2026-12-26T07:07:15.718Z   uploading 14.7 MB...
+2026-12-26T07:07:16.274Z   done: https://youtube.com/shorts/kTOV1lWI9ok (goes public Sat, 26 Dec, 01:00 pm) on channel "Viral Decoded"

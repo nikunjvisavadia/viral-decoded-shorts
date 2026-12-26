@@ -1,0 +1,222 @@
+{
+  "id": "20261226-why-national-payments-corporation-of-india-is-tr",
+  "createdAt": "2026-12-26T07:00:39.245Z",
+  "status": "published",
+  "topic": "Why National Payments Corporation of India Is Trending",
+  "category": "Science & Technology",
+  "title": "How NPCI powers India's payments",
+  "summary": "NPCI powers India's biggest retail payment systems, from Aadhaar-enabled cash withdrawals to UPI. Here is how its latest November 2026 numbers and a paused UPI fee update affect millions of users.",
+  "description": "NPCI powers India's biggest retail payment systems, from Aadhaar-enabled cash withdrawals to UPI. Here is how its latest November 2026 numbers and a paused UPI fee update affect millions of users.\n\nSources:\nMediaNama: https://www.medianama.com/2026/12/223-aadhaar-payments-cross-105-million-november/\nABP News on MSN: https://www.msn.com/en-in/news/other/upi-payment-charges-will-customers-have-to-pay-extra-what-the-government-told-parliament/ar-AA2k7aU6\nWikipedia: https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "NPCI",
+    "National Payments Corporation of India",
+    "UPI",
+    "AePS",
+    "digital payments India",
+    "BHIM Aadhaar Pay",
+    "UPI MDR",
+    "RBI"
+  ],
+  "hashtags": [
+    "NPCI",
+    "UPI",
+    "AePS",
+    "DigitalPayments",
+    "BHIMAadhaarPay",
+    "CashlessIndia",
+    "RBI"
+  ],
+  "theme": "ocean",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Over 105 million Aadhaar-enabled payments happened in a single month across India.",
+      "show": "105 Million Payments",
+      "emoji": "💳",
+      "visual": "mobile payment hand",
+      "picture": "A pair of hands holding the back of a sleek smartphone in a bustling Indian street market at dusk, with warm golden light trails swirling around the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Behind this is N P C I, the National Payments Corporation of India, created by the R B I and Indian Banks Association to run retail payments.",
+      "show": "Powering India's Payments",
+      "emoji": "🏦",
+      "visual": "digital network globe",
+      "picture": "A glowing network of golden light nodes and connecting lines floating above a dark modern city skyline at dusk, centred in the frame, representing a nationwide payment network.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "Its Aadhaar Enabled Payment System grew 4.3 percent in November 2026 to 105.2 million transactions.",
+      "show": "Aadhaar Payments Surge",
+      "emoji": "📈",
+      "visual": "rising light graph",
+      "picture": "A glowing upward-pointing emerald light arrow rising through translucent geometric glass blocks against a deep blue background, centred in the frame.",
+      "statValue": "105.2M",
+      "statLabel": "AePS transactions in November 2026",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "Cash withdrawals made up 98.3 percent of that, worth over 26,802 crore rupees.",
+      "show": "Cash Still Leads",
+      "emoji": "💵",
+      "visual": "atm cash machine",
+      "picture": "Clean stacks of abstract glowing paper notes and shimmering golden coins floating in balance in the centre of a dark studio frame, softly lit in blue and gold.",
+      "statValue": "98.3%",
+      "statLabel": "Share of AePS cash withdrawals",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "N P C I also powers B H I M Aadhaar Pay and U P I.",
+      "show": "Key Payment Systems",
+      "emoji": "📱",
+      "visual": "digital wallet icons",
+      "picture": "Three glowing abstract digital icons, a fingerprint ring, a golden coin, and a lightning bolt, hovering side by side above an open palm in the centre of a dark blue frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Cash Withdrawals",
+        "BHIM Aadhaar Pay",
+        "UPI Payments"
+      ],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "And U P I users got temporary relief as a proposed Merchant Discount Rate fee on select transactions was put on hold.",
+      "show": "UPI Fee On Hold",
+      "emoji": "✅",
+      "visual": "happy shopper market",
+      "picture": "A smiling customer silhouette seen from behind at a bright sunlit fruit stall, with a soft green glowing aura floating in the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Do you prefer U P I or cash? Comment below and follow for more!",
+      "show": "Cash Or UPI?",
+      "emoji": "💬",
+      "visual": "cozy glowing room",
+      "picture": "A pair of hands resting near a softly glowing geometric orb in a cozy warmly lit room, with gentle light ripples radiating from the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-7.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "What is NPCI, how does it power India's digital payments, and why is it in the news today?",
+  "whyNow": "NPCI is surging across Google searches, top news, and Wikipedia with over 1.16 lakh reads from India today.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "National Payments Corporation of India news",
+    "trend": {
+      "title": "National Payments Corporation of India",
+      "kind": "wikipedia",
+      "detail": "1,16,400 Wikipedia reads from India, +158% on the day"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Aadhaar-enabled payments rise 4.3% to 105.2 million in November, cash withdrawals account for 98.3%",
+        "publisher": "MediaNama",
+        "date": "2026-12-24T00:06:00.000Z",
+        "url": "https://www.medianama.com/2026/12/223-aadhaar-payments-cross-105-million-november/"
+      },
+      {
+        "id": "S2",
+        "title": "UPI Payment Charges: Will Customers Have To Pay Extra? What The Government Told Parliament",
+        "publisher": "ABP News on MSN",
+        "date": "2026-12-22T06:54:00.000Z",
+        "url": "https://www.msn.com/en-in/news/other/upi-payment-charges-will-customers-have-to-pay-extra-what-the-government-told-parliament/ar-AA2k7aU6"
+      },
+      {
+        "id": "S3",
+        "title": "National Payments Corporation of India (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-26T07:07:16.272Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 45.37
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 45.4
+  },
+  "reviewedAt": "2026-12-26T07:07:14.705Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "kTOV1lWI9ok",
+    "url": "https://youtube.com/shorts/kTOV1lWI9ok",
+    "privacy": "private",
+    "publishAt": "2026-12-26T07:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-26",
+    "uploadedAt": "2026-12-26T07:07:16.271Z"
+  }
+}
