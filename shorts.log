@@ -2616,3 +2616,49 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-27T13:00:30.697Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
 2026-12-27T13:00:30.698Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-27T13:47:41.580Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-27T14:00:49.356Z 
+=== Slot Sun, 27 Dec, 09:00 pm ===
+2026-12-27T14:00:49.356Z --- attempt 1 of 4
+2026-12-27T14:00:49.474Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-27T14:00:49.475Z Collecting trends...
+2026-12-27T14:00:51.631Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-27T14:00:51.631Z   40 candidate topics kept, 22 filtered out as sensitive or already covered
+2026-12-27T14:01:02.251Z   topics picked by Gemini gemini-4-hydrogen: Why Apple May Skip iPhone 19 for iPhone 20 | Uday Saharan Hits 18 Sixes in Vijay Hazare Trophy | New Harry Potter Series Gets Glowing JK Rowling Review
+2026-12-27T14:01:02.251Z Topic: Why Apple May Skip iPhone 19 for iPhone 20
+2026-12-27T14:01:19.083Z   fact pack: 7 sources (3 full articles, plus Wikipedia)
+2026-12-27T14:06:27.598Z   script by Gemini gemini-4-hydrogen: 112 words
+2026-12-27T14:07:25.076Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-27T14:07:25.077Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 8,494 tokens in, 1,526 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 3,726 tokens in, 3,529 out (all free tiers, $0)
+2026-12-27T14:07:25.078Z Script saved: 20261227-why-apple-may-skip-iphone-19-for-iphone-20 (112 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-27T14:07:25.079Z Recording the narration for 20261227-why-apple-may-skip-iphone-19-for-iphone-20...
+2026-12-27T14:07:38.029Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-27T14:07:44.341Z   cut 24 words read before the script: "Directors notes, read this like a young Indian presenter on a trending news YouTube shot. Energetic and upbeat, clear Indian English accent. Brisk base."
+2026-12-27T14:07:44.342Z   Google voice gemini-3.8-flash-tts (Kore): 37.0s, 98% of words recognised
+2026-12-27T14:07:44.345Z   scene 1/6: 3.3s
+2026-12-27T14:07:44.345Z   scene 2/6: 7.1s
+2026-12-27T14:07:44.346Z   scene 3/6: 3.1s
+2026-12-27T14:07:44.347Z   scene 4/6: 6.7s
+2026-12-27T14:07:44.347Z   scene 5/6: 6.5s
+2026-12-27T14:07:44.347Z   scene 6/6: 5.9s
+2026-12-27T14:07:44.349Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-27T14:08:26.224Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-27T14:08:28.159Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-27T14:08:31.352Z   AI pictures: 6 of 6 made (3 from Hugging Face, 3 from Cloudflare)
+2026-12-27T14:08:31.353Z Rendering the video for 20261227-why-apple-may-skip-iphone-19-for-iphone-20...
+2026-12-27T14:08:31.706Z   bundling the video project...
+2026-12-27T14:08:44.635Z   rendering 1040 frames (34.7s)...
+2026-12-27T14:08:44.881Z   0%
+2026-12-27T14:08:57.507Z   10%
+2026-12-27T14:09:08.901Z   20%
+2026-12-27T14:09:18.991Z   30%
+2026-12-27T14:09:30.138Z   40%
+2026-12-27T14:09:40.038Z   50%
+2026-12-27T14:09:49.774Z   60%
+2026-12-27T14:10:00.065Z   70%
+2026-12-27T14:10:10.607Z   80%
+2026-12-27T14:10:21.072Z   90%
+2026-12-27T14:10:26.780Z   100%
+2026-12-27T14:10:27.520Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261227-why-apple-may-skip-iphone-19-for-iphone-20/video.mp4
+2026-12-27T14:10:27.541Z Uploading 20261227-why-apple-may-skip-iphone-19-for-iphone-20: "Why Apple might skip the iPhone 19 for iPhone 20"
+2026-12-27T14:10:29.283Z   uploading 10.1 MB...
+2026-12-27T14:10:30.099Z   done: https://youtube.com/shorts/5-_g6UV8KIk (goes public Sun, 27 Dec, 09:00 pm) on channel "Viral Decoded"

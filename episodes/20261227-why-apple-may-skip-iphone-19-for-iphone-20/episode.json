@@ -1,0 +1,233 @@
+{
+  "id": "20261227-why-apple-may-skip-iphone-19-for-iphone-20",
+  "createdAt": "2026-12-27T14:00:49.474Z",
+  "status": "published",
+  "topic": "Why Apple May Skip iPhone 19 for iPhone 20",
+  "category": "Science & Technology",
+  "title": "Why Apple might skip the iPhone 19 for iPhone 20",
+  "summary": "Reports suggest Apple could skip the iPhone 19 name and launch the iPhone 20 in 2027 to mark the smartphone's 20th anniversary. Here is why Apple has a history of skipping numbers and what leaks hint about the new design.",
+  "description": "Reports suggest Apple could skip the iPhone 19 name and launch the iPhone 20 in 2027 to mark the smartphone's 20th anniversary. Here is why Apple has a history of skipping numbers and what leaks hint about the new design.\n\nSources:\nnews.laodong: https://news.laodong.vn/cong-nghe/apple-co-the-bo-qua-iphone-19-ra-mat-thang-iphone-20-1823453.ldo\nIndia News Network: https://www.indianewsnetwork.com/en/apple-iphone-20-why-2027-model-skips-iphone-19-20th-anniversary-20261227\nenglish.dainikjagranmpcg: https://english.dainikjagranmpcg.com/technology/-apple-may-skip-iphone-19-launch-iphone-20-in/article-54748\nGulf News: https://gulfnews.com/technology/iphone-20-leaks-release-date-price-design-and-what-happened-to-iphone-19-1.500794789\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "iPhone 20",
+    "iPhone 19",
+    "Apple 2027",
+    "iPhone anniversary",
+    "Apple rumours",
+    "iPhone X",
+    "tech news",
+    "smartphone design"
+  ],
+  "hashtags": [
+    "iPhone20",
+    "iPhone19",
+    "Apple",
+    "TechNews",
+    "Smartphones",
+    "iPhoneAnniversary"
+  ],
+  "theme": "ocean",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Apple might skip the iPhone 19 and jump straight to the iPhone 20.",
+      "show": "No iPhone 19?",
+      "emoji": "📱",
+      "visual": "modern smartphone glow",
+      "picture": "A sleek, futuristic dark glass smartphone floating in the centre of a soft blue glowing spotlight against a minimalist dark background.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "Reports say Apple plans to launch the iPhone 20 in 2027 to mark 20 years since the original iPhone arrived in 2007.",
+      "show": "20th Anniversary Milestone",
+      "emoji": "🎉",
+      "visual": "golden celebration sparks",
+      "picture": "A sleek modern smartphone resting on a dark glass pedestal in the centre of a softly lit studio, surrounded by warm golden celebration sparks.",
+      "statValue": "20 yrs",
+      "statLabel": "Since the original iPhone launched",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "If this sounds familiar, Apple has actually done this exact thing before.",
+      "show": "History Repeats",
+      "emoji": "🔄",
+      "visual": "two smartphones desk",
+      "picture": "Two sleek smartphones from different eras lying side by side in the centre of a clean wooden desk under soft overhead studio lighting.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "In 2017, for the tenth anniversary, Apple skipped the iPhone 9 and launched the iPhone X, using the Roman numeral for 10.",
+      "show": "Skipped iPhone 9",
+      "emoji": "🔟",
+      "visual": "tech presentation stage",
+      "picture": "A dramatic dark stage with a bright blue circular spotlight shining on a sleek glass smartphone in the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "Leaks hint the iPhone 20 Pro could also bring big design changes, like a four-sided curved screen and a single pill cutout.",
+      "show": "Big Design Rumours",
+      "emoji": "✨",
+      "visual": "curved glass display",
+      "picture": "A close-up of a sleek, edge-to-edge curved glass smartphone body held gently by two hands in the centre of a softly blurred modern room.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Quad-curved screen",
+        "Single pill cutout"
+      ],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Apple has not confirmed this yet. Would you prefer an iPhone 20 or iPhone 19? Comment below and follow for more!",
+      "show": "19 or 20?",
+      "emoji": "💬",
+      "visual": "hands holding smartphone",
+      "picture": "A person's hands holding a blank glowing smartphone in the centre of a cosy, dimly lit living room, seen from over the shoulder.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Why is Apple reportedly skipping the iPhone 19 name for its 2027 smartphone?",
+  "whyNow": "Tech news outlets are reporting today that Apple plans to jump straight to iPhone 20 to mark the device's 20th anniversary.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Apple iPhone 20 skip iPhone 19",
+    "trend": {
+      "title": "Apple iPhone 20: Why the 2027 model skips iPhone 19 for 20th anniversary",
+      "kind": "news:technology",
+      "detail": "technology news, India News Network, 5h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Apple may skip iPhone 19, launch iPhone 20 directly",
+        "publisher": "news.laodong",
+        "date": "2026-12-27T01:24:00.000Z",
+        "url": "https://news.laodong.vn/cong-nghe/apple-co-the-bo-qua-iphone-19-ra-mat-thang-iphone-20-1823453.ldo"
+      },
+      {
+        "id": "S2",
+        "title": "Apple iPhone 20: Why the 2027 model skips iPhone 19 for 20th anniversary",
+        "publisher": "India News Network",
+        "date": "2026-12-27T01:05:00.000Z",
+        "url": "https://www.indianewsnetwork.com/en/apple-iphone-20-why-2027-model-skips-iphone-19-20th-anniversary-20261227"
+      },
+      {
+        "id": "S3",
+        "title": "Apple May Skip iPhone 19, Launch iPhone 20 in 2027: Here's Why",
+        "publisher": "english.dainikjagranmpcg",
+        "date": "2026-12-26T16:00:00.000Z",
+        "url": "https://english.dainikjagranmpcg.com/technology/-apple-may-skip-iphone-19-launch-iphone-20-in/article-54748"
+      },
+      {
+        "id": "S4",
+        "title": "iPhone 20 leaks: Release date, price, design and what happened to iPhone 19",
+        "publisher": "Gulf News",
+        "date": "2026-12-24T02:44:00.000Z",
+        "url": "https://gulfnews.com/technology/iphone-20-leaks-release-date-price-design-and-what-happened-to-iphone-19-1.500794789"
+      },
+      {
+        "id": "S5",
+        "title": "No iPhone 19? Apple Could Jump Straight to iPhone 20, New Report Suggests",
+        "publisher": "Mashable India",
+        "date": "2026-12-23T03:42:00.000Z",
+        "url": "https://in.mashable.com/tech/117600/no-iphone-19-apple-could-jump-straight-to-iphone-20-new-report-suggests"
+      },
+      {
+        "id": "S6",
+        "title": "Apple to Launch iPhone 20 in 2027 for 20th Anniversary",
+        "publisher": "Newspoint on MSN",
+        "date": "2026-12-23T01:05:00.000Z",
+        "url": "https://www.msn.com/en-in/news/other/apple-to-launch-iphone-20-in-2027-for-20th-anniversary/ar-AA2kaFsF"
+      },
+      {
+        "id": "S7",
+        "title": "IPhone 4s (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/IPhone_4s"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-27T14:10:30.097Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 34.65
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 34.67
+  },
+  "reviewedAt": "2026-12-27T14:10:27.521Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "5-_g6UV8KIk",
+    "url": "https://youtube.com/shorts/5-_g6UV8KIk",
+    "privacy": "private",
+    "publishAt": "2026-12-27T15:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-27",
+    "uploadedAt": "2026-12-27T14:10:30.097Z"
+  }
+}
