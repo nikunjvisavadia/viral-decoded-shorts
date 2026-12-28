@@ -1,0 +1,17 @@
+{
+  "slot": "2026-12-28T07:30:00.000Z",
+  "status": "published",
+  "pid": 2465,
+  "attempts": 1,
+  "startedAt": "2026-12-28T07:00:35.272Z",
+  "updatedAt": "2026-12-28T07:38:42.594Z",
+  "notes": [
+    "2026-12-28T07:22:59.979Z attempt 1 failed: No story passed every check (Vaibhav Sooryavanshi sets new T20I cricket world records: it did not pass the fact-check).",
+    "2026-12-28T07:35:25.842Z script 20261228-guinness-record-holder-dhanush-wins-bigg-boss-ka",
+    "2026-12-28T07:38:42.594Z published straight away (close to the slot)"
+  ],
+  "error": null,
+  "episodeId": "20261228-guinness-record-holder-dhanush-wins-bigg-boss-ka",
+  "videoId": "8ZB9o7Ss0IE",
+  "url": "https://youtube.com/shorts/8ZB9o7Ss0IE"
+}

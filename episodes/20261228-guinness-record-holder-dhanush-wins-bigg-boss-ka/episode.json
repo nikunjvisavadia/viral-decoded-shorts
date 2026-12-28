@@ -1,0 +1,252 @@
+{
+  "id": "20261228-guinness-record-holder-dhanush-wins-bigg-boss-ka",
+  "createdAt": "2026-12-28T07:24:29.984Z",
+  "status": "published",
+  "topic": "Guinness Record Holder Dhanush Wins Bigg Boss Kannada 13",
+  "category": "Entertainment",
+  "title": "How Guinness Record Cyclist Dhanush Won Bigg Boss Kannada 13",
+  "summary": "Guinness World Record cyclist Dhanush Manjunath entered Bigg Boss Kannada Season 13 as a commoner and walked away with the trophy. Here is how his 24,000 kilometre cycling grit, honest gameplay, and fan support helped him win the 50 lakh rupee grand prize.",
+  "description": "Guinness World Record cyclist Dhanush Manjunath entered Bigg Boss Kannada Season 13 as a commoner and walked away with the trophy. Here is how his 24,000 kilometre cycling grit, honest gameplay, and fan support helped him win the 50 lakh rupee grand prize.\n\nSources:\nAsianet Newsable on MSN: https://www.msn.com/en-in/news/other/bigg-boss-kannada-13-who-is-dhanush-manjunath-meet-this-world-record-cyclist-who-lifted-the-trophy/ar-AA2ks2xF\nThe Times of India: https://timesofindia.indiatimes.com/tv/news/kannada/who-is-dhanush-manjunath-everything-you-need-to-know-about-the-bigg-boss-kannada-13-winner/articleshow/137099334.cms\nCinema Express: https://www.cinemaexpress.com/kannada/news/2026/Dec/28/dhanush-manjunath-lifts-the-bigg-boss-kannada-season-13-trophy\nThe Economic Times: https://economictimes.indiatimes.com/entertainment/regional/who-is-dhanush-manjunath-guinness-record-cyclist-wins-bigg-boss-kannada-season-13-he-takes-rs-50-lakh-and-a-suv-home/articleshow/137094498.cms\nWikipedia: https://en.wikipedia.org/wiki/Dhanush_Manjunath\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Bigg Boss Kannada 13",
+    "Dhanush Manjunath",
+    "Bigg Boss Kannada winner",
+    "Guinness World Record cyclist",
+    "Kichcha Sudeep",
+    "Asiya Firdose",
+    "BBK 13 finale",
+    "Dhanush Bigg Boss"
+  ],
+  "hashtags": [
+    "BiggBossKannada13",
+    "DhanushManjunath",
+    "BBK13",
+    "BiggBossKannada",
+    "GuinnessWorldRecord",
+    "KichchaSudeep",
+    "AsiyaFirdose"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S5",
+    "S7"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "A world record cyclist just beat celebrity contestants to win Bigg Boss Kannada Season 13.",
+      "show": "Cyclist Wins Bigg Boss",
+      "emoji": "🏆",
+      "visual": "trophy stage spotlight",
+      "picture": "A glowing golden trophy standing alone on a dark television stage, surrounded by bright spotlights and swirling confetti in the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "Before entering the house, Dhanush Manjunath cycled 24,000 kilometres across India to set a Guinness World Record.",
+      "show": "24,000 KM World Record",
+      "emoji": "🚴",
+      "visual": "bicycle open road",
+      "picture": "A lone cyclist silhouetted against a bright sunrise on an endless open highway, pedalling forward in the centre of the frame.",
+      "statValue": "24,000",
+      "statLabel": "kilometres cycled across India",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Born in Mysuru, he is also an actor, mountaineer, and theatre artiste who entered the show as a commoner.",
+      "show": "Entered As A Commoner",
+      "emoji": "🎭",
+      "visual": "theatre stage spotlight",
+      "picture": "A mountain peak and a bicycle wheel silhouette lit by a warm spotlight on a dark stage, centred in the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "Inside the house, he stayed away from politics and won fans with pure stamina, blunt honesty, and fierce task speed.",
+      "show": "The Task Master",
+      "emoji": "🦁",
+      "visual": "running obstacle course",
+      "picture": "An athletic silhouette leaping over a bright glowing hurdle in an indoor arena with dramatic spotlights centred in the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Pure Stamina",
+        "Blunt Honesty",
+        "Task Speed"
+      ],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Even after getting the worst performer tag late in the season, he finished ahead of runner-up Asiya Firdose to win the title.",
+      "show": "Overcame Late Setbacks",
+      "emoji": "🔥",
+      "visual": "cheering crowd lights",
+      "picture": "A massive cheering crowd seen from behind, raising glowing hands toward a brightly lit stage in the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "After 112 days, Dhanush lifted the trophy and took home 50 lakh rupees plus a brand new SUV.",
+      "show": "50 Lakh Grand Prize",
+      "emoji": "🚙",
+      "visual": "new suv showroom",
+      "picture": "A sleek modern SUV parked under dramatic golden spotlights on a glossy dark stage, centred in the frame with confetti falling.",
+      "statValue": "₹50 L",
+      "statLabel": "cash prize plus new SUV",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Did Dhanush deserve the Season 13 crown? Tell us in the comments and follow for more trending stories.",
+      "show": "Deserved The Trophy?",
+      "emoji": "💬",
+      "visual": "smartphone social media",
+      "picture": "A glowing speech bubble floating above a bright stage spotlight against a dark background, centred in the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-7.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Who is Guinness World Record holder Dhanush and how did he win Bigg Boss Kannada Season 13?",
+  "whyNow": "It is surging across both Wikipedia and Indian entertainment news today after Dhanush lifted the Bigg Boss Kannada 13 trophy.",
+  "writtenBy": "OpenRouter nvidia/nemotron-3.5-super-vl:free",
+  "research": {
+    "query": "Bigg Boss Kannada 13 winner Dhanush",
+    "trend": {
+      "title": "Bigg Boss Kannada 13: Meet Dhanush, the Guinness record holder who lifted the trophy",
+      "kind": "news:entertainment",
+      "detail": "entertainment news, Open Magazine, 2h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Bigg Boss Kannada 13: Who is Dhanush Manjunath? Meet This World Record Cyclist Who Lifted The Trophy",
+        "publisher": "Asianet Newsable on MSN",
+        "date": "2026-12-27T23:25:00.000Z",
+        "url": "https://www.msn.com/en-in/news/other/bigg-boss-kannada-13-who-is-dhanush-manjunath-meet-this-world-record-cyclist-who-lifted-the-trophy/ar-AA2ks2xF"
+      },
+      {
+        "id": "S2",
+        "title": "Who is Dhanush Manjunath? Everything you need to know about the Bigg Boss Kannada 13 winner",
+        "publisher": "The Times of India",
+        "date": "2026-12-27T22:15:00.000Z",
+        "url": "https://timesofindia.indiatimes.com/tv/news/kannada/who-is-dhanush-manjunath-everything-you-need-to-know-about-the-bigg-boss-kannada-13-winner/articleshow/137099334.cms"
+      },
+      {
+        "id": "S3",
+        "title": "Dhanush Manjunath lifts the Bigg Boss Kannada Season 13 trophy",
+        "publisher": "Cinema Express",
+        "date": "2026-12-27T19:38:00.000Z",
+        "url": "https://www.cinemaexpress.com/kannada/news/2026/Dec/28/dhanush-manjunath-lifts-the-bigg-boss-kannada-season-13-trophy"
+      },
+      {
+        "id": "S4",
+        "title": "Who is Dhanush Manjunath? Bigg Boss Kannada 13 winner, Guinness World Record cyclist, actor and mountaineer",
+        "publisher": "Moneycontrol",
+        "date": "2026-12-27T19:09:00.000Z",
+        "url": "https://www.moneycontrol.com/entertainment/who-is-dhanush-manjunath-bigg-boss-kannada-13-winner-guinness-world-record-cyclist-actor-and-mountaineer-article-14112102.html"
+      },
+      {
+        "id": "S5",
+        "title": "Who is Dhanush Manjunath? Guinness record cyclist wins Bigg Boss Kannada Season 13. He takes Rs 50 lakh and a SUV home",
+        "publisher": "The Economic Times",
+        "date": "2026-12-27T18:13:00.000Z",
+        "url": "https://economictimes.indiatimes.com/entertainment/regional/who-is-dhanush-manjunath-guinness-record-cyclist-wins-bigg-boss-kannada-season-13-he-takes-rs-50-lakh-and-a-suv-home/articleshow/137094498.cms"
+      },
+      {
+        "id": "S6",
+        "title": "Bigg Boss Kannada 13 Winner Dhanush Manjunath: Runner-up, Prize Money & Full Finalists List",
+        "publisher": "FilmiBeat",
+        "date": "2026-12-27T13:39:00.000Z",
+        "url": "https://www.filmibeat.com/top-listing/bigg-boss-kannada-13-winner-dhanush-manjunath-runner-up-prize-money-and-full-finalists-list-3-9690.html"
+      },
+      {
+        "id": "S7",
+        "title": "Dhanush Manjunath (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Dhanush_Manjunath"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "Gemini gemini-3.5-flash-lite"
+  },
+  "updatedAt": "2026-12-28T07:38:42.592Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 43.38
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 43.4
+  },
+  "reviewedAt": "2026-12-28T07:38:41.220Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "8ZB9o7Ss0IE",
+    "url": "https://youtube.com/shorts/8ZB9o7Ss0IE",
+    "privacy": "public",
+    "publishAt": null,
+    "scheduleConfirmed": false,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-28",
+    "uploadedAt": "2026-12-28T07:38:42.591Z"
+  }
+}

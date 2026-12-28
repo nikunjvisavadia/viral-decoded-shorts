@@ -1,0 +1,186 @@
+{
+  "id": "20261228-vaibhav-sooryavanshi-sets-new-t20i-cricket-world",
+  "createdAt": "2026-12-28T07:00:36.816Z",
+  "status": "held",
+  "heldReason": "it did not pass the fact-check",
+  "topic": "Vaibhav Sooryavanshi sets new T20I cricket world records",
+  "category": "Sports",
+  "title": "how 15 year old vaibhav sooryavanshi broke world records",
+  "summary": "Fifteen year old cricket star Vaibhav Sooryavanshi set stunning new records during the recent T20 series against Sri Lanka. Discover how the young batting sensation made history.",
+  "description": "Fifteen year old cricket star Vaibhav Sooryavanshi set stunning new records during the recent T20 series against Sri Lanka. Discover how the young batting sensation made history.\n\nSources:\nIndia Today on MSN: https://www.msn.com/en-in/news/other/vaibhav-sooryavanshis-2026-a-year-of-unbelievable-records-sixes-and-superstardom/ar-AA2kskfZ\nThe Times of India: https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/vaibhav-sooryavanshi-scripts-history-surpasses-dhoni-pant-gill-and-sehwag-in-t20i-record-books/articleshow/137095958.cms\nThe Economic Times: https://economictimes.indiatimes.com/news/new-updates/vaibhav-sooryavanshi-scripts-history-15-year-old-becomes-first-teenager-to-hit-100-t20-sixes-in-a-year-breaks-another-world-record/articleshow/137095048.cms\nOutlook India: https://www.outlookindia.com/sports/cricket/india-vs-sri-lanka-3rd-t20i-match-report-pune-series-whitewash\nCNBCTV18: https://www.cnbctv18.com/sports/vaibhav-sooryavanshis-66-powers-india-to-3-0-t20i-series-sweep-over-sri-lanka-20061161.htm",
+  "tags": [
+    "Vaibhav Sooryavanshi",
+    "T20I cricket",
+    "cricket world records",
+    "India vs Sri Lanka",
+    "teenager cricket record",
+    "Pune T20I"
+  ],
+  "hashtags": [
+    "VaibhavSooryavanshi",
+    "T20Cricket",
+    "CricketRecords",
+    "TeamIndia",
+    "SportsNews"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "How did a fifteen year old smash cricket world records?",
+      "show": "Historic world records",
+      "emoji": "🏏",
+      "visual": "cricket stadium",
+      "picture": "A bright cricket stadium illuminated by towering floodlights under a dark night sky, with a glowing cricket bat and ball resting in the center of the pitch.",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "Fifteen year old batting sensation Vaibhav Sooryavanshi has taken international cricket by storm.",
+      "show": "Batting sensation rises",
+      "emoji": "⭐",
+      "visual": "cricket practice",
+      "picture": "A close up of a cricket helmet and pads placed neatly on the grass inside a sunlit sports ground, with a blurred crowd in the background.",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "stat",
+      "say": "He reached 100 T20 sixes in a year, setting a brand new record for a teenager.",
+      "show": "One hundred sixes",
+      "emoji": "🔥",
+      "visual": "trophy celebration",
+      "picture": "A golden glowing trophy standing proudly in the center of a smoky stage surrounded by bright amber spotlight beams.",
+      "statValue": "100",
+      "statLabel": "t20 sixes in year",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "Playing against Sri Lanka in Pune, he added forty two runs and helped India complete a three nil whitewash.",
+      "show": "Series whitewash in Pune",
+      "emoji": "🏆",
+      "visual": "cricket match",
+      "picture": "A packed cricket stadium viewed from behind the boundary rope, with a brilliant orange sunset glowing across the horizon.",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "point",
+      "say": "The thrilling match produced five hundred one total runs and thirty nine massive sixes.",
+      "show": "Record breaking total runs",
+      "emoji": "⚡",
+      "visual": "stadium crowd",
+      "picture": "A silhouette of a cheering sports crowd with their hands raised high in unison inside a brightly lit arena.",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    },
+    {
+      "layout": "outro",
+      "say": "Can this young star break even more records next year? Drop your thoughts below and follow along.",
+      "show": "What is next",
+      "emoji": "👇",
+      "visual": "glowing arrows",
+      "picture": "A bright upward pointing glowing arrow centered against a dark textured background with subtle warm light particles floating around.",
+      "statValue": "",
+      "statLabel": "",
+      "items": []
+    }
+  ],
+  "angle": "What historic world records did Vaibhav Sooryavanshi break in just 25 balls?",
+  "whyNow": "It is trending across sports news and Wikipedia in India after he scripted history and surpassed notable Indian cricketers in the T20I record books during the series sweep against Sri Lanka in Pune.",
+  "writtenBy": "OpenRouter nvidia/nemotron-3.5-super-vl:free",
+  "research": {
+    "query": "Vaibhav Sooryavanshi T20I record",
+    "trend": {
+      "title": "Vaibhav Sooryavanshi scripts history, surpasses Dhoni, Pant, Gill and Sehwag in T20I record books",
+      "kind": "news:sports",
+      "detail": "sports news, The Times of India, 3h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Vaibhav Sooryavanshi's 2026: A year of unbelievable records, sixes and superstardom",
+        "publisher": "India Today on MSN",
+        "date": "2026-12-27T22:48:23.000Z",
+        "url": "https://www.msn.com/en-in/news/other/vaibhav-sooryavanshis-2026-a-year-of-unbelievable-records-sixes-and-superstardom/ar-AA2kskfZ"
+      },
+      {
+        "id": "S2",
+        "title": "Vaibhav Sooryavanshi scripts history, surpasses Dhoni, Pant, Gill and Sehwag in T20I record books",
+        "publisher": "The Times of India",
+        "date": "2026-12-27T19:38:00.000Z",
+        "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/vaibhav-sooryavanshi-scripts-history-surpasses-dhoni-pant-gill-and-sehwag-in-t20i-record-books/articleshow/137095958.cms"
+      },
+      {
+        "id": "S3",
+        "title": "Vaibhav Sooryavanshi Scripts History: 15-year-old becomes first teenager to hit 100 T20 sixes in a year, breaks another world record",
+        "publisher": "The Economic Times",
+        "date": "2026-12-27T18:36:00.000Z",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/vaibhav-sooryavanshi-scripts-history-15-year-old-becomes-first-teenager-to-hit-100-t20-sixes-in-a-year-breaks-another-world-record/articleshow/137095048.cms"
+      },
+      {
+        "id": "S4",
+        "title": "India Complete 3-0 Whitewash Against Sri Lanka After Record-Breaking Pune T20I",
+        "publisher": "Outlook India",
+        "date": "2026-12-27T15:49:00.000Z",
+        "url": "https://www.outlookindia.com/sports/cricket/india-vs-sri-lanka-3rd-t20i-match-report-pune-series-whitewash"
+      },
+      {
+        "id": "S5",
+        "title": "Vaibhav Sooryavanshi's 66 powers India to 3-0 T20I series sweep over Sri Lanka",
+        "publisher": "CNBCTV18",
+        "date": "2026-12-27T11:22:00.000Z",
+        "url": "https://www.cnbctv18.com/sports/vaibhav-sooryavanshis-66-powers-india-to-3-0-t20i-series-sweep-over-sri-lanka-20061161.htm"
+      },
+      {
+        "id": "S6",
+        "title": "Vaibhav Sooryavanshi eyes historic six-hitting record against Sri Lanka: What he needs to do in the third T20I",
+        "publisher": "Mint",
+        "date": "2026-12-27T01:31:00.000Z",
+        "url": "https://www.livemint.com/sports/cricket-news/vaibhav-sooryavanshi-eyes-historic-six-hitting-record-against-sri-lanka-what-he-needs-to-do-in-the-third-t20i-11798362042836.html"
+      },
+      {
+        "id": "S7",
+        "title": "Vaibhav Sooryavanshi (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Vaibhav_Sooryavanshi"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": false,
+    "verdict": "FAIL",
+    "problems": [
+      "SCENE 2: The narration states he has \"taken international cricket by storm\", but the sources do not mention international cricket specifically in this context (they mention his rise in international cricket/T20Is later, but scene 2 is unsupported broad framing). Wait, let's check S2: \"Vaibhav Sooryavanshi's stunning rise in international cricket...\" - actually S2 *does* support international cricket. Let's look closer at the rest.",
+      "SCENE 4: The narration says \"added forty two runs\" against Sri Lanka in Pune. S3 states: \"He added 42 runs in ...\". This is supported by [S3].",
+      "SCENE 5: The narration says \"produced five hundred one total runs and thirty nine massive sixes.\" S5 states: \"aggregate of 501 runs\" and \"39 sixes hit\". This is supported by [S5].",
+      "TITLE: \"how 15 year old vaibhav sooryavanshi broke world records\" -> [S3] explicitly says \"breaks another world record\" and [S1] says \"smashed records\".",
+      "Title: 15 year old vaibhav sooryavanshi broke world records. [S3] (\"15-year-old\", \"breaks another world record\").",
+      "Scene 1: \"fifteen year old smash cricket world records\" -> [S3].",
+      "Scene 2: \"Fifteen year old batting sensation Vaibhav Sooryavanshi\" -> [S2] (\"15-year-old batting sensation\").",
+      "Scene 3: \"100 T20 sixes in a year, setting a brand new record for a teenager\" -> [S3] (\"100 T20 sixes in a year\", \"first teenager to hit 100 T20 sixes in a year\").",
+      "Scene 4: \"against Sri Lanka in Pune, he added forty two runs and helped India complete a three nil whitewash\" -> [S3, S4].",
+      "Scene 5: \"five hundred one total runs and thirty nine massive sixes\" -> [S5] (\"501 runs\", \"39 sixes\").",
+      "Scene 6: call to action (allowed)."
+    ],
+    "report": "VERDICT: FAIL\nPROBLEMS:\n- SCENE 2: The narration states he has \"taken international cricket by storm\", but the sources do not mention international cricket specifically in this context (they mention his rise in international cricket/T20Is later, but scene 2 is unsupported broad framing). Wait, let's check S2: \"Vaibhav Sooryavanshi's stunning rise in international cricket...\" - actually S2 *does* support international cricket. Let's look closer at the rest.\n- SCENE 4: The narration says \"added forty two runs\" against Sri Lanka in Pune. S3 states: \"He added 42 runs in ...\". This is supported by [S3].\n- SCENE 5: The narration says \"produced five hundred one total runs and thirty nine massive sixes.\" S5 states: \"aggregate of 501 runs\" and \"39 sixes hit\". This is supported by [S5].\n- TITLE: \"how 15 year old vaibhav sooryavanshi broke world records\" -> [S3] explicitly says \"breaks another world record\" and [S1] says \"smashed records\". \n- Wait, let's check Scene 2 again: \"Fifteen year old batting sensation Vaibhav Sooryavanshi...\" -> S2 calls him \"15-year-old batting sensation\". \n- Let's check Scene 3: \"He reached 100 T20 sixes in a year, setting a brand new record for a teenager.\" -> [S3] says \"becomes first teenager to hit 100 T20 sixes in a year\".\n- Let's check Scene 4: \"Playing against Sri Lanka in Pune, he added forty two runs and helped India complete a three nil whitewash.\" -> [S3] says \"Against Sri Lanka in Pune... He added 42 runs\" and [S4] says \"India complete a 3-0 whitewash against Sri Lanka... in Pune\". \n- Is there any problem? Let's re-verify all claims.\n- Title: 15 year old vaibhav sooryavanshi broke world records. [S3] (\"15-year-old\", \"breaks another world record\").\n- Scene 1: \"fifteen year old smash cricket world records\" -> [S3].\n- Scene 2: \"Fifteen year old batting sensation Vaibhav Sooryavanshi\" -> [S2] (\"15-year-old batting sensation\").\n- Scene 3: \"100 T20 sixes in a year, setting a brand new record for a teenager\" -> [S3] (\"100 T20 sixes in a year\", \"first teenager to hit 100 T20 sixes in a year\").\n- Scene 4: \"against Sri Lanka in Pune, he added forty two runs and helped India complete a three nil whitewash\" -> [S3, S4].\n- Scene 5: \"five hundred one total runs and thirty nine massive sixes\" -> [S5] (\"501 runs\", \"39 sixes\").\n- Scene 6: call to action (allowed).\n\nWait, let me double check if there are *any* unverified claims. Everything matches [S2], [S3], [S4], [S5]. \n\nVERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "Gemini gemini-3.5-flash-lite"
+  },
+  "updatedAt": "2026-12-28T07:22:59.978Z"
+}
