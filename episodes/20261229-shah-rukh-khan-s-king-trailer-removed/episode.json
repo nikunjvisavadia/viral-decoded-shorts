@@ -1,0 +1,232 @@
+{
+  "id": "20261229-shah-rukh-khan-s-king-trailer-removed",
+  "createdAt": "2026-12-29T15:18:35.382Z",
+  "status": "published",
+  "topic": "Shah Rukh Khan's King trailer removed",
+  "category": "Entertainment",
+  "title": "Why SRK’s King Trailer Was Removed",
+  "summary": "Shah Rukh Khan’s King trailer was pulled from YouTube and social media after backlash, hours before a new promo arrived. The new clip focuses on Khan and Suhana Khan’s playful father-daughter moments, while the film continues running in cinemas in Hindi, Tamil and Telugu. Find out what changed and what viewers are saying.",
+  "description": "Shah Rukh Khan’s King trailer was pulled from YouTube and social media after backlash, hours before a new promo arrived. The new clip focuses on Khan and Suhana Khan’s playful father-daughter moments, while the film continues running in cinemas in Hindi, Tamil and Telugu. Find out what changed and what viewers are saying.\n\nSources:\nABP News: https://news.abplive.com/entertainment/celebrities/shah-rukh-khan-drops-new-king-promo-featuring-suhana-khan-old-trailer-taken-down-amid-backlash-1882231\nBollywood Hungama: https://www.bollywoodhungama.com/news/bollywood/king-new-trailer-showcases-shah-rukh-khan-and-suhana-khans-playful-equation-watch/\nPress Trust of India on MSN: https://www.msn.com/en-in/entertainment/celebrities/makers-of-shah-rukh-khan-s-king-remove-film-s-trailer/ar-AA2kwi4p\nTimes Now: https://www.timesnownews.com/entertainment-news/bollywood/shah-rukh-khan-unveils-new-king-promo-after-trailer-disappears-from-red-chillies-entertainments-youtube-channel-article-156737739\nThe Hindu: https://www.thehindu.com/entertainment/movies/king-trailer-removed-from-shah-rukh-khans-social-media-and-red-chillies-youtube/article71867834.ece\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Shah Rukh Khan",
+    "King trailer",
+    "Suhana Khan",
+    "Siddharth Anand",
+    "Red Chillies",
+    "Bollywood news",
+    "King movie",
+    "trailer removal"
+  ],
+  "hashtags": [
+    "King",
+    "ShahRukhKhan",
+    "SuhanaKhan",
+    "KingTrailer",
+    "Bollywood",
+    "TrailerRemoved",
+    "SiddharthAnand"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S6"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Shah Rukh Khan’s King trailer disappeared from YouTube.",
+      "show": "Trailer Gone",
+      "emoji": "🎬",
+      "visual": "movie screen night",
+      "picture": "A dark cinema hall with a single bright spotlight on an empty white screen in the centre, surrounded by rows of empty seats.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "The makers pulled it from Shah Rukh Khan’s social media and Red Chillies’ YouTube page after strong backlash.",
+      "show": "Removed After Backlash",
+      "emoji": "📉",
+      "visual": "social media phone",
+      "picture": "A hand holding a smartphone in the centre of a plain grey background, with the screen fading to black as if content disappeared.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Hours later, a new promo arrived, showing Khan and his on-screen daughter sharing playful moments and a funny line about hugs.",
+      "show": "New Promo Out",
+      "emoji": "✨",
+      "visual": "movie camera",
+      "picture": "A classic movie camera on a tripod in the centre of a softly lit studio, with warm light beams shining around it.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "The film is already running in theatres in Hindi, Tamil and Telugu, so viewers are asking why the trailer came down.",
+      "show": "Film In Theatres",
+      "emoji": "🎥",
+      "visual": "movie theatre crowd",
+      "picture": "The back of a theatre audience sitting in the centre, facing a bright illuminated screen in a darkened hall.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "The new promo shifts focus to emotion and action, giving viewers a fresh reason to watch the film.",
+      "show": "Fresh Reason To Watch",
+      "emoji": "🍿",
+      "visual": "popcorn bucket",
+      "picture": "A large bucket of popcorn sitting in the centre of a wooden table, with soft cinema lights glowing around it.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Do you think the new promo works better than the old trailer? Follow Viral Decoded for more stories like this.",
+      "show": "Your Thoughts",
+      "emoji": "💬",
+      "visual": "comment speech bubble",
+      "picture": "A large glowing speech bubble floating in the centre of a dark space, with tiny light particles around it.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Why was SRK’s King trailer removed?",
+  "whyNow": "The trailer for the 2026 film King disappeared from Shah Rukh Khan’s social media and Red Chillies’ YouTube, sparking searches as fans look for answers.",
+  "writtenBy": "OpenRouter nvidia/nemotron-3.5-super-vl:free",
+  "research": {
+    "query": "King trailer removed Shah Rukh Khan",
+    "trend": {
+      "title": "‘King’ trailer removed from Shah Rukh Khan’s social media and Red Chillies’ YouTube",
+      "kind": "news:entertainment",
+      "detail": "entertainment news, The Hindu, 8h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Shah Rukh Khan Drops New ‘King’ Promo Featuring Suhana Khan; Old Trailer Taken Down Amid Backlash",
+        "publisher": "ABP News",
+        "date": "2026-12-29T07:05:00.000Z",
+        "url": "https://news.abplive.com/entertainment/celebrities/shah-rukh-khan-drops-new-king-promo-featuring-suhana-khan-old-trailer-taken-down-amid-backlash-1882231"
+      },
+      {
+        "id": "S2",
+        "title": "King: New trailer showcases Shah Rukh Khan and Suhana Khan’s playful equation; watch",
+        "publisher": "Bollywood Hungama",
+        "date": "2026-12-29T06:52:00.000Z",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/king-new-trailer-showcases-shah-rukh-khan-and-suhana-khans-playful-equation-watch/"
+      },
+      {
+        "id": "S3",
+        "title": "Makers of Shah Rukh Khan's King remove film's trailer",
+        "publisher": "Press Trust of India on MSN",
+        "date": "2026-12-29T05:08:04.000Z",
+        "url": "https://www.msn.com/en-in/entertainment/celebrities/makers-of-shah-rukh-khan-s-king-remove-film-s-trailer/ar-AA2kwi4p"
+      },
+      {
+        "id": "S4",
+        "title": "Shah Rukh Khan Unveils New King Promo After Trailer Disappears From Red Chillies Entertainment's YouTube Channel",
+        "publisher": "Times Now",
+        "date": "2026-12-29T04:58:00.000Z",
+        "url": "https://www.timesnownews.com/entertainment-news/bollywood/shah-rukh-khan-unveils-new-king-promo-after-trailer-disappears-from-red-chillies-entertainments-youtube-channel-article-156737739"
+      },
+      {
+        "id": "S5",
+        "title": "Shah Rukh Khan's King controversies explained: From Durga Puja scene backlash to burqa row, protests and trailer removal",
+        "publisher": "Moneycontrol",
+        "date": "2026-12-29T03:00:00.000Z",
+        "url": "https://www.moneycontrol.com/entertainment/shah-rukh-khan-s-king-controversies-explained-from-durga-puja-scene-backlash-to-burqa-row-protests-and-trailer-removal-article-14113166.html"
+      },
+      {
+        "id": "S6",
+        "title": "‘King’ trailer removed from Shah Rukh Khan’s social media and Red Chillies’ YouTube",
+        "publisher": "The Hindu",
+        "date": "2026-12-29T00:55:00.000Z",
+        "url": "https://www.thehindu.com/entertainment/movies/king-trailer-removed-from-shah-rukh-khans-social-media-and-red-chillies-youtube/article71867834.ece"
+      },
+      {
+        "id": "S7",
+        "title": "King (2026 film) (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/King_(2026_film)"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "Gemini gemini-3.5-flash-lite"
+  },
+  "updatedAt": "2026-12-29T15:34:02.767Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 30.34
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 30.37
+  },
+  "reviewedAt": "2026-12-29T15:34:01.199Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "1OLbqTAcG_g",
+    "url": "https://youtube.com/shorts/1OLbqTAcG_g",
+    "privacy": "public",
+    "publishAt": null,
+    "scheduleConfirmed": false,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-29",
+    "uploadedAt": "2026-12-29T15:34:02.767Z"
+  }
+}
