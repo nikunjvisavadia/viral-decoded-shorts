@@ -2767,3 +2767,58 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-28T23:52:57.498Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-28T23:58:36.164Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-29T01:00:40.773Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-29T07:00:44.518Z Missed slot(s) with no run: Tue, 29 Dec, 09:00 am
+2026-12-29T07:00:46.087Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
+2026-12-29T07:00:46.089Z 
+=== Slot Tue, 29 Dec, 01:00 pm ===
+2026-12-29T07:00:46.089Z --- attempt 1 of 4
+2026-12-29T07:00:46.274Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-29T07:00:46.274Z Collecting trends...
+2026-12-29T07:00:48.476Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-29T07:00:48.476Z   40 candidate topics kept, 23 filtered out as sensitive or already covered
+2026-12-29T07:03:56.934Z   Gemini gemini-4-hydrogen could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-29T07:07:32.447Z   Gemini gemini-3.8-flash could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-29T07:12:22.452Z   OpenRouter nvidia/nemotron-3.5-super-vl:free could not answer (The operation was aborted due to timeout); trying the next free AI
+2026-12-29T07:12:24.221Z   topics picked by Gemini gemini-3.5-flash-lite: Pranav V wins maiden 2026 FIDE World Rapid Championship title | New study reveals how quickly the human brain adapts to a third thumb | Shah Rukh Khan starrer King crosses Rs 350 crore worldwide
+2026-12-29T07:12:24.221Z Topic: Pranav V wins maiden 2026 FIDE World Rapid Championship title
+2026-12-29T07:12:25.173Z   fact pack: 7 sources (0 full articles, plus Wikipedia)
+2026-12-29T07:15:10.452Z   Gemini gemini-4-hydrogen could not answer (timed out); trying the next free AI
+2026-12-29T07:16:18.551Z   Gemini gemini-3.8-flash could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-29T07:18:13.259Z   script by OpenRouter nvidia/nemotron-3.5-super-vl:free: 103 words
+2026-12-29T07:20:43.262Z   Gemini gemini-4-hydrogen could not answer (timed out); trying the next free AI
+2026-12-29T07:20:43.923Z   fact-check by Gemini gemini-3.5-flash-lite: PASS
+2026-12-29T07:20:43.924Z AI usage: Gemini gemini-3.5-flash-lite: 2 requests, 5,097 tokens in, 362 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 2,060 tokens in, 8,144 out (all free tiers, $0)
+2026-12-29T07:20:43.925Z Script saved: 20261229-pranav-v-wins-maiden-2026-fide-world-rapid-champ (103 words, written by OpenRouter nvidia/nemotron-3.5-super-vl:free, checked by Gemini gemini-3.5-flash-lite)
+2026-12-29T07:20:43.925Z Recording the narration for 20261229-pranav-v-wins-maiden-2026-fide-world-rapid-champ...
+2026-12-29T07:20:56.553Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-29T07:21:02.780Z   cut 32 words read before the script: "Hi, I'm Shabena. Okay, so for this next news story, read this like a young Indian presenter on a trending news YouTube short. Energetic in upbeat, clear Indian "
+2026-12-29T07:21:02.781Z   Google voice gemini-3.8-flash-tts (Kore): 33.5s, 97% of words recognised
+2026-12-29T07:21:02.782Z   scene 1/7: 4.9s
+2026-12-29T07:21:02.783Z   scene 2/7: 5.1s
+2026-12-29T07:21:02.783Z   scene 3/7: 4.2s
+2026-12-29T07:21:02.784Z   scene 4/7: 4.0s
+2026-12-29T07:21:02.784Z   scene 5/7: 4.2s
+2026-12-29T07:21:02.784Z   scene 6/7: 4.8s
+2026-12-29T07:21:02.784Z   scene 7/7: 4.1s
+2026-12-29T07:21:02.786Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-29T07:21:20.559Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-29T07:21:22.969Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-29T07:21:28.666Z   AI pictures: 7 of 7 made (3 from Hugging Face, 4 from Cloudflare)
+2026-12-29T07:21:28.667Z Rendering the video for 20261229-pranav-v-wins-maiden-2026-fide-world-rapid-champ...
+2026-12-29T07:21:28.858Z   bundling the video project...
+2026-12-29T07:21:39.538Z   rendering 1004 frames (33.5s)...
+2026-12-29T07:21:39.752Z   0%
+2026-12-29T07:21:48.955Z   10%
+2026-12-29T07:21:58.678Z   20%
+2026-12-29T07:22:06.926Z   30%
+2026-12-29T07:22:15.268Z   40%
+2026-12-29T07:22:23.775Z   50%
+2026-12-29T07:22:31.987Z   60%
+2026-12-29T07:22:39.732Z   70%
+2026-12-29T07:22:47.803Z   80%
+2026-12-29T07:22:56.306Z   90%
+2026-12-29T07:23:00.377Z   100%
+2026-12-29T07:23:01.079Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261229-pranav-v-wins-maiden-2026-fide-world-rapid-champ/video.mp4
+2026-12-29T07:23:01.100Z Uploading 20261229-pranav-v-wins-maiden-2026-fide-world-rapid-champ: "Pranav V wins 2026 World Rapid Chess title ahead of Carlsen"
+2026-12-29T07:23:02.831Z   uploading 11.4 MB...
+2026-12-29T07:23:03.640Z   done: https://youtube.com/shorts/6zHuIiwrHmE (goes public Tue, 29 Dec, 01:00 pm) on channel "Viral Decoded"

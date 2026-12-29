@@ -1,0 +1,249 @@
+{
+  "id": "20261229-pranav-v-wins-maiden-2026-fide-world-rapid-champ",
+  "createdAt": "2026-12-29T07:00:46.274Z",
+  "status": "published",
+  "topic": "Pranav V wins maiden 2026 FIDE World Rapid Championship title",
+  "category": "Sports",
+  "title": "Pranav V wins 2026 World Rapid Chess title ahead of Carlsen",
+  "summary": "Pranav V has become India’s second World Rapid Chess champion after Viswanathan Anand. The 20-year-old won the 2026 FIDE title in Istanbul by beating R Praggnanandhaa and finishing ahead of Magnus Carlsen. Find out how he ended India’s nine-year wait.",
+  "description": "Pranav V has become India’s second World Rapid Chess champion after Viswanathan Anand. The 20-year-old won the 2026 FIDE title in Istanbul by beating R Praggnanandhaa and finishing ahead of Magnus Carlsen. Find out how he ended India’s nine-year wait.\n\nSources:\nThe Times of India: https://timesofindia.indiatimes.com/sports/chess/cm-vijays-special-message-for-pranav-venkatesh-after-world-rapid-chess-championship-victory/articleshow/137129250.cms\nMoneycontrol: https://www.moneycontrol.com/education/who-is-pranav-v-meet-the-20-year-old-indian-chess-star-who-beat-magnus-carlsen-to-win-the-world-rapid-chess-title-and-end-india-s-9-year-wait-since-viswanathan-anand-article-14112901.html\nIBTimes India: https://www.ibtimes.co.in/indias-pranav-v-wins-world-rapid-chess-championship-becomes-second-indian-after-viswanathan-anand-909583\nFirstpost: https://www.firstpost.com/sports/chess/pranav-v-seals-historic-rapid-chess-championship-triumph-carlsen-silver-14069611.html\nIanslive: https://ianslive.in/pranav-dethrones-magnus-carlsen-to-win-fide-world-rapid-championship-title--20261228233520\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Pranav V",
+    "World Rapid Chess Championship",
+    "FIDE",
+    "Magnus Carlsen",
+    "R Praggnanandhaa",
+    "Viswanathan Anand",
+    "Istanbul",
+    "chess champion"
+  ],
+  "hashtags": [
+    "PranavV",
+    "WorldRapidChess",
+    "FIDEWorldRapid",
+    "MagnusCarlsen",
+    "RPraggnanandhaa",
+    "ChessChampion2026",
+    "IndianChess",
+    "RapidTitle"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S6"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "A 20-year-old Indian just became world rapid chess champion ahead of Magnus Carlsen.",
+      "show": "New World Champion",
+      "emoji": "🏆",
+      "visual": "chess board",
+      "picture": "A close-up of a wooden chessboard in the centre of the frame, with golden pieces arranged mid-game under a bright spotlight, soft warm background glow.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Pranav V from India won the 2026 FIDE World Rapid Chess Championship in Istanbul, Turkey.",
+      "show": "Istanbul Rapid Title",
+      "emoji": "♟️",
+      "visual": "chess tournament hall",
+      "picture": "A wide shot of a large tournament hall in the centre, with long tables, soft overhead lighting, and players seated facing each other across chessboards, quiet focused atmosphere.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "He beat fellow Indian R Praggnanandhaa in the thrilling final round to take the crown.",
+      "show": "Final Round Victory",
+      "emoji": "🥇",
+      "visual": "chess handshake",
+      "picture": "Two hands reaching across a chessboard in the centre to shake over the board, with blurred players in the background and soft indoor lighting.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "India waited 9 long years for this title since Viswanathan Anand won it.",
+      "show": "Nine Year Wait",
+      "emoji": "⏳",
+      "visual": "chess crown",
+      "picture": "A golden chess king piece standing tall in the centre of the frame, surrounded by soft spotlight beams and a dark elegant background.",
+      "statValue": "9 Years",
+      "statLabel": "India's title wait",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "He stayed unbeaten through the whole tournament, scoring 10 points from 13 games.",
+      "show": "Unbeaten Run",
+      "emoji": "💪",
+      "visual": "chess pieces",
+      "picture": "A row of white chess pieces standing in the centre of the frame on a checkered surface, illuminated by warm side lighting with a shallow depth of field.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "This proves a new generation of Indian chess stars is ready to lead on the world stage.",
+      "show": "New Chess Era",
+      "emoji": "🚀",
+      "visual": "young chess player",
+      "picture": "A silhouette of a young person sitting at a chessboard in the centre, hands poised over pieces, with a bright window glow behind them.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Do you think Pranav V can defend this title next year? Follow us for more decoded stories.",
+      "show": "Your Thoughts",
+      "emoji": "💬",
+      "visual": "comment bubble",
+      "picture": "A glowing speech bubble floating in the centre of the frame against a soft dark gradient background, with gentle light rays around it.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-7.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "How did Indian chess star Pranav V claim his first-ever World Rapid title?",
+  "whyNow": "He just won the maiden World Rapid Championship title, sparking massive interest across sports news platforms today.",
+  "writtenBy": "OpenRouter nvidia/nemotron-3.5-super-vl:free",
+  "research": {
+    "query": "Pranav V FIDE World Rapid Championship",
+    "trend": {
+      "title": "2026 FIDE World Rapid Championship: Pranav V, Lei Tingjie Win Maiden World Rapid Titles",
+      "kind": "news:sports",
+      "detail": "sports news, Chess.com, 2h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "CM Vijay's special message for Pranav Venkatesh after World Rapid Chess Championship victory",
+        "publisher": "The Times of India",
+        "date": "2026-12-28T22:06:00.000Z",
+        "url": "https://timesofindia.indiatimes.com/sports/chess/cm-vijays-special-message-for-pranav-venkatesh-after-world-rapid-chess-championship-victory/articleshow/137129250.cms"
+      },
+      {
+        "id": "S2",
+        "title": "Who is Pranav V? Meet 20-year-old Indian chess star who beat Magnus Carlsen to win the World Rapid Chess title and end India's 9-year wait since Viswanathan Anand",
+        "publisher": "Moneycontrol",
+        "date": "2026-12-28T21:38:00.000Z",
+        "url": "https://www.moneycontrol.com/education/who-is-pranav-v-meet-the-20-year-old-indian-chess-star-who-beat-magnus-carlsen-to-win-the-world-rapid-chess-title-and-end-india-s-9-year-wait-since-viswanathan-anand-article-14112901.html"
+      },
+      {
+        "id": "S3",
+        "title": "India's Pranav V wins World Rapid Chess Championship, becomes second Indian after Viswanathan Anand to claim title",
+        "publisher": "IBTimes India",
+        "date": "2026-12-28T21:17:00.000Z",
+        "url": "https://www.ibtimes.co.in/indias-pranav-v-wins-world-rapid-chess-championship-becomes-second-indian-after-viswanathan-anand-909583"
+      },
+      {
+        "id": "S4",
+        "title": "Pranav V stuns the chess world with historic Rapid Championship triumph; Carlsen clinches silver",
+        "publisher": "Firstpost",
+        "date": "2026-12-28T20:37:00.000Z",
+        "url": "https://www.firstpost.com/sports/chess/pranav-v-seals-historic-rapid-chess-championship-triumph-carlsen-silver-14069611.html"
+      },
+      {
+        "id": "S5",
+        "title": "From Chess Prodigy To World Rapid Champion, V Pranav Follows Viswanathan Anand’s Footsteps",
+        "publisher": "The Logical Indian",
+        "date": "2026-12-28T15:59:00.000Z",
+        "url": "https://thelogicalindian.com/world-rapid-champion-v-pranav-anand-138805/"
+      },
+      {
+        "id": "S6",
+        "title": "Pranav dethrones Magnus Carlsen to win FIDE World Rapid Championship title",
+        "publisher": "Ianslive",
+        "date": "2026-12-28T15:42:00.000Z",
+        "url": "https://ianslive.in/pranav-dethrones-magnus-carlsen-to-win-fide-world-rapid-championship-title--20261228233520"
+      },
+      {
+        "id": "S7",
+        "title": "World Rapid Chess Championship (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/World_Rapid_Chess_Championship"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "Gemini gemini-3.5-flash-lite"
+  },
+  "updatedAt": "2026-12-29T07:23:03.637Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 33.44
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 33.47
+  },
+  "reviewedAt": "2026-12-29T07:23:01.080Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "6zHuIiwrHmE",
+    "url": "https://youtube.com/shorts/6zHuIiwrHmE",
+    "privacy": "private",
+    "publishAt": "2026-12-29T07:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-29",
+    "uploadedAt": "2026-12-29T07:23:03.637Z"
+  }
+}
