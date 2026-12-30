@@ -1,0 +1,253 @@
+{
+  "id": "20261230-quadrantid-meteor-shower-welcomes-2027",
+  "createdAt": "2026-12-30T14:37:21.581Z",
+  "status": "published",
+  "topic": "Quadrantid meteor shower welcomes 2027",
+  "category": "Science & Technology",
+  "title": "Why Quadrantid fireballs are trending before 2027",
+  "summary": "The Quadrantid meteor shower kicks off 2027 with up to 120 meteors an hour and bright fireballs under nearly moonless skies. Here is why this asteroid-born shower is special and when viewers in India can spot shooting stars before dawn.",
+  "description": "The Quadrantid meteor shower kicks off 2027 with up to 120 meteors an hour and bright fireballs under nearly moonless skies. Here is why this asteroid-born shower is special and when viewers in India can spot shooting stars before dawn.\n\nSources:\ncleveland.com on MSN: https://www.msn.com/en-us/news/other/one-of-the-year-s-strongest-meteor-showers-will-kick-off-2027-under-nearly-moonless-skies/ar-AA2kClwJ\nThe Scotsman: https://www.scotsman.com/lifestyle/outdoors/quadrantid-meteor-shower-2027-how-to-see-fireball-meteors-when-the-shower-peaks-what-is-a-meteor-9531921\nFood Drink Life: https://fooddrinklife.com/first-big-meteor-shower/\nYahoo: https://www.yahoo.com/news/science/articles/quadrantid-meteor-shower-peaks-jan-184212609.html\nNews18: https://www.news18.com/lifestyle/events/quadrantid-meteor-shower-2027-india-peak-time-how-to-watch-ws-t-10487090.html\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Quadrantid meteor shower",
+    "Quadrantids 2027",
+    "meteor shower 2027",
+    "fireball meteors",
+    "shooting stars India",
+    "astronomy 2027",
+    "night sky January 2027",
+    "stargazing tips"
+  ],
+  "hashtags": [
+    "QuadrantidMeteorShower",
+    "Quadrantids2027",
+    "MeteorShower",
+    "FireballMeteors",
+    "Stargazing",
+    "NightSky",
+    "Astronomy"
+  ],
+  "theme": "ocean",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Up to 120 meteors an hour could light up the sky to welcome 2027. The Quadrantids are already underway.",
+      "show": "120 Meteors An Hour",
+      "emoji": "☄️",
+      "visual": "night sky meteors",
+      "picture": "A wide dark night sky over a quiet hill with bright blue and golden meteor trails streaking across the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Unlike ordinary shooting stars, Quadrantids produce bright fireballs with blue or yellow-white glows that last longer.",
+      "show": "Blue And Gold Fireballs",
+      "emoji": "✨",
+      "visual": "bright shooting star",
+      "picture": "A luminous blue and yellow-white fireball streaking across a starry cosmos in the centre of the frame, leaving a glowing dust trail.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Most showers come from comets, but scientists trace this one to an asteroid. Earth crosses its thin debris stream quickly.",
+      "show": "Rare Asteroid Debris",
+      "emoji": "🪨",
+      "visual": "space asteroid debris",
+      "picture": "A rocky asteroid drifting through deep space surrounded by a glowing stream of tiny dust particles in the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "This year brings a rare dark sky on January 3 and 4, with the Moon less than 20 percent lit.",
+      "show": "Nearly Moonless Peak",
+      "emoji": "🌒",
+      "visual": "crescent moon night",
+      "picture": "A thin waning crescent moon glowing softly in a deep dark starry sky at the centre of the frame with faint meteors nearby.",
+      "statValue": "<20%",
+      "statLabel": "Moonlit on peak night",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "India will miss the brief peak, but the shower runs until January 12, offering meteors before dawn.",
+      "show": "Watch Before Dawn",
+      "emoji": "🌅",
+      "visual": "pre dawn sky",
+      "picture": "Silhouettes of trees and hills under a deep indigo pre-dawn sky with a bright shooting star streaking across the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "Move away from city lights, check for clear skies, and wear warm winter clothes.",
+      "show": "How To Spot Them",
+      "emoji": "🧥",
+      "visual": "stargazing winter night",
+      "picture": "A person in a warm winter jacket sitting on a lawn chair in a dark open field looking up at stars in the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "No city lights",
+        "Clear skies",
+        "Warm clothes"
+      ],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Will you wake up early to catch a 2027 fireball? Comment below and follow for more.",
+      "show": "Catch The Fireballs",
+      "emoji": "🔭",
+      "visual": "person stargazing night",
+      "picture": "A silhouette of a stargazer standing on a quiet hilltop gazing up at a glowing meteor shower in the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-7.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Why are bright Quadrantid fireballs trending just before 2027?",
+  "whyNow": "NDTV published the story six hours ago as the shower nears its year-end peak.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Quadrantid meteor shower 2027",
+    "trend": {
+      "title": "Spectacular Quadrantid Meteor Shower To Welcome 2027 With Bright Fireballs",
+      "kind": "news:science",
+      "detail": "science news, NDTV, 6h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "One of the year’s strongest meteor showers will kick off 2027 under nearly moonless skies",
+        "publisher": "cleveland.com on MSN",
+        "date": "2026-12-30T05:01:22.000Z",
+        "url": "https://www.msn.com/en-us/news/other/one-of-the-year-s-strongest-meteor-showers-will-kick-off-2027-under-nearly-moonless-skies/ar-AA2kClwJ"
+      },
+      {
+        "id": "S2",
+        "title": "Quadrantid Meteor Shower 2027: How to see fireball meteors, when the shower peaks, what is a meteor?",
+        "publisher": "The Scotsman",
+        "date": "2026-12-30T02:29:00.000Z",
+        "url": "https://www.scotsman.com/lifestyle/outdoors/quadrantid-meteor-shower-2027-how-to-see-fireball-meteors-when-the-shower-peaks-what-is-a-meteor-9531921"
+      },
+      {
+        "id": "S3",
+        "title": "The first big meteor shower of 2027 is underway with a dark-sky peak ahead",
+        "publisher": "Food Drink Life",
+        "date": "2026-12-30T01:15:00.000Z",
+        "url": "https://fooddrinklife.com/first-big-meteor-shower/"
+      },
+      {
+        "id": "S4",
+        "title": "Quadrantid meteor shower peaks Jan. 3. How to see it from Asheville",
+        "publisher": "Yahoo",
+        "date": "2026-12-29T10:42:00.000Z",
+        "url": "https://www.yahoo.com/news/science/articles/quadrantid-meteor-shower-peaks-jan-184212609.html"
+      },
+      {
+        "id": "S5",
+        "title": "Quadrantid Meteor Shower 2027: India May Miss The peak, But Here's When To Watch Shooting Stars",
+        "publisher": "News18",
+        "date": "2026-12-29T04:39:00.000Z",
+        "url": "https://www.news18.com/lifestyle/events/quadrantid-meteor-shower-2027-india-peak-time-how-to-watch-ws-t-10487090.html"
+      },
+      {
+        "id": "S6",
+        "title": "Quadrantid meteor shower 2027: how to see the peak display",
+        "publisher": "India News Network",
+        "date": "2026-12-28T15:59:00.000Z",
+        "url": "https://www.indianewsnetwork.com/en/quadrantid-meteor-shower-2027-how-see-peak-display-20261229"
+      },
+      {
+        "id": "S7",
+        "title": "Moon (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Moon"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-30T14:51:48.806Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 37
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 37.03
+  },
+  "reviewedAt": "2026-12-30T14:51:46.657Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "WXhGb9NPMC4",
+    "url": "https://youtube.com/shorts/WXhGb9NPMC4",
+    "privacy": "private",
+    "publishAt": "2026-12-30T15:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-30",
+    "uploadedAt": "2026-12-30T14:51:48.806Z"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "slot": "2026-12-30T15:30:00.000Z",
+  "status": "published",
+  "pid": 2266,
+  "attempts": 1,
+  "startedAt": "2026-12-30T14:37:21.442Z",
+  "updatedAt": "2026-12-30T14:51:48.809Z",
+  "notes": [
+    "2026-12-30T14:49:23.789Z script 20261230-quadrantid-meteor-shower-welcomes-2027",
+    "2026-12-30T14:51:48.809Z scheduled"
+  ],
+  "episodeId": "20261230-quadrantid-meteor-shower-welcomes-2027",
+  "videoId": "WXhGb9NPMC4",
+  "url": "https://youtube.com/shorts/WXhGb9NPMC4",
+  "error": null
+}

@@ -2945,3 +2945,52 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-30T13:01:03.278Z Missed slot(s) with no run: Wed, 30 Dec, 06:00 pm
 2026-12-30T13:01:04.273Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
 2026-12-30T13:01:04.275Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-30T14:37:21.460Z 
+=== Slot Wed, 30 Dec, 09:00 pm ===
+2026-12-30T14:37:21.460Z --- attempt 1 of 4
+2026-12-30T14:37:21.581Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-30T14:37:21.582Z Collecting trends...
+2026-12-30T14:37:24.197Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-30T14:37:24.197Z   40 candidate topics kept, 21 filtered out as sensitive or already covered
+2026-12-30T14:43:02.412Z   Gemini gemini-4-hydrogen could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-30T14:44:32.324Z   Gemini gemini-3.8-flash could not answer (This model is currently experiencing high demand. Spikes in demand are usually t); trying the next free AI
+2026-12-30T14:46:49.589Z   topics picked by OpenRouter nvidia/nemotron-3.5-super-vl:free: Quadrantid meteor shower welcomes 2027 | Martian life may wake under 100 hours | OPPO Reno17 launches January 7
+2026-12-30T14:46:49.589Z Topic: Quadrantid meteor shower welcomes 2027
+2026-12-30T14:47:05.997Z   fact pack: 7 sources (2 full articles, plus Wikipedia)
+2026-12-30T14:48:42.896Z   script by Gemini gemini-4-hydrogen: 122 words
+2026-12-30T14:49:23.787Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-30T14:49:23.787Z AI usage: OpenRouter nvidia/nemotron-3.5-super-vl:free: 2 requests, 6,851 tokens in, 10,660 out; Gemini gemini-4-hydrogen: 1 requests, 4,195 tokens in, 1,243 out (all free tiers, $0)
+2026-12-30T14:49:23.788Z Script saved: 20261230-quadrantid-meteor-shower-welcomes-2027 (122 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-30T14:49:23.789Z Recording the narration for 20261230-quadrantid-meteor-shower-welcomes-2027...
+2026-12-30T14:49:36.699Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-30T14:49:42.150Z   cut 25 words read before the script: "The director's notes, read this like a young Indian presenter on a trending news YouTube short, energetic and upbeat, clear Indian English accent, "Brisque Pays"
+2026-12-30T14:49:42.150Z   Google voice gemini-3.8-flash-tts (Kore): 37.4s, 100% of words recognised
+2026-12-30T14:49:42.152Z   scene 1/7: 5.6s
+2026-12-30T14:49:42.153Z   scene 2/7: 5.8s
+2026-12-30T14:49:42.154Z   scene 3/7: 6.1s
+2026-12-30T14:49:42.154Z   scene 4/7: 4.5s
+2026-12-30T14:49:42.154Z   scene 5/7: 4.8s
+2026-12-30T14:49:42.154Z   scene 6/7: 3.8s
+2026-12-30T14:49:42.155Z   scene 7/7: 4.2s
+2026-12-30T14:49:42.156Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2026-12-30T14:50:00.238Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-30T14:50:02.257Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-30T14:50:07.189Z   AI pictures: 7 of 7 made (3 from Hugging Face, 4 from Cloudflare)
+2026-12-30T14:50:07.190Z Rendering the video for 20261230-quadrantid-meteor-shower-welcomes-2027...
+2026-12-30T14:50:07.401Z   bundling the video project...
+2026-12-30T14:50:18.800Z   rendering 1111 frames (37.0s)...
+2026-12-30T14:50:19.009Z   0%
+2026-12-30T14:50:29.617Z   10%
+2026-12-30T14:50:38.662Z   20%
+2026-12-30T14:50:47.762Z   30%
+2026-12-30T14:50:56.857Z   40%
+2026-12-30T14:51:06.135Z   50%
+2026-12-30T14:51:14.953Z   60%
+2026-12-30T14:51:23.381Z   70%
+2026-12-30T14:51:32.385Z   80%
+2026-12-30T14:51:41.420Z   90%
+2026-12-30T14:51:45.975Z   100%
+2026-12-30T14:51:46.656Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261230-quadrantid-meteor-shower-welcomes-2027/video.mp4
+2026-12-30T14:51:46.673Z Uploading 20261230-quadrantid-meteor-shower-welcomes-2027: "Why Quadrantid fireballs are trending before 2027"
+2026-12-30T14:51:48.157Z   uploading 13.9 MB...
+2026-12-30T14:51:48.809Z   done: https://youtube.com/shorts/WXhGb9NPMC4 (goes public Wed, 30 Dec, 09:00 pm) on channel "Viral Decoded"
