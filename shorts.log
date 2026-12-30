@@ -2887,3 +2887,56 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2026-12-29T21:24:55.267Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-29T21:37:30.521Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2026-12-30T01:00:34.040Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2026-12-30T07:00:35.930Z Missed slot(s) with no run: Wed, 30 Dec, 09:00 am
+2026-12-30T07:00:36.904Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
+2026-12-30T07:00:36.907Z 
+=== Slot Wed, 30 Dec, 01:00 pm ===
+2026-12-30T07:00:36.907Z --- attempt 1 of 4
+2026-12-30T07:00:37.017Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2026-12-30T07:00:37.017Z Collecting trends...
+2026-12-30T07:00:39.124Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2026-12-30T07:00:39.124Z   40 candidate topics kept, 23 filtered out as sensitive or already covered
+2026-12-30T07:02:02.569Z   topics picked by Gemini gemini-4-hydrogen: WTC 2027 Points Table and Final Scenarios | Irandu Vaanam Box Office Run With Mamitha Baiju | Praggnanandhaa Defeats Magnus Carlsen at World Blitz
+2026-12-30T07:02:02.570Z Topic: WTC 2027 Points Table and Final Scenarios
+2026-12-30T07:02:10.998Z   fact pack: 7 sources (1 full articles, plus Wikipedia)
+2026-12-30T07:04:02.631Z   script by Gemini gemini-4-hydrogen: 124 words
+2026-12-30T07:05:36.756Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 problem(s)
+2026-12-30T07:05:36.756Z   rewriting to fix them...
+2026-12-30T07:08:35.596Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2026-12-30T07:08:35.597Z AI usage: Gemini gemini-4-hydrogen: 3 requests, 11,949 tokens in, 2,760 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 2 requests, 5,771 tokens in, 11,146 out (all free tiers, $0)
+2026-12-30T07:08:35.598Z Script saved: 20261230-wtc-2027-points-table-and-final-scenarios (125 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2026-12-30T07:08:35.600Z Recording the narration for 20261230-wtc-2027-points-table-and-final-scenarios...
+2026-12-30T07:08:49.418Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2026-12-30T07:08:57.949Z   Google voice gemini-3.8-flash-tts said 18 words that are not in the script, in the middle of it; asking again
+2026-12-30T07:09:19.137Z   Google voice gemini-3.8-flash-tts said 18 words that are not in the script, in the middle of it; trying the next one
+2026-12-30T07:09:32.948Z   cut 24 words read before the script: "Directors notes, read this like a young Indian presenter on a trending news YouTube shot, energetic and upbeat, clear Indian English accent, brisk pace."
+2026-12-30T07:09:32.949Z   Google voice gemini-3.8-flash-lite-tts (Kore): 43.1s, 99% of words recognised
+2026-12-30T07:09:32.951Z   scene 1/7: 8.4s
+2026-12-30T07:09:32.952Z   scene 2/7: 5.8s
+2026-12-30T07:09:32.953Z   scene 3/7: 5.2s
+2026-12-30T07:09:32.954Z   scene 4/7: 4.4s
+2026-12-30T07:09:32.954Z   scene 5/7: 4.5s
+2026-12-30T07:09:32.954Z   scene 6/7: 6.2s
+2026-12-30T07:09:32.954Z   scene 7/7: 5.1s
+2026-12-30T07:09:32.956Z   voice: Google gemini-3.8-flash-tts x2, gemini-3.8-flash-lite-tts x1 (free tier, $0)
+2026-12-30T07:09:47.033Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-30T07:09:48.736Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2026-12-30T07:09:54.021Z   AI pictures: 7 of 7 made (3 from Hugging Face, 4 from Cloudflare)
+2026-12-30T07:09:54.022Z Rendering the video for 20261230-wtc-2027-points-table-and-final-scenarios...
+2026-12-30T07:09:54.257Z   bundling the video project...
+2026-12-30T07:10:08.402Z   rendering 1255 frames (41.8s)...
+2026-12-30T07:10:08.661Z   0%
+2026-12-30T07:10:23.295Z   10%
+2026-12-30T07:10:37.425Z   20%
+2026-12-30T07:10:50.318Z   30%
+2026-12-30T07:11:03.382Z   40%
+2026-12-30T07:11:16.758Z   50%
+2026-12-30T07:11:29.885Z   60%
+2026-12-30T07:11:42.926Z   70%
+2026-12-30T07:11:55.618Z   80%
+2026-12-30T07:12:08.415Z   90%
+2026-12-30T07:12:14.815Z   100%
+2026-12-30T07:12:15.809Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20261230-wtc-2027-points-table-and-final-scenarios/video.mp4
+2026-12-30T07:12:15.834Z Uploading 20261230-wtc-2027-points-table-and-final-scenarios: "Who will reach the WTC 2027 final?"
+2026-12-30T07:12:16.995Z   uploading 15.1 MB...
+2026-12-30T07:12:17.653Z   done: https://youtube.com/shorts/0mih6z_jr2Q (goes public Wed, 30 Dec, 01:00 pm) on channel "Viral Decoded"

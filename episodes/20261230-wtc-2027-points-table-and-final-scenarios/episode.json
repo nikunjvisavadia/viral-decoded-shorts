@@ -1,0 +1,251 @@
+{
+  "id": "20261230-wtc-2027-points-table-and-final-scenarios",
+  "createdAt": "2026-12-30T07:00:37.016Z",
+  "status": "published",
+  "topic": "WTC 2027 Points Table and Final Scenarios",
+  "category": "Sports",
+  "title": "Who will reach the WTC 2027 final?",
+  "summary": "The race for the 2027 World Test Championship final at The Oval is heating up after rain and key Test results. Here is where India, Australia, New Zealand, and defending champions South Africa stand.",
+  "description": "The race for the 2027 World Test Championship final at The Oval is heating up after rain and key Test results. Here is where India, Australia, New Zealand, and defending champions South Africa stand.\n\nSources:\nThe Times of India: https://timesofindia.indiatimes.com/sports/cricket/news/wtc-final-scenarios-what-are-indias-chances-after-rain-washes-out-australia-vs-new-zealand-3rd-test/articleshow/137159850.cms\nNews18: https://www.news18.com/cricket/how-can-australia-and-new-zealand-qualify-for-wtc-2027-final-10488710.html\nYahoo Sports: https://sports.yahoo.com/cricket/articles/indias-wtc-final-scenario-zealands-145400500.html\nBusiness Standard: https://www.business-standard.com/cricket/news/wtc-2025-27-final-qualification-scenarios-points-table-india-chances-126122100565_1.html\nWikipedia: https://en.wikipedia.org/wiki/World_Test_Championship\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "WTC 2027",
+    "World Test Championship",
+    "WTC Points Table",
+    "WTC Final Scenarios",
+    "Indian Cricket Team",
+    "Test Cricket",
+    "The Oval",
+    "Cricket News"
+  ],
+  "hashtags": [
+    "WTC2027",
+    "WorldTestChampionship",
+    "TestCricket",
+    "TeamIndia",
+    "Cricket",
+    "TheOval"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S4",
+    "S5",
+    "S7"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Can India still reach the 2027 World Test Championship final? After rain and big results, their margin for error is getting smaller.",
+      "show": "WTC 2027 Final Race",
+      "emoji": "🏏",
+      "visual": "cricket stadium lights",
+      "picture": "A dramatic red cricket ball sits in the center of a glowing green stadium pitch under bright night floodlights with blurred cheering crowds in the background.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "South Africa just beat England in the second Test, while rain forced a draw between Australia and New Zealand.",
+      "show": "Rain and Big Wins",
+      "emoji": "🌧️",
+      "visual": "rainy cricket pitch",
+      "picture": "Heavy rain pours over an empty cricket pitch in the center of the frame, with dark storm clouds gathering above white wooden stumps and wet green grass.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "South Africa are the defending champions, and everyone is chasing a spot at The Oval in London.",
+      "show": "Road to The Oval",
+      "emoji": "🏆",
+      "visual": "london cricket ground",
+      "picture": "A gleaming golden cricket trophy rests on a dark velvet pedestal in the center of a sunlit historic stadium surrounded by lush green outfield grass.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "New Zealand can lock in a final spot if they win all 5 of their remaining matches.",
+      "show": "Five Straight Wins",
+      "emoji": "🔥",
+      "visual": "cricket bat ball",
+      "picture": "A wooden cricket bat strikes a shiny red leather ball in the center of the frame, sending bright golden sparks flying across a dark stadium background.",
+      "statValue": "5",
+      "statLabel": "Wins New Zealand need",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "India, Australia, and New Zealand are all battling South Africa for the top two spots.",
+      "show": "Teams in the Race",
+      "emoji": "⚔️",
+      "visual": "cricket stumps closeup",
+      "picture": "Three white wooden cricket stumps stand illuminated by a bright spotlight in the center of a misty pitch, symbolizing a fierce race under stadium lights.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "India",
+        "Australia",
+        "New Zealand"
+      ],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "With Australia earlier slipping to third, India still have hope, but their margin for error is tiny.",
+      "show": "Tiny Margin Left",
+      "emoji": "⏳",
+      "visual": "hourglass sand time",
+      "picture": "A glowing glass hourglass filled with golden sand sits in the center of a dark moody cricket ground, highlighting how little time remains in the race.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Which two teams do you think will play the final at The Oval? Follow for more cricket updates.",
+      "show": "Pick Your Finalists",
+      "emoji": "💬",
+      "visual": "cheering stadium crowd",
+      "picture": "Silhouettes of excited cricket fans raise their arms in celebration in the center of the frame, facing a brightly lit stadium pitch under a twilight sky.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-7.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Which cricket teams are still in the race for the WTC 2027 final?",
+  "whyNow": "Searches for the WTC points table spiked in India today as recent match results shifted the qualification chances for South Africa and New Zealand.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "WTC 2027 points table final scenarios",
+    "trend": {
+      "title": "wtc points table",
+      "kind": "search",
+      "detail": "5,000+ Google searches, started 1h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "WTC Final Scenarios: What are India's chances after rain washes out Australia vs New Zealand 3rd Test?",
+        "publisher": "The Times of India",
+        "date": "2026-12-29T22:41:00.000Z",
+        "url": "https://timesofindia.indiatimes.com/sports/cricket/news/wtc-final-scenarios-what-are-indias-chances-after-rain-washes-out-australia-vs-new-zealand-3rd-test/articleshow/137159850.cms"
+      },
+      {
+        "id": "S2",
+        "title": "How Can Australia And New Zealand Qualify For WTC 2027 Final?",
+        "publisher": "News18",
+        "date": "2026-12-29T14:03:00.000Z",
+        "url": "https://www.news18.com/cricket/how-can-australia-and-new-zealand-qualify-for-wtc-2027-final-10488710.html"
+      },
+      {
+        "id": "S3",
+        "title": "Updated WTC Points Table after South Africa beat England in 2nd Test: What it means for India",
+        "publisher": "The Indian Express",
+        "date": "2026-12-29T06:57:00.000Z",
+        "url": "https://indianexpress.com/article/sports/cricket/updated-wtc-points-table-england-south-africa-india-scenario-11025912/"
+      },
+      {
+        "id": "S4",
+        "title": "India's WTC Final scenario: What New Zealand's historic win over Australia means for Shubman Gill-led India",
+        "publisher": "Yahoo Sports",
+        "date": "2026-12-21T06:54:00.000Z",
+        "url": "https://sports.yahoo.com/cricket/articles/indias-wtc-final-scenario-zealands-145400500.html"
+      },
+      {
+        "id": "S5",
+        "title": "WTC final: How defeats to Australia and S Africa give India flicker of hope",
+        "publisher": "Business Standard",
+        "date": "2026-12-21T02:01:00.000Z",
+        "url": "https://www.business-standard.com/cricket/news/wtc-2025-27-final-qualification-scenarios-points-table-india-chances-126122100565_1.html"
+      },
+      {
+        "id": "S6",
+        "title": "Road to WTC27 Final: Scenarios for each team in the running",
+        "publisher": "ICC",
+        "date": null,
+        "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/road-to-wtc27-final-scenarios-for-each-team-in-the-running"
+      },
+      {
+        "id": "S7",
+        "title": "World Test Championship (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/World_Test_Championship"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-30T07:12:17.651Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 41.83
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 41.83
+  },
+  "reviewedAt": "2026-12-30T07:12:15.811Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "0mih6z_jr2Q",
+    "url": "https://youtube.com/shorts/0mih6z_jr2Q",
+    "privacy": "private",
+    "publishAt": "2026-12-30T07:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-30",
+    "uploadedAt": "2026-12-30T07:12:17.651Z"
+  }
+}
