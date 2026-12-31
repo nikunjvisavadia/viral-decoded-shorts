@@ -1,0 +1,226 @@
+{
+  "id": "20261231-tamil-sleeper-film-beats-bollywood-star-film-at",
+  "createdAt": "2026-12-31T07:00:36.496Z",
+  "status": "published",
+  "topic": "Tamil sleeper film beats Bollywood star film at box office",
+  "category": "Entertainment",
+  "title": "How Tamil film Irandu Vaanam beat King at the box office",
+  "summary": "Tamil sci-fi romance Irandu Vaanam has overtaken Shah Rukh Khan's King in daily box office collections despite opening with far fewer shows. Here is how strong word-of-mouth helped the sleeper hit surge ahead in ticket sales and daily earnings.",
+  "description": "Tamil sci-fi romance Irandu Vaanam has overtaken Shah Rukh Khan's King in daily box office collections despite opening with far fewer shows. Here is how strong word-of-mouth helped the sleeper hit surge ahead in ticket sales and daily earnings.\n\nSources:\nThe Economic Times: https://economictimes.indiatimes.com/entertainment/regional/irandu-vaanam-vs-king-box-office-how-vishnu-vishal-mamitha-baijus-small-budget-tamil-film-is-giving-shah-rukh-khans-star-studded-movie-a-tough-fight/articleshow/137185681.cms\nZoom TV: https://www.zoomtventertainment.com/south/irandu-vaanam-outperforms-king-box-office-article-156742390\nHindustan Times on MSN: https://www.msn.com/en-in/news/other/tamil-sleeper-hit-irandu-vaanam-outearns-bollywood-star-vehicle-king-at-the-box-office-despite-having-fewer-shows/ar-AA2kCvpO\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Irandu Vaanam",
+    "King",
+    "box office",
+    "Tamil cinema",
+    "Bollywood",
+    "Vishnu Vishal",
+    "Mamitha Baiju",
+    "Shah Rukh Khan"
+  ],
+  "hashtags": [
+    "IranduVaanam",
+    "King",
+    "BoxOffice",
+    "TamilCinema",
+    "Bollywood",
+    "VishnuVishal",
+    "MamithaBaiju",
+    "ShahRukhKhan"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "A small Tamil film just beat Shah Rukh Khan's King in daily box office earnings.",
+      "show": "Small Film Beats King",
+      "emoji": "🎬",
+      "visual": "movie theater crowd",
+      "picture": "A glowing golden cinema spotlight shines onto the centre of a packed movie theatre filled with cheering silhouettes.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Irandu Vaanam, starring Vishnu Vishal and Mamitha Baiju, released a day after King with just 1,329 shows.",
+      "show": "Just 1,329 Opening Shows",
+      "emoji": "🎥",
+      "visual": "cinema projector light",
+      "picture": "A small glowing cinema projector beam in the centre of a dark room outshines a much larger spotlight beside it.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Driven by positive word-of-mouth, the sci-fi romance about a teacher and a radio jockey jumped to 4,127 shows.",
+      "show": "Word Of Mouth Wins",
+      "emoji": "📻",
+      "visual": "radio studio microphone",
+      "picture": "A warm vintage microphone and glowing sound waves sit in the centre of a cozy radio studio at night.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "On Wednesday, Irandu Vaanam earned 12.80 crore rupees, overtaking King's 11.25 crore rupees.",
+      "show": "Wednesday Box Office",
+      "emoji": "📈",
+      "visual": "red theater seats",
+      "picture": "A bright glowing golden arrow shoots upward in the centre of a dark cinema hall with soft red velvet seats.",
+      "statValue": "₹12.8Cr",
+      "statLabel": "Wednesday domestic box office",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "Even with far fewer shows, it sold 364,390 tickets in 24 hours, while King sold 206,560.",
+      "show": "Massive Ticket Surge",
+      "emoji": "🍿",
+      "visual": "audience watching movie",
+      "picture": "Hands holding popcorn rise in excitement in the centre of a crowded movie theatre bathed in warm projector light.",
+      "statValue": "364,390",
+      "statLabel": "Tickets sold in 24 hours",
+      "items": [],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "King still leads overall at 209.95 crore rupees, but Irandu Vaanam's daily momentum keeps growing.",
+      "show": "Momentum Keeps Growing",
+      "emoji": "🔥",
+      "visual": "abstract glowing light",
+      "picture": "Two glowing light trails race upward side by side in the centre of a dark purple sky, with the smaller trail surging ahead.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Which movie are you watching this weekend? Follow Viral Decoded for more trending stories.",
+      "show": "Comment And Follow",
+      "emoji": "💬",
+      "visual": "empty cinema seats",
+      "picture": "Two plush red cinema seats sit in the centre of a softly lit theatre under a warm golden spotlight.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-7.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "How did Irandu Vaanam earn more than King despite fewer shows?",
+  "whyNow": "New year-end box-office figures show a Tamil sleeper hit outearning a major Hindi release.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Irandu Vaanam King box office",
+    "trend": {
+      "title": "Tamil sleeper hit Irandu Vaanam outearns Bollywood star vehicle King at box office despite fewer shows | Hindustan Times",
+      "kind": "news:entertainment",
+      "detail": "entertainment news, Hindustan Times, 14h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Irandu Vaanam vs King box office: How Vishnu Vishal, Mamitha Baiju's small-budget Tamil film is giving Shah Rukh Khan's star-studded movie a tough fight",
+        "publisher": "The Economic Times",
+        "date": "2026-12-30T18:11:00.000Z",
+        "url": "https://economictimes.indiatimes.com/entertainment/regional/irandu-vaanam-vs-king-box-office-how-vishnu-vishal-mamitha-baijus-small-budget-tamil-film-is-giving-shah-rukh-khans-star-studded-movie-a-tough-fight/articleshow/137185681.cms"
+      },
+      {
+        "id": "S2",
+        "title": "Tamil Sleeper Hit Irandu Vaanam Outperforms Bollywood's King In Daily Box Office Collections",
+        "publisher": "Zoom TV",
+        "date": "2026-12-30T11:07:00.000Z",
+        "url": "https://www.zoomtventertainment.com/south/irandu-vaanam-outperforms-king-box-office-article-156742390"
+      },
+      {
+        "id": "S3",
+        "title": "Tamil sleeper hit Irandu Vaanam outearns Bollywood star vehicle King at the box office despite having fewer shows",
+        "publisher": "Hindustan Times on MSN",
+        "date": "2026-12-30T09:10:48.000Z",
+        "url": "https://www.msn.com/en-in/news/other/tamil-sleeper-hit-irandu-vaanam-outearns-bollywood-star-vehicle-king-at-the-box-office-despite-having-fewer-shows/ar-AA2kCvpO"
+      },
+      {
+        "id": "S4",
+        "title": "NH10 (film) (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/NH10_(film)"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-31T07:10:51.911Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 42.81
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 42.83
+  },
+  "reviewedAt": "2026-12-31T07:10:48.795Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "Opv8IBprzJQ",
+    "url": "https://youtube.com/shorts/Opv8IBprzJQ",
+    "privacy": "private",
+    "publishAt": "2026-12-31T07:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-31",
+    "uploadedAt": "2026-12-31T07:10:51.911Z"
+  }
+}
