@@ -1,0 +1,229 @@
+{
+  "id": "20261231-india-qualifies-for-la-2028-olympics-cricket",
+  "createdAt": "2026-12-31T14:47:30.768Z",
+  "status": "published",
+  "topic": "India qualifies for LA 2028 Olympics cricket",
+  "category": "Sports",
+  "title": "How India qualified for LA 2028 while Pakistan didn't",
+  "summary": "India has secured direct qualification for cricket at the 2028 Los Angeles Olympics in both men's and women's events. Meanwhile, Pakistan missed out on automatic entry and must fight through a tough qualifying tournament for the final spot.",
+  "description": "India has secured direct qualification for cricket at the 2028 Los Angeles Olympics in both men's and women's events. Meanwhile, Pakistan missed out on automatic entry and must fight through a tough qualifying tournament for the final spot.\n\nSources:\nTimes Now on MSN: https://www.msn.com/en-in/sports/cricket/explained-how-pak-nz-wi-sl-ban-afg-can-qualify-for-la-2028-cricket-event-after-missing-automatic-spot/ar-AA2kGthl\nRediff.com: https://www.rediff.com/cricket/report/india-men-women-qualify-directly-for-la-2028-olympic-cricket-check-out-tournament-format/20261231.htm\nFree Press Journal: https://www.freepressjournal.in/sports/india-qualify-for-2028-los-angeles-olympics-as-icc-confirms-five-mens-cricket-teams\nIndia Today: https://www.indiatoday.in/sports/cricket/story/cricket-olympics-2028-los-angeles-qualified-teams-cut-off-date-3072763-2026-12-31\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "cricket",
+    "LA 2028",
+    "Olympics",
+    "Team India",
+    "Olympic cricket",
+    "ICC",
+    "Pakistan cricket"
+  ],
+  "hashtags": [
+    "LA2028",
+    "OlympicCricket",
+    "TeamIndia",
+    "Cricket",
+    "Olympics",
+    "CricketLovers"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S5"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "India has already qualified for Olympic cricket, while Pakistan faces a massive battle.",
+      "show": "Olympic Cricket Shock",
+      "emoji": "🏏",
+      "visual": "cricket stadium floodlights",
+      "picture": "A cricket bat and ball resting on a grassy pitch under bright stadium floodlights at night, with dramatic shadows across the field.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "Cricket is returning to the Olympic Games at Los Angeles 2028 after a 128-year gap, but with only 6 teams.",
+      "show": "128 Years Later",
+      "emoji": "🥇",
+      "visual": "gold medal glowing",
+      "picture": "A shiny gold medal suspended in the centre of the frame against a backdrop of glowing sports stadium lights and soft mist.",
+      "statValue": "128",
+      "statLabel": "Years since cricket at Olympics",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Direct entry went to hosts United States and the highest-ranked team from each regional zone at the end of 2026.",
+      "show": "Regional Quotas",
+      "emoji": "🌍",
+      "visual": "spinning globe hologram",
+      "picture": "A glowing holographic globe floating in the middle of a dark room, illuminated with vibrant light beams spreading across continents.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "India claimed the single Asian spot in both men and women competitions, locking in their direct qualification.",
+      "show": "India Books Berth",
+      "emoji": "⚡",
+      "visual": "cheering crowd silhouette",
+      "picture": "A silhouette of a batter raising a cricket bat toward the sky inside a roaring stadium, backlit by intense golden spotlights.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "Now Pakistan, New Zealand, and Sri Lanka must battle among 8 teams for just 1 final Olympic ticket in 2028.",
+      "show": "One Ticket Left",
+      "emoji": "🎟️",
+      "visual": "cricket wickets sunset",
+      "picture": "Wooden cricket wickets knocked over with flying bails at sunset, surrounded by a dramatic orange and red sky over an empty field.",
+      "statValue": "1",
+      "statLabel": "Final Olympic spot left",
+      "items": [],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Do you think Pakistan can survive the qualifiers to meet India in Los Angeles? Drop your take below and follow for more.",
+      "show": "Who Takes It?",
+      "emoji": "🔥",
+      "visual": "stadium crowd cheering",
+      "picture": "A massive open-air sports stadium viewed from behind an enthusiastic crowd, with confetti raining down through brilliant beams of light.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "How did India already qualify for LA 2028 Olympics cricket while Pakistan faces a tough road?",
+  "whyNow": "India Today reported an hour ago that India has secured its spot for cricket at the 2028 Los Angeles Olympics.",
+  "writtenBy": "Gemini gemini-3.8-flash",
+  "research": {
+    "query": "India qualify LA 2028 Olympics cricket",
+    "trend": {
+      "title": "India qualify for cricket in LA 2028 Olympics, Pakistan face tough road",
+      "kind": "news:sports",
+      "detail": "sports news, India Today, 1h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Explained: How PAK, NZ, WI, SL, BAN, AFG can qualify for LA 2028 cricket event after missing automatic spot",
+        "publisher": "Times Now on MSN",
+        "date": "2026-12-31T06:35:33.000Z",
+        "url": "https://www.msn.com/en-in/sports/cricket/explained-how-pak-nz-wi-sl-ban-afg-can-qualify-for-la-2028-cricket-event-after-missing-automatic-spot/ar-AA2kGthl"
+      },
+      {
+        "id": "S2",
+        "title": "India Men, Women Qualify Directly For LA 2028 Olympic Cricket",
+        "publisher": "Rediff.com",
+        "date": "2026-12-31T06:10:00.000Z",
+        "url": "https://www.rediff.com/cricket/report/india-men-women-qualify-directly-for-la-2028-olympic-cricket-check-out-tournament-format/20261231.htm"
+      },
+      {
+        "id": "S3",
+        "title": "India Qualify For 2028 Los Angeles Olympics As ICC Confirms Five Men's Cricket Teams",
+        "publisher": "Free Press Journal",
+        "date": "2026-12-31T06:03:00.000Z",
+        "url": "https://www.freepressjournal.in/sports/india-qualify-for-2028-los-angeles-olympics-as-icc-confirms-five-mens-cricket-teams"
+      },
+      {
+        "id": "S4",
+        "title": "Indian men’s and women’s cricket team book berth for 2028 LA Olympics",
+        "publisher": "The Indian Express",
+        "date": "2026-12-31T05:41:00.000Z",
+        "url": "https://indianexpress.com/article/sports/cricket/india-men-women-cricket-teams-qualify-2028-los-angeles-olympics-la28-11028598/"
+      },
+      {
+        "id": "S5",
+        "title": "India qualify for cricket in LA 2028 Olympics, Pakistan face tough road",
+        "publisher": "India Today",
+        "date": "2026-12-31T05:19:00.000Z",
+        "url": "https://www.indiatoday.in/sports/cricket/story/cricket-olympics-2028-los-angeles-qualified-teams-cut-off-date-3072763-2026-12-31"
+      },
+      {
+        "id": "S6",
+        "title": "India, Australia, SA, Great Britain, USA secure direct qualification for men's 2028 LA Olympics",
+        "publisher": "cricinfo.com",
+        "date": "2026-12-30T22:35:00.000Z",
+        "url": "https://www.cricinfo.com/story/india-australia-south-africa-gb-usa-secure-direct-qualification-for-men-s-la28-olympics-1569916"
+      },
+      {
+        "id": "S7",
+        "title": "Cricket at the 2028 Summer Olympics (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Cricket_at_the_2028_Summer_Olympics"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2026-12-31T15:07:19.158Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 40.61
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 40.63
+  },
+  "reviewedAt": "2026-12-31T15:07:17.020Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "dNR1D2FavcQ",
+    "url": "https://youtube.com/shorts/dNR1D2FavcQ",
+    "privacy": "private",
+    "publishAt": "2026-12-31T15:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2026-12-31",
+    "uploadedAt": "2026-12-31T15:07:19.158Z"
+  }
+}
