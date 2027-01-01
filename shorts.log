@@ -3169,3 +3169,50 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2027-01-01T13:00:27.233Z Missed slot(s) with no run: Fri, 1 Jan, 06:00 pm
 2027-01-01T13:00:28.366Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
 2027-01-01T13:00:28.367Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2027-01-01T15:14:18.639Z 
+=== Slot Fri, 1 Jan, 09:00 pm ===
+2027-01-01T15:14:18.639Z --- attempt 1 of 4
+2027-01-01T15:14:18.783Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2027-01-01T15:14:18.784Z Collecting trends...
+2027-01-01T15:14:21.150Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, Google News technology: 10, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2027-01-01T15:14:21.150Z   40 candidate topics kept, 20 filtered out as sensitive or already covered
+2027-01-01T15:14:28.720Z   topics picked by Gemini gemini-4-hydrogen: Pakistan Batter Equals Rohit Sharma's 264 Record | New 2027 Visa Rules for Indian Travelers | RBI to Issue New Rs 10 and Rs 20 Notes
+2027-01-01T15:14:28.720Z Topic: Pakistan Batter Equals Rohit Sharma's 264 Record
+2027-01-01T15:14:44.936Z   fact pack: 7 sources (2 full articles, plus Wikipedia)
+2027-01-01T15:15:26.480Z   script by Gemini gemini-4-hydrogen: 122 words
+2027-01-01T15:15:56.308Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2027-01-01T15:15:56.308Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 8,273 tokens in, 1,660 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 3,632 tokens in, 3,461 out (all free tiers, $0)
+2027-01-01T15:15:56.311Z Script saved: 20270101-pakistan-batter-equals-rohit-sharma-s-264-record (122 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2027-01-01T15:15:56.312Z Recording the narration for 20270101-pakistan-batter-equals-rohit-sharma-s-264-record...
+2027-01-01T15:16:11.730Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2027-01-01T15:16:18.393Z   cut 24 words read before the script: "Director's notes. Read this like a young Indian presenter on a trending news YouTube short. Energetik can upbeat, clear Indian English accent, brisk pace."
+2027-01-01T15:16:18.394Z   Google voice gemini-3.8-flash-tts (Kore): 42.6s, 93% of words recognised
+2027-01-01T15:16:18.396Z   scene 1/7: 7.6s
+2027-01-01T15:16:18.397Z   scene 2/7: 6.1s
+2027-01-01T15:16:18.397Z   scene 3/7: 5.5s
+2027-01-01T15:16:18.397Z   scene 4/7: 4.9s
+2027-01-01T15:16:18.398Z   scene 5/7: 5.6s
+2027-01-01T15:16:18.398Z   scene 6/7: 6.2s
+2027-01-01T15:16:18.398Z   scene 7/7: 4.9s
+2027-01-01T15:16:18.399Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2027-01-01T15:16:37.929Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2027-01-01T15:16:40.061Z   picture for scene 3: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2027-01-01T15:16:45.914Z   AI pictures: 7 of 7 made (3 from Hugging Face, 4 from Cloudflare)
+2027-01-01T15:16:45.915Z Rendering the video for 20270101-pakistan-batter-equals-rohit-sharma-s-264-record...
+2027-01-01T15:16:46.128Z   bundling the video project...
+2027-01-01T15:16:56.269Z   rendering 1289 frames (43.0s)...
+2027-01-01T15:16:56.410Z   0%
+2027-01-01T15:17:06.952Z   10%
+2027-01-01T15:17:15.832Z   20%
+2027-01-01T15:17:24.615Z   30%
+2027-01-01T15:17:33.604Z   40%
+2027-01-01T15:17:42.534Z   50%
+2027-01-01T15:17:51.667Z   60%
+2027-01-01T15:18:00.884Z   70%
+2027-01-01T15:18:09.612Z   80%
+2027-01-01T15:18:18.898Z   90%
+2027-01-01T15:18:23.381Z   100%
+2027-01-01T15:18:24.004Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20270101-pakistan-batter-equals-rohit-sharma-s-264-record/video.mp4
+2027-01-01T15:18:24.019Z Uploading 20270101-pakistan-batter-equals-rohit-sharma-s-264-record: "Who Just Matched Rohit Sharma's 264 Record?"
+2027-01-01T15:18:25.486Z   uploading 14.7 MB...
+2027-01-01T15:18:26.199Z   done: https://youtube.com/shorts/5VR39ktvQL4 (goes public Fri, 1 Jan, 09:00 pm) on channel "Viral Decoded"

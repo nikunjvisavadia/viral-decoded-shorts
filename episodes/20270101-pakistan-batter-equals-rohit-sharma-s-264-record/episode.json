@@ -1,0 +1,251 @@
+{
+  "id": "20270101-pakistan-batter-equals-rohit-sharma-s-264-record",
+  "createdAt": "2027-01-01T15:14:18.783Z",
+  "status": "published",
+  "topic": "Pakistan Batter Equals Rohit Sharma's 264 Record",
+  "category": "Sports",
+  "title": "Who Just Matched Rohit Sharma's 264 Record?",
+  "summary": "Pakistan opener Saim Ayub smashed an unbeaten 264 off just 141 balls in a domestic one-day match in Karachi. His knock equalled Rohit Sharma's famous 264 and powered his team to a historic 537 for 4.",
+  "description": "Pakistan opener Saim Ayub smashed an unbeaten 264 off just 141 balls in a domestic one-day match in Karachi. His knock equalled Rohit Sharma's famous 264 and powered his team to a historic 537 for 4.\n\nSources:\nHindustan Times on MSN: https://www.msn.com/en-in/sports/cricket/saim-ayub-s-141-ball-264-rewrites-pakistan-list-a-record-puts-him-alongside-rohit-sharma/ar-AA2kJCZ5\nCrictoday: https://crictoday.com/news/saim-ayub-equals-rohit-sharmas-record-in-list-a-cricket-12975903\nMoneycontrol: https://www.moneycontrol.com/sports/cricket/saim-ayub-smashes-264-joins-rohit-sharma-at-joint-third-on-all-time-list-a-list-article-14115098.html\nFree Press Journal: https://www.freepressjournal.in/sports/saim-ayub-equals-rohit-sharmas-264-with-20-sixes-shatters-fakhar-zamans-record-for-highest-list-a-score-by-pakistan-batter\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Saim Ayub",
+    "Rohit Sharma",
+    "264 record",
+    "Pakistan cricket",
+    "List A cricket",
+    "cricket records",
+    "Kingsmen Academy",
+    "Narayan Jagadeesan"
+  ],
+  "hashtags": [
+    "SaimAyub",
+    "RohitSharma",
+    "CricketRecords",
+    "ListACricket",
+    "PakistanCricket",
+    "264Record",
+    "Cricket"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "A 24 year old batter just matched Rohit Sharma's iconic 264 in just 141 balls.",
+      "show": "264 In 141 Balls",
+      "emoji": "🏏",
+      "visual": "cricket stadium lights",
+      "picture": "A dramatic wide shot of a glowing cricket stadium at night under bright floodlights with a lone batter silhouette standing at the pitch in the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "Pakistan opener Saim Ayub smashed 264 not out for Kingsmen Academy in a domestic one day match in Karachi.",
+      "show": "Meet Saim Ayub",
+      "emoji": "🔥",
+      "visual": "cricket bat ball",
+      "picture": "A close up of a wooden cricket bat striking a bright white cricket ball in mid air at the centre of the frame with green grass blurred behind.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "The left hander hammered 18 fours and 20 sixes, racing to a double century in just 121 deliveries.",
+      "show": "20 Sixes Hit",
+      "emoji": "💥",
+      "visual": "cricket ball flying",
+      "picture": "A white cricket ball soaring high into a bright blue sky above a packed stadium crowd seen from behind in the centre of the frame.",
+      "statValue": "20",
+      "statLabel": "Sixes in one explosive innings",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "He broke Fakhar Zaman's 210 not out to set Pakistan's highest individual List A score.",
+      "show": "New Pakistan Record",
+      "emoji": "🏆",
+      "visual": "golden trophy spotlight",
+      "picture": "A gleaming golden cricket trophy resting on a dark pedestal in the centre of the frame under a single bright spotlight with soft bokeh lights behind.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "His knock also powered his team to 537 for 4, Pakistan's first ever 500 plus List A total.",
+      "show": "Historic Team Total",
+      "emoji": "🚀",
+      "visual": "fireworks stadium celebration",
+      "picture": "Bright golden fireworks bursting over a crowded cricket ground at dusk in the centre of the frame as fans cheer with raised arms from behind.",
+      "statValue": "537/4",
+      "statLabel": "First 500 plus List A total",
+      "items": [],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "Ayub now shares third place on the all time List A list with Rohit Sharma, behind India's Narayan Jagadeesan at 277.",
+      "show": "All Time Greats",
+      "emoji": "👑",
+      "visual": "cricket pitch sunrise",
+      "picture": "Three glowing golden stumps standing upright on a sunlit green cricket pitch in the centre of the frame during a warm golden sunrise.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Jagadeesan 277",
+        "Rohit 264",
+        "Saim Ayub 264"
+      ],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Can Saim Ayub break Rohit's international record next? Drop your pick below and follow for more.",
+      "show": "Comment Your Pick",
+      "emoji": "💬",
+      "visual": "cheering cricket fans",
+      "picture": "An energetic stadium crowd seen from behind waving arms in celebration at the centre of the frame under warm evening floodlights.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-7.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Who is the batter who just matched Rohit Sharma's iconic 264 in just 141 balls?",
+  "whyNow": "It is trending in both sports news and YouTube after a Pakistan batter scored 264 in a One-Day game today.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Pakistan batter 264 Rohit Sharma",
+    "trend": {
+      "title": "Pakistan batter goes level with Rohit Sharma; scores 264 off 141 balls in One-Day game",
+      "kind": "news:sports",
+      "detail": "sports news, The Times of India, 3h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Saim Ayub's 141-ball 264 rewrites Pakistan List A record, puts him alongside Rohit Sharma",
+        "publisher": "Hindustan Times on MSN",
+        "date": "2027-01-01T06:55:58.000Z",
+        "url": "https://www.msn.com/en-in/sports/cricket/saim-ayub-s-141-ball-264-rewrites-pakistan-list-a-record-puts-him-alongside-rohit-sharma/ar-AA2kJCZ5"
+      },
+      {
+        "id": "S2",
+        "title": "Saim Ayub equals Rohit Sharma’s record in List A cricket",
+        "publisher": "Crictoday",
+        "date": "2027-01-01T06:48:00.000Z",
+        "url": "https://crictoday.com/news/saim-ayub-equals-rohit-sharmas-record-in-list-a-cricket-12975903"
+      },
+      {
+        "id": "S3",
+        "title": "Saim Ayub smashes 264, joins Rohit Sharma at joint third on all-time List A list",
+        "publisher": "Moneycontrol",
+        "date": "2027-01-01T05:39:00.000Z",
+        "url": "https://www.moneycontrol.com/sports/cricket/saim-ayub-smashes-264-joins-rohit-sharma-at-joint-third-on-all-time-list-a-list-article-14115098.html"
+      },
+      {
+        "id": "S4",
+        "title": "Saim Ayub Equals Rohit Sharma's 264 With 20 Sixes, Shatters Fakhar Zaman's Record For Highest List A Score By Pakistan Batter",
+        "publisher": "Free Press Journal",
+        "date": "2027-01-01T05:32:00.000Z",
+        "url": "https://www.freepressjournal.in/sports/saim-ayub-equals-rohit-sharmas-264-with-20-sixes-shatters-fakhar-zamans-record-for-highest-list-a-score-by-pakistan-batter"
+      },
+      {
+        "id": "S5",
+        "title": "Pakistan batter goes level with Rohit Sharma; scores 264 off 141 balls in domestic One-Day game",
+        "publisher": "The Times of India",
+        "date": "2027-01-01T05:07:00.000Z",
+        "url": "https://timesofindia.indiatimes.com/sports/cricket/news/pakistan-batter-goes-level-with-rohit-sharma-scores-264-off-141-balls-in-one-day-game/articleshow/137223653.cms"
+      },
+      {
+        "id": "S6",
+        "title": "Saim Ayub smashes 264 to equal Rohit Sharma's List A record",
+        "publisher": "Rediff.com",
+        "date": "2027-01-01T03:24:00.000Z",
+        "url": "https://www.rediff.com/cricket/report/saim-ayub-smashes-264-to-equal-rohit-sharmas-list-a-record/20270101.htm"
+      },
+      {
+        "id": "S7",
+        "title": "Rohit Sharma (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2027-01-01T15:18:26.195Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 42.96
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 42.97
+  },
+  "reviewedAt": "2027-01-01T15:18:24.005Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "5VR39ktvQL4",
+    "url": "https://youtube.com/shorts/5VR39ktvQL4",
+    "privacy": "private",
+    "publishAt": "2027-01-01T15:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2027-01-01",
+    "uploadedAt": "2027-01-01T15:18:26.195Z"
+  }
+}
