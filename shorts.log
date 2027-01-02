@@ -3223,3 +3223,61 @@ Ready for review: run "shorts review", or "shorts approve 20261206-marvel-drops-
 2027-01-01T21:24:44.487Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2027-01-01T21:29:37.522Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
 2027-01-02T01:00:28.140Z No posting slot is due right now (slots: 09:00, 13:00, 18:00, 21:00, Asia/Kolkata).
+2027-01-02T07:00:37.752Z Missed slot(s) with no run: Sat, 2 Jan, 09:00 am
+2027-01-02T07:00:38.773Z   alert email sent: "Viral Decoded: a slot was missed (no run started)"
+2027-01-02T07:00:38.775Z 
+=== Slot Sat, 2 Jan, 01:00 pm ===
+2027-01-02T07:00:38.775Z --- attempt 1 of 4
+2027-01-02T07:00:38.875Z AI chain: Gemini gemini-4-hydrogen -> Gemini gemini-3.8-flash -> OpenRouter nvidia/nemotron-3.5-super-vl:free -> Gemini gemini-3.5-flash-lite -> Gemini gemma-4-31b-it -> OpenRouter openrouter/free
+2027-01-02T07:00:38.875Z Collecting trends...
+2027-01-02T07:01:07.106Z   trend sources: Google Trends: 10, Google News top stories: 12, Google News entertainment: 10, source 4 failed: HTTP 429, Google News sports: 10, Google News science: 10, Wikipedia most-read: 25, YouTube: 22
+2027-01-02T07:01:07.106Z   40 candidate topics kept, 22 filtered out as sensitive or already covered
+2027-01-02T07:03:34.807Z   topics picked by Gemini gemini-4-hydrogen: Salman Khan and Nayanthara Monster Title Glimpse | Virat Kohli Eyes Sachin Tendulkar Record at Eden Gardens | Tun Jotha Music Video With Mamitha Baiju Trends
+2027-01-02T07:03:34.807Z Topic: Salman Khan and Nayanthara Monster Title Glimpse
+2027-01-02T07:04:00.767Z   fact pack: 6 sources (0 full articles)
+2027-01-02T07:04:00.767Z   too little news for "Monster title glimpse Salman Khan Nayanthara"
+2027-01-02T07:04:01.727Z   fact pack: 6 sources (0 full articles)
+2027-01-02T07:04:01.727Z   too little news for "Salman Khan and Nayanthara Monster Title Glimpse"
+2027-01-02T07:04:02.631Z   fact pack: 7 sources (0 full articles, plus Wikipedia)
+2027-01-02T07:04:02.631Z   too little news for "Monster Title Glimpse - Salman Khan Nayanthara Vamshi Paidipally Vishal Mishra Dil"
+2027-01-02T07:04:02.632Z   not used: not enough news coverage to fact-check it
+2027-01-02T07:04:02.632Z Topic: Virat Kohli Eyes Sachin Tendulkar Record at Eden Gardens
+2027-01-02T07:04:03.529Z   fact pack: 7 sources (0 full articles, plus Wikipedia)
+2027-01-02T07:04:40.234Z   script by Gemini gemini-4-hydrogen: 119 words
+2027-01-02T07:04:56.908Z   fact-check by OpenRouter nvidia/nemotron-3.5-super-vl:free: PASS
+2027-01-02T07:04:56.908Z AI usage: Gemini gemini-4-hydrogen: 2 requests, 6,763 tokens in, 1,116 out; OpenRouter nvidia/nemotron-3.5-super-vl:free: 1 requests, 2,249 tokens in, 2,797 out (all free tiers, $0)
+2027-01-02T07:04:56.909Z Script saved: 20270102-virat-kohli-eyes-sachin-tendulkar-record-at-eden (119 words, written by Gemini gemini-4-hydrogen, checked by OpenRouter nvidia/nemotron-3.5-super-vl:free)
+2027-01-02T07:04:56.910Z Recording the narration for 20270102-virat-kohli-eyes-sachin-tendulkar-record-at-eden...
+2027-01-02T07:05:13.777Z   loading speech recognition onnx-community/whisper-base.en_timestamped (downloads about 80 MB the first time)...
+2027-01-02T07:05:18.894Z   cut 24 words read before the script: "Directors notes, read this like a young Indian presenter on a trending news YouTube shot. Energetic in upbeat, clear Indian English accent, brisk pace."
+2027-01-02T07:05:18.895Z   Google voice gemini-3.8-flash-tts (Kore): 38.4s, 87% of words recognised
+2027-01-02T07:05:18.897Z   scene 1/7: 4.3s
+2027-01-02T07:05:18.897Z   scene 2/7: 4.1s
+2027-01-02T07:05:18.898Z   scene 3/7: 5.7s
+2027-01-02T07:05:18.898Z   scene 4/7: 6.1s
+2027-01-02T07:05:18.899Z   scene 5/7: 5.8s
+2027-01-02T07:05:18.899Z   scene 6/7: 6.1s
+2027-01-02T07:05:18.899Z   scene 7/7: 4.8s
+2027-01-02T07:05:18.901Z   voice: Google gemini-3.8-flash-tts x1 (free tier, $0)
+2027-01-02T07:05:28.944Z   picture for scene 4: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2027-01-02T07:05:30.355Z   picture for scene 6: Hugging Face refused the picture (no reason given; usually the free daily runs are used up)
+2027-01-02T07:05:33.764Z   AI pictures: 6 of 7 made (2 from Hugging Face, 4 from Cloudflare)
+2027-01-02T07:05:33.764Z   tip: a free Hugging Face token (HF_TOKEN) allows many more pictures a day
+2027-01-02T07:05:33.764Z Rendering the video for 20270102-virat-kohli-eyes-sachin-tendulkar-record-at-eden...
+2027-01-02T07:05:33.906Z   bundling the video project...
+2027-01-02T07:05:45.496Z   rendering 1172 frames (39.1s)...
+2027-01-02T07:05:45.625Z   0%
+2027-01-02T07:05:53.737Z   10%
+2027-01-02T07:06:03.016Z   20%
+2027-01-02T07:06:11.276Z   30%
+2027-01-02T07:06:19.031Z   40%
+2027-01-02T07:06:26.540Z   50%
+2027-01-02T07:06:34.545Z   60%
+2027-01-02T07:06:42.500Z   70%
+2027-01-02T07:06:50.066Z   80%
+2027-01-02T07:06:58.071Z   90%
+2027-01-02T07:07:02.210Z   100%
+2027-01-02T07:07:02.744Z   saved /home/runner/work/viral-decoded-shorts/viral-decoded-shorts/data/episodes/20270102-virat-kohli-eyes-sachin-tendulkar-record-at-eden/video.mp4
+2027-01-02T07:07:02.757Z Uploading 20270102-virat-kohli-eyes-sachin-tendulkar-record-at-eden: "Virat Kohli Eyes Sachin Tendulkar's Eden Gardens Record"
+2027-01-02T07:07:04.413Z   uploading 14.0 MB...
+2027-01-02T07:07:05.408Z   done: https://youtube.com/shorts/bnHmTRwb_Sc (goes public Sat, 2 Jan, 01:00 pm) on channel "Viral Decoded"

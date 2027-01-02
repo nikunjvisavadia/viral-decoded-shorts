@@ -1,0 +1,252 @@
+{
+  "id": "20270102-virat-kohli-eyes-sachin-tendulkar-record-at-eden",
+  "createdAt": "2027-01-02T07:00:38.874Z",
+  "status": "published",
+  "topic": "Virat Kohli Eyes Sachin Tendulkar Record at Eden Gardens",
+  "category": "Sports",
+  "title": "Virat Kohli Eyes Sachin Tendulkar's Eden Gardens Record",
+  "summary": "Virat Kohli is just 66 runs away from breaking Sachin Tendulkar's record for the most ODI runs at Eden Gardens during the India vs Zimbabwe series. He is also closing in on 29,000 international runs at the iconic Kolkata venue where he hit his first century.",
+  "description": "Virat Kohli is just 66 runs away from breaking Sachin Tendulkar's record for the most ODI runs at Eden Gardens during the India vs Zimbabwe series. He is also closing in on 29,000 international runs at the iconic Kolkata venue where he hit his first century.\n\nSources:\nETV Bharat: https://www.etvbharat.com/en/sports/ind-vs-zim-odi-series-virat-kohli-need-66-runs-to-break-sachin-tendulkar-record-at-eden-gardens-enn27010200930\nThe Times of India: https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/virat-kohli-on-the-cusp-of-history-eyes-another-sachin-tendulkar-record-at-eden-gardens/articleshow/137240945.cms\nRediff.com: https://www.rediff.com/cricket/report/virat-kohli-on-cusp-of-major-international-batting-milestone-set-to-surpass-tendulkar/20270102.htm\nZoom News: https://www.zoomnews.in/en/news-detail/virat-kohli-eyes-sachin-tendulkar-record-at-eden-gardens-needing-66-more-runs.html\nOutlook India: https://www.outlookindia.com/sports/cricket/virat-kohli-set-to-chase-sachin-tendulkars-longstanding-odi-record-in-india-vs-zimbabwe-series-opener-eden-gardens-kolkata\n\nPictures generated with AI (FLUX.1 [schnell])",
+  "tags": [
+    "Virat Kohli",
+    "Sachin Tendulkar",
+    "Eden Gardens",
+    "India vs Zimbabwe",
+    "ODI cricket",
+    "Kolkata cricket",
+    "cricket records",
+    "29000 international runs"
+  ],
+  "hashtags": [
+    "ViratKohli",
+    "SachinTendulkar",
+    "EdenGardens",
+    "INDvsZIM",
+    "IndianCricket",
+    "CricketRecords",
+    "Kolkata"
+  ],
+  "theme": "ember",
+  "sourceIds": [
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+  ],
+  "scenes": [
+    {
+      "layout": "hook",
+      "say": "Virat Kohli is just 66 runs from breaking a huge Sachin Tendulkar record.",
+      "show": "66 Runs To History",
+      "emoji": "🏏",
+      "visual": "cricket stadium lights",
+      "picture": "A dramatic wide view of a grand illuminated cricket stadium at dusk, glowing floodlights shining down on a lush green pitch in the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-1.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "India plays Zimbabwe in a three-match O D I series starting in Kolkata on Sunday.",
+      "show": "India vs Zimbabwe",
+      "emoji": "🏟️",
+      "visual": "cricket pitch grass",
+      "picture": "A sunlit green cricket pitch with wooden stumps standing tall in the centre of the frame, surrounded by an empty stadium ready for match day.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-2.webp",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "If Kohli scores 66 runs in the opener, he becomes the highest O D I run-scorer at Eden Gardens.",
+      "show": "Most Runs Here",
+      "emoji": "🔥",
+      "visual": "cricket bat ball",
+      "picture": "A glossy red leather cricket ball resting beside a wooden cricket bat on green grass in the centre of the frame, bathed in warm golden stadium light.",
+      "statValue": "66",
+      "statLabel": "Runs to break Eden Gardens record",
+      "items": [],
+      "bg": {
+        "file": "ai-5.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "point",
+      "say": "This iconic ground holds special memories because he hit his very first international century here back in 2009.",
+      "show": "2009 First Century",
+      "emoji": "🌟",
+      "visual": "cheering stadium crowd",
+      "picture": "Silhouettes of a jubilant batsman raising a bat towards the sky in the centre of the frame, with blurred cheering crowds filling the stands behind.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-3.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "list",
+      "say": "He already holds the most O D I centuries, and now he is chasing two huge milestones in this series.",
+      "show": "Two Big Milestones",
+      "emoji": "🎯",
+      "visual": "cricket stadium crowd",
+      "picture": "Two golden glowing light beams rising from a cricket pitch towards the night sky in the centre of the frame, symbolizing twin sporting milestones.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [
+        "Eden Gardens record",
+        "29,000 international runs"
+      ],
+      "bg": {
+        "file": "ai-6.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "stat",
+      "say": "Besides the Eden Gardens record, he is only 133 runs short of 29,000 international runs.",
+      "show": "Chasing 29,000 Runs",
+      "emoji": "⚡",
+      "visual": "athlete running pitch",
+      "picture": "A silhouette of a cricket batter running fast between the wickets in the centre of the frame, kicking up dust under bright evening stadium lights.",
+      "statValue": "133",
+      "statLabel": "Runs short of 29,000",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    },
+    {
+      "layout": "outro",
+      "say": "Will Kohli smash both records in the first match itself? Tell us in the comments and follow for more.",
+      "show": "Your Match Prediction?",
+      "emoji": "💬",
+      "visual": "cricket fans cheering",
+      "picture": "A massive cheering crowd seen from behind in a glowing stadium at night, waving hands in celebration in the centre of the frame.",
+      "statValue": "",
+      "statLabel": "",
+      "items": [],
+      "bg": {
+        "file": "ai-4.jpg",
+        "kind": "image",
+        "ai": true
+      }
+    }
+  ],
+  "angle": "Which Sachin Tendulkar record is Virat Kohli close to breaking at Eden Gardens?",
+  "whyNow": "Cricket fans are following Kohli's build-up to a major milestone at Eden Gardens.",
+  "writtenBy": "Gemini gemini-4-hydrogen",
+  "research": {
+    "query": "Virat Kohli Sachin Tendulkar record Eden Gardens",
+    "trend": {
+      "title": "Virat Kohli on the cusp of history, eyes another Sachin Tendulkar record at Eden Gardens",
+      "kind": "news:sports",
+      "detail": "sports news, The Times of India, 1h ago"
+    },
+    "sources": [
+      {
+        "id": "S1",
+        "title": "Virat Kohli eyes Sachin Tendulkar's elite record during India vs Zimbabwe series",
+        "publisher": "CricketAddictor",
+        "date": "2027-01-01T23:04:00.000Z",
+        "url": "https://cricketaddictor.com/cricket-news/virat-kohli-eyes-sachin-tendulkars-elite-record-during-india-vs-zimbabwe-series-467663/"
+      },
+      {
+        "id": "S2",
+        "title": "IND vs ZIM: Virat Kohli On Verge Of Breaking Sachin Tendulkar’s Eden Gardens Record In ODI Series",
+        "publisher": "ETV Bharat",
+        "date": "2027-01-01T22:27:00.000Z",
+        "url": "https://www.etvbharat.com/en/sports/ind-vs-zim-odi-series-virat-kohli-need-66-runs-to-break-sachin-tendulkar-record-at-eden-gardens-enn27010200930"
+      },
+      {
+        "id": "S3",
+        "title": "Virat Kohli on the cusp of history, eyes another Sachin Tendulkar record at Eden Gardens",
+        "publisher": "The Times of India",
+        "date": "2027-01-01T22:17:00.000Z",
+        "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/virat-kohli-on-the-cusp-of-history-eyes-another-sachin-tendulkar-record-at-eden-gardens/articleshow/137240945.cms"
+      },
+      {
+        "id": "S4",
+        "title": "Virat Kohli On Cusp Of Major International Batting Milestone, Set To Surpass Tendulkar",
+        "publisher": "Rediff.com",
+        "date": "2027-01-01T20:47:00.000Z",
+        "url": "https://www.rediff.com/cricket/report/virat-kohli-on-cusp-of-major-international-batting-milestone-set-to-surpass-tendulkar/20270102.htm"
+      },
+      {
+        "id": "S5",
+        "title": "Virat Kohli eyes Sachin Tendulkar record at Eden Gardens needing 66 more runs",
+        "publisher": "Zoom News",
+        "date": "2027-01-01T09:02:00.000Z",
+        "url": "https://www.zoomnews.in/en/news-detail/virat-kohli-eyes-sachin-tendulkar-record-at-eden-gardens-needing-66-more-runs.html"
+      },
+      {
+        "id": "S6",
+        "title": "Virat Kohli Set To Chase Sachin Tendulkar's Longstanding ODI Record In India vs Zimbabwe Series Opener",
+        "publisher": "Outlook India",
+        "date": "2027-01-01T06:38:00.000Z",
+        "url": "https://www.outlookindia.com/sports/cricket/virat-kohli-set-to-chase-sachin-tendulkars-longstanding-odi-record-in-india-vs-zimbabwe-series-opener-eden-gardens-kolkata"
+      },
+      {
+        "id": "S7",
+        "title": "List of international cricket centuries by Virat Kohli (Wikipedia)",
+        "publisher": "Wikipedia",
+        "date": null,
+        "url": "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Virat_Kohli"
+      }
+    ]
+  },
+  "factCheck": {
+    "pass": true,
+    "verdict": "PASS",
+    "problems": [],
+    "report": "VERDICT: PASS\nPROBLEMS:\n- none",
+    "checker": "OpenRouter nvidia/nemotron-3.5-super-vl:free"
+  },
+  "updatedAt": "2027-01-02T07:07:05.407Z",
+  "voice": {
+    "engine": "gemini",
+    "name": "Kore",
+    "speed": 1,
+    "seconds": 39.04
+  },
+  "music": null,
+  "credits": [
+    "Pictures generated with AI (FLUX.1 [schnell])"
+  ],
+  "aiImages": true,
+  "video": {
+    "seconds": 39.07
+  },
+  "reviewedAt": "2027-01-02T07:07:02.744Z",
+  "autoApproved": true,
+  "youtube": {
+    "videoId": "bnHmTRwb_Sc",
+    "url": "https://youtube.com/shorts/bnHmTRwb_Sc",
+    "privacy": "private",
+    "publishAt": "2027-01-02T07:30:00.000Z",
+    "scheduleConfirmed": true,
+    "channelId": "UC_ryC-iaugVGnlgq8KAnOfA",
+    "channelTitle": "Viral Decoded",
+    "uploadedOn": "2027-01-02",
+    "uploadedAt": "2027-01-02T07:07:05.407Z"
+  }
+}
